@@ -1,0 +1,48 @@
+<misterromdescription>
+	<name>Video Pinball (4 ROMs version)</name>
+	<setname>videopina</setname>
+	<rbf>videopinball</rbf>
+	<mameversion>0289</mameversion>
+	<year>1979</year>
+	<manufacturer>Atari</manufacturer>
+	<category>Pinball</category>
+	<region>World</region>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>1-4 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="Left Flipper,Right Flipper,Ball Shooter,Nudge,Start,Coin,Pause,Coin 2,Tilt" default="A,B,X,Y,Start,Select,L,R"/>
+	<switches default="89">
+		<dip name="Coinage" bits="6,7" ids="Free Play,1 Coin/2 Credits,1 Coin/1 Credit,2 Coins/1 Credit"/>
+		<dip name="Language" bits="4,5" ids="English,German,French,Spanish"/>
+		<dip name="Balls" bits="3" ids="5,3"/>
+		<dip name="Replay" bits="2" ids="On,Off (80000 points)"/>
+		<dip name="Extra Ball" bits="1" ids="On,Off (50000 points)"/>
+		<dip name="Replay Level" bits="0" ids="180000 (5 balls: 300000),210000 (5 balls: 350000)"/>
+	</switches>
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="videopina.zip|videopin.zip" md5="none">
+		<interleave output="16">
+			<part name="034253-01.m0" crc="981b5986" map="01"/>
+			<part name="034253-01.m0" crc="981b5986" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="034254-01.h2" crc="c3eebf23" map="01"/>
+			<part name="034254-01.h2" crc="c3eebf23" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="034255-01.j2" crc="5565ae42" map="01"/>
+			<part name="034255-01.j2" crc="5565ae42" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="034256-01.k2" crc="9f24428c" map="01"/>
+			<part name="034256-01.k2" crc="9f24428c" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="34259-01.d5" crc="6cd98c06" map="01"/>
+			<part name="34258-01.c5" crc="91a5f117" map="10"/>
+		</interleave>
+		<part name="34257-01.m1" crc="50245866"/>
+	</rom>
+</misterromdescription>

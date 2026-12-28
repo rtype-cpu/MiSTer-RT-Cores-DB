@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Popper</name>
+	<setname>popper</setname>
+	<parent>popper</parent>
+	<mameversion>0289</mameversion>
+	<rbf>popper</rbf>
+	<year>1983</year>
+	<manufacturer>Omori Electric</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Kick,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,Start,R,Select,,L,"></buttons>
+
+	<switches default="24,21" base="0">
+		<dip bits="0,1" name="Coin A" ids="1C 1C,3C 1C,2C 1C,1C 2C"/>
+		<dip bits="2,3" name="Coin B" ids="1C 3C,1C 5C,1C 4C,1C 6C"/>
+		<dip bits="4,5" name="Lives" ids="2,4,3,5"/>
+		<dip bits="6,7" name="Bonus Life" ids="20000,40000,30000,50000"/>
+		<dip bits="8" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="9" name="Continue" ids="Off,On"/>
+		<dip bits="10" name="Free Play" ids="Off,On"/>
+		<dip bits="11" name="Invincibility (cheat)" ids="Off,On"/>
+		<dip bits="12" name="Flip Screen" ids="Off,On"/>
+		<dip bits="13" name="Cabinet" ids="Table,Upright"/>
+		<dip bits="14" name="Round Repeat (test)" ids="Off,On"/>
+		<dip bits="15" name="Freeze (test)" ids="Off,On"/>
+	</switches>
+
+	<rom index="0" zip="popper.zip" md5="none">
+		<part name="p1" crc="56881b70"/>
+		<part name="p2" crc="a054d9d2"/>
+		<part name="p3" crc="6201928a"/>
+		<part repeat="0x2000">00</part>
+		<part name="p0" crc="ef5f7c5b"/>
+		<part repeat="0x1000">00</part>
+		<part name="p4" crc="86203349"/>
+		<part name="p5" crc="a21ac194"/>
+		<part name="p6" crc="d99fa790"/>
+		<part name="p.m3" crc="713217aa"/>
+		<part name="p.m4" crc="384de5c1"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Uncle Poo</name>
+	<setname>unclepoo</setname>
+	<rbf>joinem</rbf>
+	<mameversion>0276</mameversion>
+	<year>1983</year>
+	<manufacturer>Diatec</manufacturer>
+	<category>Maze</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<!-- Clockwise monitor: Flip Screen (added) = Off. Counterclockwise monitor: On -->
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Shoot,Run,-,-,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,X,Select,R,L"/>
+	<switches default="00,01">
+		<dip name="Coin A" bits="0,1" ids="1 Coin/1 Play,2 Coins/1 Play,1 Coin/3 Plays,4 Coins/3 Plays"/>
+		<dip name="Coin B" bits="2,3" ids="1 Coin/1 Play,2 Coins/1 Play,3 Coins/1 Play,4 Coins/3 Plays"/>
+		<dip name="Lives" bits="4" ids="3,5"/>
+		<dip name="Bonus Life" bits="5" ids="Every 30000,30000 Only"/>
+		<dip name="Difficulty (unknown)" bits="6,7" ids="0,1,2,3"/>
+		<dip name="Cabinet" bits="8" ids="Cocktail,Upright"/>
+		<dip name="Unknown SW2-2" bits="9" ids="Off,On"/>
+		<dip name="Unknown SW2-3" bits="10" ids="Off,On"/>
+		<dip name="Unknown SW2-4" bits="11" ids="Off,On"/>
+		<dip name="Unknown SW2-5" bits="12" ids="Off,On"/>
+		<dip name="Service Mode" bits="13" ids="Off,On"/>
+		<dip name="Unknown SW2-7" bits="14" ids="Off,On"/>
+		<dip name="255 Lives (Cheat)" bits="15" ids="Off,On"/>
+	</switches>
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="unclepoo.zip" md5="none">
+		<part name="01.f17" crc="92fb238c"/>
+		<part name="02.f14" crc="b99214ef"/>
+		<part name="03.f11" crc="a136af97"/>
+		<part name="04.f09" crc="c4bcd414"/>
+		<part repeat="0x4000">00</part>
+		<part name="08.c15" crc="fd84106b"/>
+		<part repeat="0x1000">00</part>
+		<part name="07.h04" crc="e2f73e99"/>
+		<part name="06.j04" crc="94b5f676"/>
+		<part name="05.k04" crc="64026934"/>
+		<part name="diatec_l.bin" crc="b04d466a"/>
+		<part name="diatec_h.bin" crc="938601b1"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,48 @@
+<misterromdescription>
+	<name>Jolly Jogger</name>
+	<setname>jollyjgr</setname>
+	<parent>jollyjgr</parent>
+	<mameversion>0289</mameversion>
+	<rbf>jollyjogger</rbf>
+	<year>1982</year>
+	<manufacturer>Taito Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="-,-,Start 1P,Start 2P,Coin 1,Service,Tilt,Pause,Coin 2" default="Start,R,Select,,,L"></buttons>
+
+	<switches default="92,0F" base="0">
+		<dip bits="0,1" name="Bonus Life" ids="10000,20000,30000,40000" values="3,2,1,0"/>
+		<dip bits="2" name="Free Play" ids="Off,On"/>
+		<dip bits="3,4" name="Timer" ids="2 min 20 sec,2 min 40 sec,3 min,3 min 20 sec" values="3,2,1,0"/>
+		<dip bits="5" name="Test Mode" ids="Off,On"/>
+		<dip bits="6" name="Flip Screen (upright only)" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail" values="1,0"/>
+		<dip bits="8,9" name="Coinage" ids="3c/1cr,2c/1cr,1c/1cr,1c/2cr" values="0,1,3,2"/>
+		<dip bits="10,11" name="Lives" ids="3,4,5,6" values="3,2,1,0"/>
+		<dip bits="12" name="Display Coinage" ids="Yes,No"/>
+		<dip bits="13" name="Display Year" ids="Yes,No"/>
+		<dip bits="14" name="No Hit" ids="Off,On"/>
+		<dip bits="15" name="Coin Switches" ids="2,1"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="jollyjgr.zip" md5="none">
+		<part name="kd14.8a" crc="404cfa2b"/>
+		<part name="kd15.8b" crc="4cdc4c8b"/>
+		<part name="kd16.8c" crc="a2fa3500"/>
+		<part name="kd17.8d" crc="a5ab8c89"/>
+		<part name="kd18.8e" crc="8547c9a7"/>
+		<part name="kd19.8f" crc="2d0ed544"/>
+		<part name="kd20.8h" crc="017a0e5a"/>
+		<part name="kd21.8j" crc="e4faed01"/>
+		<part name="kd09.1c" crc="ecafd535"/>
+		<part repeat="0x800">00</part>
+		<part name="kd10.2c" crc="e40fc594"/>
+		<part repeat="0x800">00</part>
+		<part name="kd11.5h" crc="d686245c"/>
+		<part name="kd12.7h" crc="d69cbb4e"/>
+		<part name="kd13.1f" crc="4f4e4e13" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

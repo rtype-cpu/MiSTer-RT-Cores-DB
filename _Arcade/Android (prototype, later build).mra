@@ -1,0 +1,44 @@
+<misterromdescription>
+	<name>Android (prototype, later build)</name>
+	<setname>androidp</setname>
+	<parent>androidp</parent>
+	<mameversion>0289</mameversion>
+	<rbf>himeshikibu</rbf>
+	<year>1987</year>
+	<manufacturer>Nasco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,R,Select,Y,L"></buttons>
+
+	<switches default="F6,FF" base="0">
+		<dip bits="2,3" name="Lives" ids="1,2,3,4" values="2,3,1,0"/>
+		<dip bits="8,10" name="Coinage" ids="4c/1cr,3c/1cr,2c/1cr,2c/3cr,1c/1cr,1c/2cr,1c/3cr,1c/4cr" values="0,1,2,3,7,6,5,4"/>
+		<dip bits="6" name="Allow Continue" ids="No,Yes"/>
+		<dip bits="7" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="0" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="1" name="Unknown 1-2" ids="On,Off"/>
+		<dip bits="4" name="Unknown 1-5" ids="On,Off"/>
+		<dip bits="5" name="Unknown 1-6" ids="On,Off"/>
+		<dip bits="11" name="Unknown 2-4" ids="On,Off"/>
+		<dip bits="12" name="Unknown 2-5" ids="On,Off"/>
+		<dip bits="13" name="Unknown 2-6" ids="On,Off"/>
+		<dip bits="14" name="Unknown 2-7" ids="On,Off"/>
+		<dip bits="15" name="Unknown 2-8" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="androidp.zip" md5="none">
+		<part name="andr1.bin" crc="fff04130"/>
+		<part name="andr3.bin" crc="112d5123"/>
+		<part repeat="32768">FF</part>
+		<part name="andr4.bin" crc="65f5e98b"/>
+		<part name="andr5.bin" crc="0a0b44c0"/>
+		<part name="andr5.bin" crc="0a0b44c0"/>
+		<part name="andr6.bin" crc="122b7dd1"/>
+		<part name="andr7.bin" crc="fc0f9234"/>
+		<part name="andr6.bin" crc="122b7dd1"/>
+		<part name="andr7.bin" crc="fc0f9234"/>
+		<part repeat="393216">FF</part>
+	</rom>
+</misterromdescription>

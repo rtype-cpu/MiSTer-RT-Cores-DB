@@ -1,0 +1,58 @@
+<misterromdescription>
+	<name>Disco Boy</name>
+	<setname>discoboy</setname>
+	<mameversion>0276</mameversion>
+	<rbf>discoboy</rbf>
+	<year>1993</year>
+	<manufacturer>Soft Art</manufacturer>
+	<category>Shooter / Adult</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Shoot,Jump,Start 1P,Start 2P,Coin 1,Pause,Coin 2" default="A,B,Start,R,Select,L,X"></buttons>
+
+	<switches default="FF,7F" base="0">
+		<dip bits="0,2" name="Coinage" ids="4 Coins/1 Credit,3 Coins/1 Credit,2 Coins/3 Credits,2 Coins/1 Credit,1 Coin/4 Credits,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="3" name="Bonus Life" ids="Every 300000,Every 150000"/>
+		<dip bits="4" name="Lives" ids="4,3"/>
+		<dip bits="5,6" name="Difficulty" ids="Easy,Hardest,Hard,Normal"/>
+		<dip bits="7" name="Service Mode" ids="On,Off"/>
+		<dip bits="15" name="Demo Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="discoboy.zip" md5="none">
+		<part name="u2" crc="44a4fefa"/>
+		<part name="u18" crc="88d1282d"/>
+		<part name="2.u28" crc="7c2ed174"/>
+		<part name="1.u45" crc="c266c6df"/>
+		<interleave output="16">
+			<part name="5.u94" crc="dbd20836" map="01"/>
+			<part name="7.u95" crc="1d5617a2" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="6.u124" crc="e20d41f8" map="01"/>
+			<part name="8.u125" crc="30be1340" map="10"/>
+		</interleave>
+		<interleave output="32">
+			<part name="u80" crc="4cc642ae" map="0001"/>
+			<part name="u81" crc="9e04274e" map="0010"/>
+			<part name="u78" crc="04571f70" map="0100"/>
+			<part name="u79" crc="646f0f83" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part name="u50" crc="1557ca92" map="0001"/>
+			<part name="u5" crc="a07df669" map="0010"/>
+			<part name="u46" crc="764ffde4" map="0100"/>
+			<part name="u49" crc="0b6c0d8d" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part name="u50" crc="1557ca92" map="0001"/>
+			<part name="u5" crc="a07df669" map="0010"/>
+			<part name="u46" crc="764ffde4" map="0100"/>
+			<part name="u49" crc="0b6c0d8d" map="1000"/>
+		</interleave>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,26 @@
+<misterromdescription>
+	<name>Night Mare (Spain)</name>
+	<setname>nightmare</setname>
+	<mameversion>0276</mameversion>
+	<rbf>nightmare</rbf>
+	<year>1982</year>
+	<manufacturer>E.F.O.</manufacturer>
+	<category>Maze</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Ink,Jump,Start 1P,Start 2P,Coin,Pause,Coin 2,Service,Tilt" default="A,B,Start,R,Select,L,X"></buttons>
+
+	<rom index="0" zip="nightmare.zip" md5="none">
+		<part name="nm1-ia1.ic11" crc="5d648f62"/>
+		<part name="nm1-ib1.ic12" crc="c10695f7"/>
+		<part name="nm1-ic1.ic13" crc="a3117246"/>
+		<part name="scl-1a1.ic5" crc="4bba61af"/>
+	</rom>
+	<rom index="4" zip="nightmare.zip" md5="none">
+		<part name="eeprom.ic7" crc="7824e1f8"/>
+	</rom>
+	<nvram index="4" size="64"/>
+</misterromdescription>

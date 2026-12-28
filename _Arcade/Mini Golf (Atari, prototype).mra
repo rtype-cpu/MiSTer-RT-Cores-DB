@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>Mini Golf (Atari, prototype)</name>
+	<setname>mgolf</setname>
+	<rbf>minigolf</rbf>
+	<mameversion>0276</mameversion>
+	<year>1978</year>
+	<manufacturer>Atari</manufacturer>
+	<category>Sports - Golf</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls>dial, plunger</special_controls>
+	<num_buttons>2</num_buttons>
+	<buttons names="Putt (hold and let go),Course Select,Start,Coin 1,Coin 2,Slam Switch,Pause" default="A,B,Start,Select,R,X,L"/>
+	<switches default="40,00">
+		<dip name="Language" bits="4,5" ids="English,French,Spanish,German"/>
+		<dip name="Shots per Coin" bits="6,7" ids="25,30,35,40"/>
+		<dip name="Service Mode" bits="8" ids="Off,On"/>
+	</switches>
+	<rom index="0" zip="mgolf.zip" md5="none">
+		<part name="33496-01.e1" crc="9ea98f39"/>
+		<part name="33497-01.j1" crc="0f34962b"/>
+		<part name="33498-01.c2" crc="413b616e"/>
+		<part name="33499-01.k1" crc="e4566326"/>
+		<part name="33500-01.e2" crc="50bb1eb6"/>
+		<part name="33501-01.m2" crc="a66a6ff2"/>
+		<part name="33502-01.j2" crc="2177b041"/>
+		<part name="33503-01.k2" crc="db6ccbf6"/>
+		<part name="33524-01.h8" crc="bd0e3bb3"/>
+		<part name="33525-01.f8" crc="7b2bac96"/>
+		<part name="33526-01.f5" crc="feee59ad"/>
+		<part name="33527-01.e5" crc="d482bdf2"/>
+	</rom>
+</misterromdescription>

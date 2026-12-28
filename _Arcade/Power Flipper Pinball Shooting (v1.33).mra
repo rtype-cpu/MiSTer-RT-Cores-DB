@@ -1,0 +1,38 @@
+<misterromdescription>
+  <name>Power Flipper Pinball Shooting (v1.33)</name>
+  <setname>pwrflip</setname>
+  <rbf>GrandCross</rbf>
+  <mameversion>0277</mameversion>
+  <year>1994</year>
+  <manufacturer>Excellent System</manufacturer>
+  <category>Pinball</category>
+  <rotation>vertical (ccw)</rotation>
+  <region>World</region>
+  <players>2</players>
+  <resolution>15kHz</resolution>
+  <buttons names="Flipper 1 Left,Flipper 1 Right,Flipper 2 Left,Flipper 2 Right,Item Left,Item Right,Tilt Left,Tilt Right,Start 1,Start 2,Coin 1,Service,Pause,Coin 2" default="L,R,X,A,Y,B,-,-,Start,-,Select,-,-,-"/>
+  <switches default="FF,FF" base="0">
+    <dip name="Difficulty" bits="0,1" ids="Hardest,Hard,Easy,Normal"/>
+    <dip name="Bonus Life" bits="2,3" ids="None,300k,500k,1000k"/>
+    <dip name="Flip Screen" bits="4" ids="On,Off"/>
+    <dip name="Unused SW2:6" bits="5" ids="On,Off"/>
+    <dip name="Demo Sounds" bits="6" ids="Off,On"/>
+    <dip name="Unused SW2:8" bits="7" ids="On,Off"/>
+    <dip name="Coin A" bits="8,10" ids="1C/1C 5C/6C,2C/1C 3C/2C 4C/3C 6C/5C,4C/1C,3C/1C,2C/1C,1C/1C 2C/3C,1C/2C,1C/1C"/>
+    <dip name="Coin B" bits="11,13" ids="1C/1C 5C/6C,2C/1C 3C/2C 4C/3C 6C/5C,4C/1C,3C/1C,2C/1C,1C/1C 2C/3C,1C/2C,1C/1C"/>
+    <dip name="Lives" bits="14,15" ids="2,5,4,3"/>
+  </switches>
+  <rom index="0" zip="pwrflip.zip|gcpinbal.zip" md5="none">
+    <part name="p.f_1.33.u43" crc="d760c987"/>  <!-- 68000 program, 2 MB -->
+    <part repeat="0x80000">00</part>  <!-- empty socket U44 -->
+    <part name="p.f.u45" crc="6ad1a457"/>
+    <part name="p.f.u46" crc="e0f3a1b4"/>
+    <part name="u1" crc="afa459bb"/>  <!-- background tiles, 2 MB -->
+    <part name="u6" crc="c3f024e5"/>
+    <part name="u13" crc="62f3952f"/>  <!-- sprites, 2 MB -->
+    <part name="u56" crc="092b2c0f"/>  <!-- ES-8712 samples, 2 MB -->
+    <part name="u55" crc="b3063351"/>  <!-- M6295 samples, 512 KB -->
+    <part name="p.f.u10" crc="50e34549"/>  <!-- text tiles, 128 KB -->
+  </rom>
+  <nvram index="4" size="128"/>
+</misterromdescription>

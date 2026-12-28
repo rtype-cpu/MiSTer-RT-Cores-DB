@@ -1,0 +1,60 @@
+<misterromdescription>
+	<name>The Predators (prototype)</name>
+	<setname>predtors</setname>
+	<rbf>predators</rbf>
+	<mameversion>0289</mameversion>
+	<year>1986</year>
+	<manufacturer>Williams / Q Video System</manufacturer>
+	<category>Shooter</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (simultaneous)</players>
+	<joystick>49-way</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="Fire,Pod,Thrust,Left Coin,Center Coin,Right Coin,Slam,Advance,Pause" default="A,B,X,Select,-,-,-,-,L"/>
+	<switches default="80">
+		<dip name="Audit 4 (Condor)" bits="0" ids="Off,On"/>
+		<dip name="Audit 3 (Eagle)" bits="1" ids="Off,On"/>
+		<dip name="Audit 2 (Falcon)" bits="2" ids="Off,On"/>
+		<dip name="Audit 1 (Hawk)" bits="3" ids="Off,On"/>
+		<dip name="Memory Lock" bits="4" ids="Off,On"/>
+		<dip name="High Score" bits="5" ids="Off,On"/>
+		<dip name="Auto / Manual" bits="7" ids="Off,On"/>
+	</switches>
+	<rom index="0" zip="predtors.zip" md5="none">
+		<interleave output="16">
+			<part name="u218.bin" crc="5ed16dc8" map="01"/>
+			<part name="u219.bin" crc="752c326b" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="u220.bin" crc="e1371d17" map="01"/>
+			<part name="u237.bin" crc="8714876b" map="10"/>
+		</interleave>
+		<interleave output="32">
+			<part name="u201.bin" crc="2ea40e11" map="0001"/>
+			<part name="u202.bin" crc="8deefb05" map="0010"/>
+			<part name="u221.bin" crc="ce8d42ed" map="0100"/>
+			<part name="u222.bin" crc="b795c4c2" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part name="u203.bin" crc="9982e4bd" map="0001"/>
+			<part name="u204.bin" crc="0a24750a" map="0010"/>
+			<part name="u223.bin" crc="9b66c1ca" map="0100"/>
+			<part name="u224.bin" crc="bdba0ed9" map="1000"/>
+		</interleave>
+		<part name="u240.bin" crc="3828b6bc"/>
+		<part name="hawk_u84.bin" crc="49bf0180"/>
+		<part name="hawk_u83.bin" crc="c34704ce"/>
+		<part name="io_slave" crc="ccd186b0"/>
+		<part name="hawk_u4.bin" crc="f8aeaa23"/>
+		<part name="hawk_u77.bin" crc="c9bc35f1"/>
+		<part name="hawk_u78.bin" crc="3fb02480"/>
+		<part repeat="0x1C0">00</part>
+		<part name="u280.bin" crc="835d733a"/>
+		<part name="u281.bin" crc="700b24c1"/>
+		<part name="u282.bin" crc="a5005f9a"/>
+		<part name="u283.bin" crc="8368a869"/>
+	</rom>
+	<nvram index="4" size="1024"/>
+</misterromdescription>

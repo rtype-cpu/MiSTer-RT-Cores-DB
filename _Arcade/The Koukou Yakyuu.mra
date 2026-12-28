@@ -1,0 +1,61 @@
+<misterromdescription>
+	<name>The Koukou Yakyuu</name>
+	<setname>kouyakyu</setname>
+	<parent>kouyakyu</parent>
+	<mameversion>0289</mameversion>
+	<rbf>equites</rbf>
+	<year>1985</year>
+	<manufacturer>Alpha Denshi Co.</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>horizontal</rotation>
+	<players>2</players>
+	<joystick>8-way</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,R,Select,Y,L"></buttons>
+
+	<switches default="08" base="0">
+		<dip bits="0,1" name="Game Points" ids="5000,4000,3000,7000"/>
+		<dip bits="3" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="4,5" name="Coinage" ids="1c per player,1c/3cr,1c for 2 players,2c per player"/>
+	</switches>
+
+	<rom index="1"><part>11 21</part></rom>
+	<rom index="0" zip="kouyakyu.zip" md5="none">
+		<!-- program -->
+		<interleave output="16"><part name="epr-6707.bin" crc="9cb2962e" map="01"/><part name="epr-6704.bin" crc="c7ac2292" map="10"/></interleave>
+		<interleave output="16"><part name="epr-6708.bin" crc="f8863dc5" map="01"/><part name="epr-6705.bin" crc="985327cb" map="10"/></interleave>
+		<interleave output="16"><part name="epr-6709.bin" crc="f41cb58c" map="01"/><part name="epr-6706.bin" crc="79e94cd2" map="10"/></interleave>
+		<part repeat="0x4000">00</part>
+		<!-- sound program -->
+		<part name="epr-6703.bin" crc="fbff3a86"/>
+		<part name="epr-6702.bin" crc="27ddf031"/>
+		<part name="epr-6701.bin" crc="3c83588a"/>
+		<part name="epr-6700.bin" crc="ee579266"/>
+		<part name="epr-6699.bin" crc="9bfa4a72"/>
+		<part name="epr-6698.bin" crc="7adfd1ff"/>
+		<!-- protection chip, characters, colours -->
+		<part name="alpha-8505_44801c57.bin" crc="1f5a1405"/>
+		<part name="epr-6710.bin" crc="accda190"/>
+		<part name="pr6627.bpr" crc="5ec5480d"/>
+		<part name="pr6629.bpr" crc="29c7a393"/>
+		<part name="pr6628.bpr" crc="8af247a4"/>
+		<part name="pr6630a.bpr" crc="d6e202da"/>
+		<part repeat="0xC00">00</part>
+		<!-- tiles -->
+		<part name="epr-6695.bin" crc="22bea465"/>
+		<part name="epr-6694.bin" crc="51a7345e"/>
+		<part repeat="0x4000">00</part>
+		<part name="epr-6689.bin" crc="53bf7587"/>
+		<part name="epr-6688.bin" crc="ceb76c5b"/>
+		<part name="epr-6687.bin" crc="9c1f49df"/>
+		<part name="epr-6686.bin" crc="3d9e516f"/>
+		<!-- sprites -->
+		<part name="epr-6696.bin" crc="0625f48e"/>
+		<part name="epr-6697.bin" crc="f18afabe"/>
+		<part repeat="0x4000">00</part>
+		<part name="epr-6690.bin" crc="a142a11d"/>
+		<part name="epr-6691.bin" crc="b640568c"/>
+		<part name="epr-6692.bin" crc="b91d8172"/>
+		<part name="epr-6693.bin" crc="874e3acc"/>
+	</rom>
+</misterromdescription>

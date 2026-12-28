@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Astro Fighter (Famaresa bootleg, set 2)</name>
+	<setname>astroff2</setname>
+	<parent>astrof</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astrofighter</rbf>
+	<year>1979</year>
+	<manufacturer>bootleg (Famaresa)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr" values="0,1,2"/>
+		<dip bits="4,5" name="Bonus Life" ids="5000,7000,10000,None"/>
+		<dip bits="6" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="astroff2.zip|astrof.zip" md5="none">
+		<part repeat="0x1000">FF</part>
+		<part name="b.4a" crc="18bdc2d9"/>
+		<part name="a.4c" crc="2344521c"/>
+		<part name="9.5a" crc="9bd0e10d"/>
+		<part name="8r.5c" crc="06ff0192"/>
+		<part name="7.4d" crc="6cd01b9e"/>
+		<part name="6.4f" crc="69cd2604"/>
+		<part name="5.5d" crc="14a4118f"/>
+		<part name="4.5f" crc="0513bc92"/>
+		<part name="3.4h" crc="e01713bd"/>
+		<part name="2.4k" crc="24ab94d5"/>
+		<part name="1.5h" crc="142bbc5d"/>
+		<part name="0.5k" crc="c63a9c80"/>
+		<part repeat="0x100">00</part>
+		<part name="im5610-82s123.2f" crc="61329fd1" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

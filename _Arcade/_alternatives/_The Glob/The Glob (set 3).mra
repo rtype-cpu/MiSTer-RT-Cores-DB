@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>The Glob (set 3)</name>
+	<setname>theglob3</setname>
+	<parent>suprglob</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1983</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0" name="Coinage" ids="1c/1cr,1c/2cr"/>
+		<dip bits="4,6" name="Lives" ids="3,4,5,6" values="0,1,4,5"/>
+		<dip bits="1,5" name="Difficulty" ids="1 (Easy),2,3,4,5,6,7,8 (Hard)" values="0,1,16,17,2,3,18,19"/>
+		<dip bits="3" name="Bonus Life" ids="10000 + Difficulty x 10000,90000 + Difficulty x 10000"/>
+		<dip bits="7" name="Demo Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>80</part></rom>
+	<rom index="0" zip="theglob3.zip|suprglob.zip" md5="none">
+		<part name="theglob3.u10" crc="969cfaf6"/>
+		<part name="theglob3.u9" crc="8e6c010a"/>
+		<part name="theglob3.u8" crc="1c1ca5c8"/>
+		<part name="theglob3.u7" crc="a54b9d22"/>
+		<part name="theglob3.u6" crc="5a6f82a9"/>
+		<part name="theglob3.u5" crc="72f935db"/>
+		<part name="theglob3.u4" crc="81db53ad"/>
+		<part name="theglob3.u11" crc="0e2e6359"/>
+		<part repeat="0x800">FF</part>
+		<part name="82s123.u66" crc="f4f6ddc5"/>
+	</rom>
+</misterromdescription>

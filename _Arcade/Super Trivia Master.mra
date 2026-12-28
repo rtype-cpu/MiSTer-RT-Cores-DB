@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Super Trivia Master</name>
+	<setname>strvmstr</setname>
+	<rbf>promutrv</rbf>
+	<mameversion>0276</mameversion>
+	<year>1986</year>
+	<manufacturer>Enerdyne Technologies Inc.</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="Start 1 / A,Start 2 / B,Start 3 / C,Start 4 / Select,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Select,Start,R,L"/>
+	<rom index="0" zip="strvmstr.zip|promutrv.zip" md5="none">
+		<part name="sex2.lo0" crc="9c68b277"/>
+		<part name="sports.hi0" crc="3678fb79"/>
+		<part name="movies.lo1" crc="16cba1b7"/>
+		<part name="rock-pop.hi1" crc="e2954db6"/>
+		<part name="sci-fi.lo2" crc="b5595f81"/>
+		<part name="cars.hi2" crc="50310557"/>
+		<part name="potprri.lo3" crc="427eada9"/>
+		<part name="entrtn.hi3" crc="a8cf603b"/>
+		<part name="stm16.u16" crc="ae734db9"/>
+		<part name="stm44.rom" crc="e69da710"/>
+		<part name="stm46.rom" crc="d927a1f1"/>
+		<part name="stm48.rom" crc="51719714"/>
+		<part name="stm50.rom" crc="cfc1a1d1"/>
+		<part name="stm64.prm" crc="69ebc0b8"/>
+		<part name="ic63.prm" crc="749da5a8"/>
+	</rom>
+	<nvram index="4" size="2048"/>
+</misterromdescription>

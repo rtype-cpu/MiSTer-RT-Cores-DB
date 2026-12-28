@@ -1,0 +1,52 @@
+<misterromdescription>
+	<name>Himeshikibu (Japan)</name>
+	<setname>himesiki</setname>
+	<parent>himesiki</parent>
+	<mameversion>0289</mameversion>
+	<rbf>himeshikibu</rbf>
+	<year>1989</year>
+	<manufacturer>Hi-Soft</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,R,Select,Y,L"></buttons>
+
+	<switches default="FE,FF" base="0">
+		<dip bits="0" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="3" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="On,Off"/>
+		<dip bits="7" name="Service Mode" ids="On,Off"/>
+		<dip bits="1" name="Unknown 1-2" ids="On,Off"/>
+		<dip bits="2" name="Unknown 1-3" ids="On,Off"/>
+		<dip bits="4" name="Unknown 1-5" ids="On,Off"/>
+		<dip bits="5" name="Unknown 1-6" ids="On,Off"/>
+		<dip bits="8" name="Unknown 2-1" ids="On,Off"/>
+		<dip bits="9" name="Unknown 2-2" ids="On,Off"/>
+		<dip bits="10" name="Unknown 2-3" ids="On,Off"/>
+		<dip bits="11" name="Unknown 2-4" ids="On,Off"/>
+		<dip bits="12" name="Unknown 2-5" ids="On,Off"/>
+		<dip bits="13" name="Unknown 2-6" ids="On,Off"/>
+		<dip bits="14" name="Unknown 2-7" ids="On,Off"/>
+		<dip bits="15" name="Unknown 2-8" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="himesiki.zip" md5="none">
+		<part name="1.1k" crc="fb4604b3"/>
+		<part name="2.1g" crc="0c30ded1"/>
+		<part repeat="32768">FF</part>
+		<part name="5.6n" crc="b1214ac7"/>
+		<part name="3.5f" crc="73843e60"/>
+		<part name="4.5d" crc="443a3164"/>
+		<part name="13.9e" crc="43102682"/>
+		<part name="12.9c" crc="19c8f9f4"/>
+		<part name="15.8e" crc="2630d394"/>
+		<part name="14.8c" crc="8103a207"/>
+		<part name="6.1a" crc="14989c22"/>
+		<part name="7.1c" crc="cec56e16"/>
+		<part name="8.2a" crc="44ba127e"/>
+		<part name="9.2c" crc="0dda724a"/>
+		<part name="10.4a" crc="0adda8d1"/>
+		<part name="11.4c" crc="aa032946"/>
+	</rom>
+</misterromdescription>

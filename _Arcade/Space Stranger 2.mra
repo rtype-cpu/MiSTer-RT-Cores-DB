@@ -1,0 +1,29 @@
+<misterromdescription>
+	<name>Space Stranger 2</name>
+	<setname>sstrangr2</setname>
+	<rbf>RotaryFighter</rbf>
+	<mameversion>0276</mameversion>
+	<year>1979</year>
+	<manufacturer>Yachiyo</manufacturer>
+	<category>Shooter</category>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<rotation>vertical (ccw)</rotation>
+	<region>Japan</region>
+	<switches default="19" base="0" page_id="1" page_name="Switches">
+		<dip name="Extra Play" bits="0,1" ids="Never,3000,4000,5000"/>
+		<dip name="Lives" bits="2" ids="3,4"/>
+		<dip name="Bonus Life" bits="3" ids="2000,1000"/>
+		<dip name="Coinage" bits="4" ids="1 Coin 2 Credits,1 Coin 1 Credit"/>
+		<dip name="Service Mode" bits="5" ids="Off,On"/>
+		<dip name="Player's Bullet Speed" bits="6" ids="Slow,Fast"/>
+		<dip name="Cabinet" bits="7" ids="Upright,Cocktail"/>
+	</switches>
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="sstrangr2.zip|sstrangr.zip" md5="none">
+		<part name="4764.09" crc="d88f86cc"/>
+		<part name="2708.10" crc="eba304c1"/>
+		<part name="2708.15" crc="c176a89d"/>
+	</rom>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service Coin,Pause" default="A,Start,Select,R,X,L"/>
+</misterromdescription>

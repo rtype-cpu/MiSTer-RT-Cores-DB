@@ -1,0 +1,61 @@
+<misterromdescription>
+	<name>Bull Fighter (Sega)</name>
+	<setname>bullfgtrs</setname>
+	<parent>bullfgtr</parent>
+	<mameversion>0289</mameversion>
+	<rbf>equites</rbf>
+	<year>1984</year>
+	<manufacturer>Alpha Denshi Co. (Sega license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2</players>
+	<joystick>8-way</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,R,Select,Y,L"></buttons>
+
+	<switches default="08" base="0">
+		<dip bits="0,1" name="Game Time" ids="1:30,1:00,2:00,3:00"/>
+		<dip bits="2" name="Difficulty" ids="Normal,Hard"/>
+		<dip bits="3" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="4,5" name="Coinage" ids="1c per player,A 1c/2cr B 1c/3cr,A 1c/1cr B 1c/4cr,3c per player"/>
+	</switches>
+
+	<rom index="1"><part>01 21</part></rom>
+	<rom index="0" zip="bullfgtrs.zip|bullfgtr.zip" md5="none">
+		<!-- program -->
+		<interleave output="16"><part name="m_b13.bin" crc="c4adddce" map="01"/><part name="m_d13.bin" crc="7c35dd4b" map="10"/></interleave>
+		<interleave output="16"><part name="m_b12.bin" crc="d98390ef" map="01"/><part name="m_d12.bin" crc="5d51be2b" map="10"/></interleave>
+		<interleave output="16"><part name="m_b10.bin" crc="9d84f678" map="01"/><part name="m_d10.bin" crc="21875752" map="10"/></interleave>
+		<part repeat="0x4000">00</part>
+		<!-- sound program -->
+		<part name="hv1vr.bin" crc="2a8e6fcf"/>
+		<part name="hv2vr.bin" crc="026e1533"/>
+		<part name="hv3vr.bin" crc="51ee751c"/>
+		<part name="hv4vr.bin" crc="62c7a25b"/>
+		<part repeat="0x4000">00</part>
+		<!-- protection chip, characters, colours -->
+		<part name="alpha-8303_44801b42.bin" crc="66adcb37"/>
+		<part name="h.bin" crc="c6894c9a"/>
+		<part name="24s10n.a3" crc="e8a9d159"/>
+		<part name="24s10n.a1" crc="3956af86"/>
+		<part name="24s10n.a2" crc="f50f8ec5"/>
+		<part name="24s10n.b6" crc="8835a069"/>
+		<part repeat="0xC00">00</part>
+		<!-- tiles -->
+		<part name="hb5vr.bin" crc="6d05e9f2"/>
+		<part name="hb6vr.bin" crc="016340ae"/>
+		<part repeat="0x4000">00</part>
+		<part name="hb1vr.bin" crc="4352d069"/>
+		<part name="hb2vr.bin" crc="24edfd7d"/>
+		<part name="hb3vr.bin" crc="4947114e"/>
+		<part name="hb4vr.bin" crc="fa296cb3"/>
+		<!-- sprites -->
+		<part name="hs5vr.bin" crc="48394389"/>
+		<part name="hs6vr.bin" crc="141409ec"/>
+		<part repeat="0x4000">00</part>
+		<part name="hs1vr.bin" crc="7c69b473"/>
+		<part name="hs2vr.bin" crc="c3dc713f"/>
+		<part name="hs3vr.bin" crc="883f93fd"/>
+		<part name="hs4vr.bin" crc="578ace7b"/>
+	</rom>
+</misterromdescription>

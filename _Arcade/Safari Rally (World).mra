@@ -1,0 +1,32 @@
+<misterromdescription>
+	<name>Safari Rally (World)</name>
+	<setname>safarir</setname>
+	<parent>safarir</parent>
+	<mameversion>0276</mameversion>
+	<rbf>safarirally</rbf>
+	<year>1979</year>
+	<manufacturer>SNK (Taito license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Accelerate,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="24" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Acceleration Rate" ids="Slowest,Slow,Fast,Fastest"/>
+		<dip bits="4" name="Unused" ids="Off,On"/>
+		<dip bits="5,6" name="Bonus Life" ids="3000,5000,7000,9000"/>
+	</switches>
+
+	<rom index="0" zip="safarir.zip" md5="none">
+		<part name="rl-01.9" crc="cf7703c9"/>
+		<part name="rl-02.1" crc="1013ecd3"/>
+		<part name="rl-03.10" crc="84545894"/>
+		<part name="rl-04.2" crc="5dd12f96"/>
+		<part name="rl-09.11" crc="d066b382"/>
+		<part name="rl-06.3" crc="24c1cd42"/>
+		<part name="rl-10.43" crc="c04466c6"/>
+		<part name="rl-07.40" crc="ba525203"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Darwin 4078 (Japan)</name>
+	<setname>darwin</setname>
+	<mameversion>0289</mameversion>
+	<rbf>darwin4078</rbf>
+	<year>1986</year>
+	<manufacturer>Data East Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Service,Pause" default="A,B,Start,R,Select,L,X,Y"></buttons>
+
+	<switches default="DF,FF" base="0">
+		<dip bits="0,1" name="Coin A" ids="2 Coins/1 Credit,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="2,3" name="Coin B" ids="2 Coins/1 Credit,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="5" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="6" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="8" name="Lives" ids="5,3"/>
+		<dip bits="9" name="Bonus Life" ids="30k 80k and every 80k,20k 50k and every 50k"/>
+		<dip bits="10,11" name="Difficulty" ids="Hardest,Hard,Medium,Easy"/>
+		<dip bits="13" name="Flip Screen" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="darwin.zip" md5="none">
+		<part name="darw_04.rom" crc="0eabf21c"/>
+		<part name="darw_05.rom" crc="e771f864"/>
+		<part name="darw_07.rom" crc="97ac052c"/>
+		<part name="darw_06.rom" crc="2a9fb208"/>
+		<part name="darw_08.rom" crc="6b580d58"/>
+		<part name="darw_09.rom" crc="067b4cf5"/>
+		<part name="darw_03.rom" crc="57d0350d"/>
+		<part name="darw_02.rom" crc="559a71ab"/>
+		<part name="darw_01.rom" crc="15a16973"/>
+		<part name="darw_10.rom" crc="487a014c"/>
+		<part name="darw_11.rom" crc="548ce2d1"/>
+		<part name="darw_12.rom" crc="faba5fef"/>
+		<part name="df.12" crc="89b952ef"/>
+		<part name="df.13" crc="d595e91d"/>
+	</rom>
+</misterromdescription>

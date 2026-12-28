@@ -1,0 +1,57 @@
+<misterromdescription>
+	<name>Redline Racer (2 players)</name>
+	<region>USA</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>redlin2p</setname>
+	<parent>redlin2p</parent>
+	<rbf>RedlineRacer</rbf>
+	<mameversion>0276</mameversion>
+	<year>1987</year>
+	<manufacturer>Cinematronics (Tradewest license)</manufacturer>
+	<category>Racing - Driving</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>wheel</joystick>
+	<special_controls>two steering wheels, two gas pedals</special_controls>
+	<num_buttons>1</num_buttons>
+	<buttons names="Gas,Start,Coin,Service,Pause" default="A,Start,Select,-,L"/>
+	<rom index="0" zip="redlin2p.zip" md5="ee2c32868db5f98937bae5f9099c3b53">
+		<!-- master processor -->
+		<part name="02-13932-01.u23t" crc="ecdf0fbe"/>
+		<part name="02-13931-01.u22t" crc="16d01978"/>
+		<!-- slave processor -->
+		<part name="02-13907-01.u3" crc="b760d63e"/>
+		<part name="02-13908-01.u4" crc="a30739d3"/>
+		<part name="02-13909-01.u5" crc="aaf16ad7"/>
+		<part name="02-13910-01.u6" crc="d03469eb"/>
+		<part name="02-13911-01.u7" crc="8ee1f547"/>
+		<part name="02-13912-01.u8" crc="e5b57eac"/>
+		<part name="02-13913-01.u9" crc="02886071"/>
+		<!-- characters, background map -->
+		<part name="02-13930-01.u93" crc="0721f42e"/>
+		<part name="02-13929-01.u94" crc="1522e7b2"/>
+		<part name="02-13928-01.u95" crc="c321b5d1"/>
+		<part name="02-13920-01.u70" crc="f343d34a"/>
+		<part name="02-13921-01.u92" crc="c9ba8d41"/>
+		<part name="02-13922-01.u69" crc="276cfba0"/>
+		<part name="02-13923-01.u91" crc="4a88ea34"/>
+		<part name="02-13924-01.u68" crc="3995cb7e"/>
+		<part repeat="0x4000">00</part>
+		<part name="02-13926-01.u67" crc="daa30add"/>
+		<part name="02-13927-01.u89" crc="30e60fb5"/>
+		<!-- settings, battery RAM -->
+		<part name="eeprom-redlin2p.bin" crc="e632970c"/>
+		<part repeat="0x4000">00</part>
+		<!-- sound processor -->
+		<interleave output="16">
+			<part name="u28t" crc="7aa21b2c" map="01"/>
+			<part name="u17t" crc="8d26f221" map="10"/>
+		</interleave>
+	</rom>
+	<nvram index="4" size="16512"/>
+</misterromdescription>

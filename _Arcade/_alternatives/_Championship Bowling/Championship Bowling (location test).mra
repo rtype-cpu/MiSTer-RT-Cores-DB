@@ -1,0 +1,48 @@
+<misterromdescription>
+	<name>Championship Bowling (location test)</name>
+	<region>USA</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version>location test</version>
+	<alternative></alternative>
+	<setname>champbwla</setname>
+	<parent>champbwl</parent>
+	<rbf>ChampionshipBowling</rbf>
+	<mameversion>0276</mameversion>
+	<year>1989</year>
+	<manufacturer>Seta / Romstar</manufacturer>
+	<category>Sports - Bowling</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<joystick>8-way</joystick>
+	<special_controls>trackball</special_controls>
+	<num_buttons>3</num_buttons>
+	<buttons names="Hook Left,Hook Right,Player Change,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,X,Start,R,Select,Y,L"/>
+	<switches default="F7">
+		<dip name="Test Mode" bits="0" ids="On,Off"/>
+		<dip name="Cabinet" bits="1" ids="Table,Upright"/>
+		<dip name="Free Play" bits="2" ids="On,Off"/>
+		<dip name="Demo Sound" bits="3" ids="On,Off"/>
+		<dip name="Screen" bits="4" ids="Reverse,Normal"/>
+		<dip name="Switch 6 (unused)" bits="5" ids="On,Off"/>
+		<dip name="License" bits="6,7" ids="Romstar 1,Romstar 2,Seta USA / Romstar,Seta"/>
+	</switches>
+	<rom index="0" zip="champbwla.zip|champbwl.zip" md5="a5e2196624549d011d26ac8b2be5b534">
+		<part name="ab_v1.12.u1" crc="98db1145"/>
+		<part name="ab001008.u26" crc="30ac8d48"/>
+		<part name="ab001009.u27" crc="3bbd4bcd"/>
+		<part repeat="0x400">FF</part>
+		<part name="champbwla.nv" crc="b8b1a40d"/>
+		<part name="ab001007.u22" crc="1ee9f6b1"/>
+		<part name="ab001006.u15" crc="37baf753"/>
+		<part name="ab001005.u9"  crc="b80a9ed6"/>
+		<part name="ab001004.u7"  crc="584477b1"/>
+		<part name="ab002002.2-2" crc="42ebe997"/>
+		<part name="ab003002.3-2" crc="7ede8f28"/>
+		<part name="ab002003.2-3" crc="3051b8c3"/>
+		<part name="ab003003.3-3" crc="ad40ad10"/>
+	</rom>
+	<nvram index="4" size="2048"/>
+</misterromdescription>

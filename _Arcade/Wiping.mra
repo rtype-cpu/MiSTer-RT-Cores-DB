@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Wiping</name>
+	<setname>wiping</setname>
+	<parent>wiping</parent>
+	<mameversion>0289</mameversion>
+	<rbf>wiping</rbf>
+	<year>1982</year>
+	<manufacturer>Nichibutsu</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Fire,-,Start 1P,Start 2P,Coin,Pause,Coin 2" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="49,20" base="0">
+		<dip bits="0,2" name="Coin B" ids="1C 1C,1C 2C,1C 3C,1C 4C,1C 5C,1C 6C,1C 7C" values="1,2,3,4,5,6,7"/>
+		<dip bits="3,5" name="Coin A" ids="1C 1C,2C 1C,3C 1C,4C 1C,5C 1C,6C 1C,7C 1C,Free Play" values="1,2,3,4,5,6,7,0"/>
+		<dip bits="6,7" name="Lives" ids="2,3,4,5"/>
+		<dip bits="13" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="14" name="Test Mode" ids="Off,On"/>
+		<dip bits="15" name="Bonus Life" ids="30000 70000,50000 150000"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="wiping.zip" md5="none">
+		<part name="1" crc="b55d0d19"/>
+		<part name="2" crc="b1f96e47"/>
+		<part name="3" crc="c67bab5a"/>
+		<part repeat="0x2000">00</part>
+		<part name="4" crc="a1547e18"/>
+		<part repeat="0x1000">00</part>
+		<part name="8" crc="601160f6"/>
+		<part repeat="0x1000">00</part>
+		<part name="rugr5c8" crc="67bafbbf"/>
+		<part name="rugr6c9" crc="cac84a87"/>
+		<part name="7" crc="2c2cc054"/>
+		<part repeat="0x6000">00</part>
+		<part repeat="0x8000">00</part>
+		<part name="wip-g13.bin" crc="b858b897"/>
+		<part repeat="0x2E0">00</part>
+		<part name="wip-f4.bin" crc="3f56c8d5"/>
+		<part name="wip-e11.bin" crc="e7400715"/>
+		<part repeat="0x500">00</part>
+		<part name="wip-e8.bin" crc="bd2c080b"/>
+		<part name="wip-e9.bin" crc="4017a2a6"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,49 @@
+<misterromdescription>
+	<name>Quantum (prototype)</name>
+	<setname>quantump</setname>
+	<parent>quantum</parent>
+	<mameversion>0276</mameversion>
+	<rbf>quantum</rbf>
+	<year>1982</year>
+	<manufacturer>General Computer Corporation (Atari license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>trackball</joystick>
+	<special_controls>trackball</special_controls>
+	<num_buttons>0</num_buttons>
+	<buttons names="Start 1P,Start 2P,Left Coin,Right Coin,Aux Coin,Self Test,Pause" default="Start,R,Select,X,Y,,L"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="6,7" name="Coinage" ids="1C 1C,Free Play,2C 1C,1C 2C"/>
+		<dip bits="4,5" name="Right Coin" ids="x1,x5,x4,x6"/>
+		<dip bits="3" name="Left Coin" ids="x1,x2"/>
+		<dip bits="0,2" name="Bonus Coins" ids="None,1 each 5,1 each 4,None (3),None (4),1 each 3,2 each 4,None (7)"/>
+	</switches>
+
+	<rom index="0" zip="quantump.zip|quantum.zip" md5="none">
+		<interleave output="16">
+			<part name="quantump.2e" crc="176d73d3" map="01"/>
+			<part name="quantump.3e" crc="12fc631f" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="quantump.2f" crc="b64fab48" map="01"/>
+			<part name="quantump.3f" crc="a52a9433" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="quantump.2hj" crc="5b29cba3" map="01"/>
+			<part name="quantump.3hj" crc="c64fc03a" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="quantump.2k" crc="854f9c09" map="01"/>
+			<part name="quantump.3k" crc="1aac576c" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="quantump.2l" crc="1285b5e7" map="01"/>
+			<part name="quantump.3l" crc="e19de844" map="10"/>
+		</interleave>
+		<part name="136002-125.6h" crc="5903af03"/>
+	</rom>
+	<nvram index="4" size="256"/>
+</misterromdescription>

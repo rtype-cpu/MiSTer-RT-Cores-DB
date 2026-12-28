@@ -1,0 +1,62 @@
+<misterromdescription>
+	<name>Cosmic Chasm (set 1)</name>
+	<setname>cchasm</setname>
+	<mameversion>0276</mameversion>
+	<rbf>CosmicChasm</rbf>
+	<year>1983</year>
+	<manufacturer>Cinematronics / GCE</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>dial</joystick>
+	<special_controls>spinner</special_controls>
+	<num_buttons>3</num_buttons>
+	<buttons names="Fire,Thrust,Shield,Start 1P,Start 2P,Coin 1,Pause,Coin 2,Coin 3,Service,Tilt" default="A,B,X,Start,R,Select,L"></buttons>
+
+	<switches default="DF" base="0">
+		<dip bits="0" name="Lives" ids="5,3"/>
+		<dip bits="1,2" name="Bonus Life" ids="100000,80000,60000,40000"/>
+		<dip bits="3" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="4" name="Bonus Frequency" ids="Once,Every"/>
+		<dip bits="5" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="6" name="Coinage" ids="2 Coins/1 Credit,1 Coin/1 Credit"/>
+		<dip bits="7" name="Service Mode" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="cchasm.zip" md5="none">
+		<interleave output="16">
+			<part name="chasm.u4" crc="19244f25" map="01"/>
+			<part name="chasm.u12" crc="5d702c7d" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="chasm.u8" crc="56a7ce8a" map="01"/>
+			<part name="chasm.u16" crc="2e192db0" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="chasm.u3" crc="9c71c600" map="01"/>
+			<part name="chasm.u11" crc="a4eb59a5" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="chasm.u7" crc="8308dd6e" map="01"/>
+			<part name="chasm.u15" crc="9d3abf97" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="u2" crc="4e076ae7" map="01"/>
+			<part name="u10" crc="cc9e19ca" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="chasm.u6" crc="a96525d2" map="01"/>
+			<part name="chasm.u14" crc="8e426628" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="u1" crc="88b71027" map="01"/>
+			<part name="chasm.u9" crc="d90c9773" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="chasm.u5" crc="e4a58b7d" map="01"/>
+			<part name="chasm.u13" crc="877e849c" map="10"/>
+		</interleave>
+		<part name="2732.bin" crc="715adc4a"/>
+	</rom>
+</misterromdescription>

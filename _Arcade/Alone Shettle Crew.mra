@@ -1,0 +1,44 @@
+<misterromdescription>
+	<name>Alone Shettle Crew</name>
+	<setname>shettle</setname>
+	<parent>shettle</parent>
+	<mameversion>0289</mameversion>
+	<rbf>wiping</rbf>
+	<year>1984</year>
+	<manufacturer>New Digimatic</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Fire,-,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="00,04" base="0">
+		<dip bits="8,9" name="Coinage" ids="1C 1C,1C 2C,2C 1C,2C 2C"/>
+		<dip bits="10" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="12" name="Lives" ids="3,5"/>
+		<dip bits="7" name="Infinite Lives (Cheat)" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="shettle.zip" md5="none">
+		<part name="1.bin" crc="e2b25df4"/>
+		<part name="2.bin" crc="a24bf4ad"/>
+		<part name="3.bin" crc="b88e8213"/>
+		<part repeat="0x2000">00</part>
+		<part name="d.bin" crc="1e2e7365"/>
+		<part name="0.5d" crc="fa6261da"/>
+		<part repeat="0x1000">00</part>
+		<part name="4.bin" crc="c9da4245"/>
+		<part name="4.bin" crc="c9da4245"/>
+		<part name="e.bin" crc="a3cef381"/>
+		<part repeat="0x6000">00</part>
+		<part repeat="0x8000">00</part>
+		<part name="prom-4.2f" crc="befab139"/>
+		<part repeat="0x2E0">00</part>
+		<part name="prom-6.4h" crc="1abbc864"/>
+		<part name="prom-5.3r" crc="0f64edb9"/>
+		<part repeat="0x500">00</part>
+		<part name="prom-2.bin" crc="bd2c080b"/>
+		<part name="prom-3.bin" crc="4017a2a6"/>
+	</rom>
+</misterromdescription>

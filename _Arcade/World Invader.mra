@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>World Invader</name>
+	<setname>worldinv</setname>
+	<mameversion>0284</mameversion>
+	<rbf>BeamInvader</rbf>
+	<year>19??</year>
+	<manufacturer>bootleg (World Vending)</manufacturer>
+	<category>Shooter</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="04" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Bonus Life" ids="1000,2000,3000,4000"/>
+		<dip bits="5,6" name="Faster Bombs At" ids="49 Enemies,39 Enemies,29 Enemies,Never"/>
+	</switches>
+
+	<rom index="1"><part>04</part></rom>
+	<rom index="0" zip="worldinv.zip|beaminv.zip" md5="none">
+		<part name="0.e1" crc="f42045ab"/>
+		<part name="1.e2" crc="c0a20b43"/>
+		<part name="2.e3" crc="f0517aa5"/>
+		<part name="3.e5" crc="07e32db9"/>
+		<part name="4.e6" crc="3eebf757"/>
+		<part name="5.e7" crc="1c4f4ef6"/>
+		<part repeat="26624">00</part>
+	</rom>
+</misterromdescription>

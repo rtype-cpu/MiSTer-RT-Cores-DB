@@ -1,0 +1,50 @@
+<misterromdescription>
+	<name>D-Day (Jaleco, set 2)</name>
+	<setname>ddayjlca</setname>
+	<parent>ddayjlc</parent>
+	<mameversion>0289</mameversion>
+	<rbf>ddayjaleco</rbf>
+	<year>1984</year>
+	<manufacturer>Jaleco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Service,Pause" default="A,B,Start,R,Select,,,L"></buttons>
+
+	<switches default="80,00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,4" name="Coin A" ids="4c/1cr,3c/1cr,2c/1cr,1c/1cr,2c/3cr,1c/2cr,1c/3cr,Free Play" values="3,2,1,0,6,4,5,7"/>
+		<dip bits="5" name="Extend" ids="30K,50K"/>
+		<dip bits="6" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="7" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="8,10" name="Coin B" ids="4c/1cr,3c/1cr,2c/1cr,1c/1cr,2c/3cr,1c/2cr,1c/3cr,Free Play" values="3,2,1,0,6,4,5,7"/>
+	</switches>
+
+	<rom index="0" zip="ddayjlca.zip|ddayjlc.zip" md5="none">
+		<part name="1a" crc="d8e4f3d4"/>
+		<part name="2" crc="f40ea53e"/>
+		<part name="3" crc="0780ef60"/>
+		<part name="4" crc="75991a24"/>
+		<part name="5" crc="299b05f2"/>
+		<part name="6" crc="38ae2616"/>
+		<part name="7" crc="4210f6ef"/>
+		<part name="8" crc="91a32130"/>
+		<part name="9" crc="ccb82f09"/>
+		<part name="10" crc="5452aba1"/>
+		<part name="11" crc="fe4de019"/>
+		<part name="16" crc="a167fe9a"/>
+		<part name="17" crc="13ffe662"/>
+		<part name="18" crc="debe6531"/>
+		<part name="19" crc="5816f947"/>
+		<part name="14" crc="2c0e9bbe"/>
+		<part name="15" crc="a6eeaa50"/>
+		<part name="12" crc="7f7afe80"/>
+		<part name="13" crc="f169b93f"/>
+		<part name="4l.bin" crc="2c3fa534"/>
+		<part name="5p.bin" crc="4fd96b26"/>
+		<part name="4m.bin" crc="e0ab9a8f"/>
+		<part name="5n.bin" crc="61d85970"/>
+		<part name="3l.bin" crc="da6fe846"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,38 @@
+<misterromdescription>
+	<name>Megadon</name>
+	<setname>megadon</setname>
+	<parent>megadon</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1982</year>
+	<manufacturer>Epos Corporation (Photar Industries license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Fire,Button 2,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="28" base="0">
+		<dip bits="0" name="Coinage" ids="1c/1cr,1c/2cr"/>
+		<dip bits="4,6" name="Lives" ids="3,4,5,6" values="0,1,4,5"/>
+		<dip bits="1" name="Fuel Consumption" ids="Slow,Fast"/>
+		<dip bits="5" name="Enemy Fire Rate" ids="Fast,Slow"/>
+		<dip bits="2" name="Rotation" ids="Fast,Slow"/>
+		<dip bits="3" name="ERG" ids="Hard,Easy"/>
+		<dip bits="7" name="Game Mode" ids="Arcade,Contest"/>
+	</switches>
+
+	<rom index="1"><part>C4</part></rom>
+	<rom index="0" zip="megadon.zip" md5="none">
+		<part name="2732u10b.bin" crc="af8fbe80"/>
+		<part name="2732u09b.bin" crc="097d1e73"/>
+		<part name="2732u08b.bin" crc="526784da"/>
+		<part name="2732u07b.bin" crc="5b060910"/>
+		<part name="2732u06b.bin" crc="8ac8af6d"/>
+		<part name="2732u05b.bin" crc="052bb603"/>
+		<part name="2732u04b.bin" crc="9b8b7e92"/>
+		<part name="2716u11b.bin" crc="599b8b61"/>
+		<part repeat="0x800">FF</part>
+		<part name="74s288.bin" crc="c779ea99"/>
+	</rom>
+</misterromdescription>

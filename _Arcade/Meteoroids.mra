@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Meteoroids</name>
+	<setname>meteor</setname>
+	<parent>spcforce</parent>
+	<mameversion>0289</mameversion>
+	<rbf>spaceforce</rbf>
+	<year>1981</year>
+	<manufacturer>Venture Line</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,Start,R,Select,X,,L"></buttons>
+
+	<switches default="2A" base="0">
+		<dip bits="0,1" name="Coin A" ids="2C 1C,1C 1C,1C 2C,Free Play" values="0,2,1,3"/>
+		<dip bits="2" name="Coin B" ids="1C 3C,1C 6C"/>
+		<dip bits="3,4" name="Lives" ids="2,3,4,5"/>
+		<dip bits="5" name="Bonus Life" ids="Off,On"/>
+		<dip bits="6" name="Unknown" ids="Off,On"/>
+		<dip bits="7" name="Unknown 2" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="meteor.zip|spcforce.zip" md5="a4cec934fd421f3c04e7f4fb13539e92">
+		<part name="vm1" crc="894fe9b1"/>
+		<part name="vm2" crc="28685a68"/>
+		<part name="vm3" crc="c88fb12a"/>
+		<part name="vm4" crc="c5b073b9"/>
+		<part repeat="0x800">00</part>
+		<part name="vm6" crc="9969ec43"/>
+		<part name="vm7" crc="39f43ac2"/>
+		<part name="vm8" crc="a0508de3"/>
+		<part name="vm5" crc="b14ccd57"/>
+		<part repeat="0x800">00</part>
+		<part name="rm1v" crc="d621fe96"/>
+		<part name="rm2v" crc="b3981251"/>
+		<part name="gm1v" crc="d44617e8"/>
+		<part name="gm2v" crc="0997d945"/>
+		<part name="bm1v" crc="cc97c890"/>
+		<part name="bm2v" crc="2858cf5c"/>
+	</rom>
+</misterromdescription>

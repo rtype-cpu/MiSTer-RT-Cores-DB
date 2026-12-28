@@ -1,0 +1,50 @@
+<misterromdescription>
+	<name>Cat and Mouse (type 02 program)</name>
+	<setname>catnmous</setname>
+	<parent>catnmous</parent>
+	<mameversion>0289</mameversion>
+	<rbf>catnmouse</rbf>
+	<year>1982</year>
+	<manufacturer>Zaccaria</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin A,Coin B,Coin C,Service,Tilt,Pause" default="A,Start,R,Select,,,,,L"></buttons>
+
+	<switches default="90,CF" base="0">
+		<dip bits="0,1" name="Coin A" ids="1 Coin 1 Credit,1 Coin 2 Credits,1 Coin 3 Credits,1 Coin 5 Credits"/>
+		<dip bits="2,3" name="Coin B" ids="1 Coin 2 Credits,1 Coin 3 Credits,1 Coin 5 Credits,1 Coin 7 Credits"/>
+		<dip bits="4,5" name="Lives" ids="2,3,4,5"/>
+		<dip bits="6" name="Infinite Lives" ids="Off,On"/>
+		<dip bits="7" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="8" name="Free Play" ids="No Win Play,Win Play"/>
+		<dip bits="11,12" name="Difficulty" ids="Easy,Medium,Difficult,Very Difficult"/>
+		<dip bits="13,14" name="Bonus Life" ids="Off,20000,24000,28000"/>
+		<dip bits="15" name="Coin C" ids="2 Coins 1 Credit,1 Coin 1 Credit"/>
+	</switches>
+
+	<rom index="0" zip="catnmous.zip" md5="none">
+		<part name="cat_n_mouse_type_02_mem_n_1.7c" crc="d26ec566"/>
+		<part name="cat_n_mouse_type_02_mem_n_2.6c" crc="02a7e36c"/>
+		<part name="cat_n_mouse_type_02_mem_n_3.5c" crc="ee9f90ee"/>
+		<part name="cat_n_mouse_type_02_mem_n_4.3c" crc="71b97af9"/>
+		<part name="cat_n_mouse_type_02_mem_n_5.2c" crc="887a1da2"/>
+		<part name="cat_n_mouse_type_02_mem_n_6.7b" crc="22e045e9"/>
+		<part name="cat_n_mouse_type_02_mem_n_7.6b" crc="af330ad2"/>
+		<part name="cat_n_mouse_type_02_mem_n_8.5b" crc="c7d38401"/>
+		<part name="cat_n_mouse_type_02_mem_n_9.3b" crc="c4a33f20"/>
+		<part name="cat_n_mouse_type_02_mem_n_10-11.2b" crc="3f7d4b89"/>
+		<part repeat="0x800">00</part>
+		<part name="cat_n_mouse_type_01_mem_n_8g.8g" crc="2b180d4a"/>
+		<part name="cat_n_mouse_type_01_mem_n_10g.10g" crc="e5259f9b"/>
+		<part name="cat_n_mouse_type_01_mem_n_11g.11g" crc="2999f378"/>
+		<part repeat="0x800">00</part>
+		<part name="cat_n_mouse_type_01_mem_n_14l.14l" crc="83502383"/>
+		<part name="82s100.10m" crc="6b724cdb"/>
+		<part repeat="0xF0B">00</part>
+		<part name="cat_n_mouse_sound_01_mem_n_1f.1f" crc="473c44de"/>
+		<part name="cat_n_mouse_sound_01_mem_n_1d.1d" crc="f65cb9d0"/>
+		<part name="cat_n_mouse_sound_01_mem_n_1e.1e" crc="1bd90c93"/>
+	</rom>
+</misterromdescription>

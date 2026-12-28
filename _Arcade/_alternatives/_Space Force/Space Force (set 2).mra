@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Space Force (set 2)</name>
+	<setname>spcforc2</setname>
+	<parent>spcforce</parent>
+	<mameversion>0289</mameversion>
+	<rbf>spaceforce</rbf>
+	<year>1980</year>
+	<manufacturer>Elcon (bootleg?)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,Start,R,Select,X,,L"></buttons>
+
+	<switches default="2A" base="0">
+		<dip bits="0,1" name="Coin A" ids="2C 1C,1C 1C,1C 2C,Free Play" values="0,2,1,3"/>
+		<dip bits="2" name="Coin B" ids="1C 3C,1C 6C"/>
+		<dip bits="3,4" name="Lives" ids="2,3,4,5"/>
+		<dip bits="5" name="Bonus Life" ids="Off,On"/>
+		<dip bits="6" name="Unknown" ids="Off,On"/>
+		<dip bits="7" name="Unknown 2" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="spcforc2.zip|spcforce.zip" md5="cee94a68642ae6dfa9d78f8aa082f9d0">
+		<part name="spacefor.1a" crc="ef6fdccb"/>
+		<part name="spacefor.1c" crc="44bd1cdd"/>
+		<part name="spacefor.2a" crc="fcbc7df7"/>
+		<part name="vm4" crc="c5b073b9"/>
+		<part repeat="0x800">00</part>
+		<part name="spacefor.3c" crc="9fd52301"/>
+		<part name="spacefor.4a" crc="89aefc0a"/>
+		<part name="m8v4f.4c" crc="f805c3cd"/>
+		<part name="vm5.k10" crc="8820913c"/>
+		<part repeat="0x800">00</part>
+		<part name="spacefor.6s" crc="848ae522"/>
+		<part name="rm2v1.7s" crc="fbbfa05a"/>
+		<part name="spacefor.6p" crc="95446911"/>
+		<part name="gm2v1.7p" crc="0cd89ce2"/>
+		<part name="bm1v2.6m" crc="130869ce"/>
+		<part name="bm2v1.7m" crc="472f0a9b"/>
+	</rom>
+</misterromdescription>

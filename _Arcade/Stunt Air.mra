@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Stunt Air</name>
+	<setname>stuntair</setname>
+	<parent>stuntair</parent>
+	<mameversion>0276</mameversion>
+	<rbf>stuntair</rbf>
+	<year>1983</year>
+	<manufacturer>Nuova Videotron</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Fast Shot,Slow Shot,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="A0,19" base="0">
+		<dip bits="0,1" name="Coin 1" ids="1 Coin 1 Play,2 Coins 1 Play,1 Coin 2 Plays,1 Coin 1 Play - 2 Coins 3 Plays"/>
+		<dip bits="2,3" name="Coin 2" ids="1 Coin 1 Play,2 Coins 1 Play,1 Coin 2 Plays,1 Coin 1 Play - 2 Coins 3 Plays"/>
+		<dip bits="4,5" name="Bonus Life" ids="10000 20000,30000 50000,20000 30000,50000 100000"/>
+		<dip bits="6,7" name="Lives" ids="2,4,3,5"/>
+		<dip bits="8,9" name="Difficulty" ids="Easy,Normal,Hard,Hardest"/>
+		<dip bits="10" name="Infinite Lives (cheat)" ids="Off,On"/>
+		<dip bits="11" name="Clear Scores at Power On" ids="On,Off"/>
+		<dip bits="12" name="Clear Credits and Scores" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="stuntair.zip" md5="none">
+		<part name="stuntair.a0" crc="f61c4a1d"/>
+		<part name="stuntair.a1" crc="1546f041"/>
+		<part name="stuntair.a3" crc="63d00b97"/>
+		<part name="stuntair.a4" crc="01fe2697"/>
+		<part name="stuntair.a6" crc="6704d05c"/>
+		<part name="stuntair.e14" crc="641fc9db"/>
+		<part name="stuntair.a9" crc="bfd861f5"/>
+		<part name="stuntair.a11" crc="421fef4c"/>
+		<part name="stuntair.a12" crc="e6ee7489"/>
+		<part name="stuntair.a13" crc="bfdc0d38"/>
+		<part name="stuntair.a15" crc="4531cab5"/>
+		<part name="dm74s287n.11m" crc="d330ff90"/>
+		<part name="dm74s287n.11l" crc="6c98f964"/>
+		<part name="dm74s288n.7a" crc="5779e751"/>
+	</rom>
+	<nvram index="4" size="2048"/>
+</misterromdescription>

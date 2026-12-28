@@ -1,0 +1,44 @@
+<misterromdescription>
+	<name>Android (prototype, early build)</name>
+	<setname>androidpo</setname>
+	<parent>androidp</parent>
+	<mameversion>0289</mameversion>
+	<rbf>himeshikibu</rbf>
+	<year>1987</year>
+	<manufacturer>Nasco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,R,Select,Y,L"></buttons>
+
+	<switches default="FB,FC" base="0">
+		<dip bits="2,3" name="Lives" ids="1,2,3,4" values="3,1,2,0"/>
+		<dip bits="8,10" name="Coinage" ids="6c/1cr,5c/1cr,4c/1cr,1c/1cr,1c/2cr,1c/3cr,1c/4cr" values="0,1,2,4,5,6,7"/>
+		<dip bits="0" name="Unknown 1-1" ids="On,Off"/>
+		<dip bits="1" name="Unknown 1-2" ids="On,Off"/>
+		<dip bits="4" name="Unknown 1-5" ids="On,Off"/>
+		<dip bits="5" name="Unknown 1-6" ids="On,Off"/>
+		<dip bits="6" name="Unknown 1-7" ids="On,Off"/>
+		<dip bits="7" name="Unknown 1-8" ids="On,Off"/>
+		<dip bits="11" name="Unknown 2-4" ids="On,Off"/>
+		<dip bits="12" name="Unknown 2-5" ids="On,Off"/>
+		<dip bits="13" name="Unknown 2-6" ids="On,Off"/>
+		<dip bits="14" name="Unknown 2-7" ids="On,Off"/>
+		<dip bits="15" name="Unknown 2-8" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="androidpo.zip|androidp.zip" md5="none">
+		<part name="mitsubishi__ad1__m5l27256k.toppcb.k1" crc="25ab85eb"/>
+		<part name="mitsubishi__ad-3__m5l27256k.toppcb.g1" crc="6cf5f48a"/>
+		<part name="mitsubishi__ad2__m5l27256k.toppcb.j1" crc="e41426be"/>
+		<part name="mitsubishi__ad-4__m5l27256k.toppcb.n6" crc="13c38fe4"/>
+		<part name="mitsubishi__ad-5__m5l27512k.toppcb.f5" crc="4c72a930"/>
+		<part name="mitsubishi__ad-5__m5l27512k.toppcb.f5" crc="4c72a930"/>
+		<part name="mitsubishi__ad-6__m5l27512k.botpcb.def9" crc="5e42984e"/>
+		<part name="mitsubishi__ad-7__m5l27512k.botpcb.bc9" crc="611ff400"/>
+		<part name="mitsubishi__ad-6__m5l27512k.botpcb.def9" crc="5e42984e"/>
+		<part name="mitsubishi__ad-7__m5l27512k.botpcb.bc9" crc="611ff400"/>
+		<part repeat="393216">FF</part>
+	</rom>
+</misterromdescription>

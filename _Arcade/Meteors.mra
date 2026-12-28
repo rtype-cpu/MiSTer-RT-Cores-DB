@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Meteors</name>
+	<setname>meteors</setname>
+	<parent>spcforce</parent>
+	<mameversion>0289</mameversion>
+	<rbf>spaceforce</rbf>
+	<year>1981</year>
+	<manufacturer>Amusement World</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>horizontal</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,Start,R,Select,X,,L"></buttons>
+
+	<switches default="2A" base="0">
+		<dip bits="0,1" name="Coin A" ids="2C 1C,1C 1C,1C 2C,Free Play" values="0,2,1,3"/>
+		<dip bits="2" name="Coin B" ids="1C 3C,1C 6C"/>
+		<dip bits="3,4" name="Lives" ids="2,3,4,5"/>
+		<dip bits="5" name="Bonus Life" ids="Off,On"/>
+		<dip bits="6" name="Unknown" ids="Off,On"/>
+		<dip bits="7" name="Unknown 2" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="meteors.zip|spcforce.zip" md5="e1fdb471323eac6efea827eb9220ee75">
+		<part name="1hz1_2.1ab" crc="86de2a63"/>
+		<part name="2hz1_2.1cd" crc="7ef2c421"/>
+		<part name="3hz1_2.2ab" crc="6d631f33"/>
+		<part name="4hz1_2.2cd" crc="48cb5acc"/>
+		<part repeat="0x800">00</part>
+		<part name="6hz1_2.3cd" crc="39541265"/>
+		<part name="7hz1_2.4ab" crc="e718e807"/>
+		<part name="mbv21_2.4cd" crc="f805c3cd"/>
+		<part name="vms.10l" crc="b14ccd57"/>
+		<part repeat="0x800">00</part>
+		<part name="rm1h1_2.6st" crc="409fef31"/>
+		<part name="rm2h1_2.7st" crc="b3981251"/>
+		<part name="gm1h1_2.6pr" crc="0b85c282"/>
+		<part name="gm2h1_2.7pr" crc="0997d945"/>
+		<part name="bm1h1_2.6nm" crc="f9501c8e"/>
+		<part name="bm2h1_2.7nm" crc="2858cf5c"/>
+	</rom>
+</misterromdescription>

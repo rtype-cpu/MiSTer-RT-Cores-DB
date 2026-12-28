@@ -1,0 +1,41 @@
+<misterromdescription>
+	<name>Joyful Road (Japan)</name>
+	<setname>joyfulr</setname>
+	<parent>joyfulr</parent>
+	<mameversion>0289</mameversion>
+	<rbf>joyfulroad</rbf>
+	<year>1983</year>
+	<manufacturer>SNK</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Hand Left,Hand Right,Start 1P,Start 2P,Coin,Service,Pause" default="Y,A,Start,R,Select,,L"></buttons>
+
+	<switches default="00,08" base="0">
+		<dip bits="0" name="Continue at last place" ids="Off,On"/>
+		<dip bits="1,4" name="Coinage" ids="1c/1cr,1c/2cr,1c/3cr,1c/4cr,1c/5cr,1c/6cr,1c/7cr,1c/8cr,2c/1cr,2c/3cr,3c/1cr,3c/2cr"/>
+		<dip bits="5,7" name="1st Bonus" ids="10K,20K,30K,40K,50K,60K,70K,None"/>
+		<dip bits="8,9" name="2nd Bonus after" ids="30K,40K,100K,None"/>
+		<dip bits="10,11" name="Lives" ids="1,2,3,5"/>
+		<dip bits="12" name="Freeze" ids="Off,On"/>
+		<dip bits="13" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="14" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="15" name="Bonus every 2nd" ids="No,Yes"/>
+	</switches>
+
+	<rom index="0" zip="joyfulr.zip" md5="none">
+		<part name="m1j.10e" crc="1fe86e25"/>
+		<part name="m2j.10d" crc="b144b9a6"/>
+		<part name="mu.2j" crc="420adbd4"/>
+		<part name="s1.10a" crc="c0bcc301"/>
+		<part name="s2.10b" crc="96aa11ca"/>
+		<part name="b1.2c" crc="8ce3a403"/>
+		<part name="b2.2b" crc="0df28913"/>
+		<part name="f1j.1g" crc="93c3c17e"/>
+		<part name="f2j.3g" crc="b3fb5bd2"/>
+		<part name="f3j.5g" crc="772a7527"/>
+		<part name="h" crc="332584de"/>
+		<part name="a2001.clr" crc="1b16b907"/>
+	</rom>
+</misterromdescription>

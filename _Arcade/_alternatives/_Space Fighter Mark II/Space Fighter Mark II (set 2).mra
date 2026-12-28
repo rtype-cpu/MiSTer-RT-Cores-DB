@@ -1,0 +1,38 @@
+<misterromdescription>
+	<name>Space Fighter Mark II (set 2)</name>
+	<setname>spfghmk22</setname>
+	<parent>spfghmk2</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astrofighter</rbf>
+	<year>1979</year>
+	<manufacturer>Data East</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="1" name="Lives" ids="3,5"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr" values="0,1,2"/>
+		<dip bits="4,5" name="Free Credit" ids="2000,3000,4000,5000"/>
+		<dip bits="6" name="Kill Saucer after Invaders" ids="No,Yes"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="spfghmk22.zip|spfghmk2.zip" md5="none">
+		<part repeat="0x2400">FF</part>
+		<part name="2708mkii.5e" crc="27d7060d"/>
+		<part name="2708mkii.5d" crc="6ccb3b0a"/>
+		<part name="2708mkii.5c" crc="68eb0ad5"/>
+		<part name="2708mkii.4h" crc="ea8d1f2f"/>
+		<part name="2708mkii.4e" crc="6e7f00ae"/>
+		<part name="2708mkii.4d" crc="29501dba"/>
+		<part name="2708mkii.4c" crc="9bd589a6"/>
+		<part repeat="0x100">00</part>
+		<part name="709-5.1a" crc="61329fd1" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

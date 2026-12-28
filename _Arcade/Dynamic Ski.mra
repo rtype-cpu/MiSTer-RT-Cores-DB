@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Dynamic Ski</name>
+	<setname>dynamski</setname>
+	<parent>dynamski</parent>
+	<mameversion>0289</mameversion>
+	<rbf>chinesehero</rbf>
+	<year>1984</year>
+	<manufacturer>Taiyo System (Nichibutsu license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,Start,R,Select,,,L"></buttons>
+
+	<switches default="05" base="0">
+		<dip bits="0,1" name="Unknown 1" ids="0,1,2,3"/>
+		<dip bits="2" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="3,4" name="Coinage" ids="3c/1cr,2c/1cr,1c/1cr,1c/2cr" values="3,2,0,1"/>
+		<dip bits="5" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="6" name="Unknown 2" ids="Off,On"/>
+		<dip bits="7" name="Unknown 3" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="dynamski.zip" md5="none">
+		<part name="dynski.1" crc="30191160"/>
+		<part name="dynski.2" crc="5e08a0b0"/>
+		<part name="dynski.3" crc="29cfd740"/>
+		<part name="dynski.4" crc="e1d47776"/>
+		<part name="dynski.5" crc="e39aba1b"/>
+		<part name="dynski.6" crc="95780608"/>
+		<part name="dynski.7" crc="b88d328b"/>
+		<part name="dynski.8" crc="8db5e691"/>
+		<part repeat="0x10000">00</part>
+		<part name="dynski8.3e" crc="32c354dc"/>
+		<part name="dynski9.2e" crc="80a6290c"/>
+		<part repeat="0x4000">00</part>
+		<part name="dynski5.14b" crc="aa4ac6e2"/>
+		<part name="dynski6.15b" crc="47e76886"/>
+		<part name="dynski7.14d" crc="a153dfa9"/>
+		<part repeat="0x6000">00</part>
+		<part name="dynskic.15g" crc="9333a5e4"/>
+		<part name="dynskic.15f" crc="3869514b"/>
+		<part name="dynski.4g" crc="761fe465"/>
+		<part name="dynski.11e" crc="e625aa09"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,30 @@
+<misterromdescription>
+	<name>Five a Side Soccer (ver UAA)</name>
+	<setname>fiveside</setname>
+	<mameversion>0276</mameversion>
+	<rbf>fiveaside</rbf>
+	<year>1995</year>
+	<manufacturer>Konami</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (simultaneous)</players>
+	<joystick>Trackball</joystick>
+	<special_controls>trackball</special_controls>
+	<num_buttons>1</num_buttons>
+	<buttons names="Kick,Fast Roll (added),Start 1P,Start VS,Coin,Service,Test,Pause" default="A,B,Start,R,Select,,,L"></buttons>
+
+	<rom index="0" zip="fiveside.zip" md5="none">
+		<interleave output="32">
+			<part name="479uaa01.bin" crc="1bc4893d" map="0001"/>
+			<part name="479uaa02.bin" crc="ae74a6d0" map="0010"/>
+			<part name="479uaa03.bin" crc="5c0b176f" map="0100"/>
+			<part name="479uaa04.bin" crc="01a3e4cb" map="1000"/>
+		</interleave>
+		<part name="479_a06.bin" crc="8d6ac8a2"/>
+		<part name="479_a07.bin" crc="75835df8"/>
+		<part name="479_a05.bin" crc="251ae299"/>
+		<part name="fiveside.nv" crc="aad11072"/>
+	</rom>
+	<nvram index="4" size="128"/>
+</misterromdescription>

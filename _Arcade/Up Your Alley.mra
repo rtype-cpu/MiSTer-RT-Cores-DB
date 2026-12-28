@@ -1,0 +1,77 @@
+<misterromdescription>
+	<name>Up Your Alley</name>
+	<region>USA</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>upyoural</setname>
+	<parent>upyoural</parent>
+	<rbf>UpYourAlley</rbf>
+	<mameversion>0276</mameversion>
+	<year>1987</year>
+	<manufacturer>Cinematronics</manufacturer>
+	<category>Sports - Bowling</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<joystick>analog</joystick>
+	<special_controls>two analog sticks</special_controls>
+	<num_buttons>4</num_buttons>
+	<buttons names="Arrow Left,Arrow Right,Man Left,Man Right,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Start,R,Select,-,-,L"/>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="upyoural.zip" md5="7bdfdcf38ce92d6526f2757edb474199">
+		<!-- master processor -->
+		<part name="03-14168-01_uya_chk-ec46.u101" crc="82bf3b7a"/>
+		<part name="03-14168-01_uya_chk-ec46.u101" crc="82bf3b7a"/>
+		<part name="03-14169-01_uya_chk-06e9.u102" crc="e1681268"/>
+		<part name="03-14170-01_uya_chk-abf4.u103" crc="0d36aa78"/>
+		<part name="03-14171-01_uya_chk-9e1d.u104" crc="a4473886"/>
+		<part name="03-14172-01_uya_chk-ec21.u105" crc="4cad86a4"/>
+		<part name="03-14173-01_uya_chk-dc8a.u106" crc="26f4848e"/>
+		<part name="03-14174-01_uya_chk-96f3.u107" crc="fd087cc7"/>
+		<!-- slave processor -->
+		<part name="03-14150-01_uya_chk-3c1d.u3" crc="3fee63ae"/>
+		<part name="03-14150-01_uya_chk-3c1d.u3" crc="3fee63ae"/>
+		<part name="03-14151-01_uya_chk-05a7.u4" crc="d302b5d1"/>
+		<part name="03-14152-01_uya_chk-c686.u5" crc="79bdb24d"/>
+		<part name="03-14153-01_uya_chk-9254.u6" crc="f0b15d68"/>
+		<part name="03-14154-01_uya_chk-2d51.u7" crc="6974036c"/>
+		<part name="03-14155-01_uya_chk-42b6.u8" crc="a4357b5a"/>
+		<part name="03-14156-01_uya_chk-43e3.u9" crc="6d74274e"/>
+		<!-- characters, background map -->
+		<part name="03-14165-01_uya_chk-72ca.u93" crc="e8addd70"/>
+		<part name="03-14166-01_uya_chk-9f27.u94" crc="3fd3be09"/>
+		<part name="03-14167-01_uya_chk-0151.u95" crc="37088dd1"/>
+		<part repeat="0x4000">00</part>
+		<part name="03-14164-01_uya_chk-e1d0.u92" crc="a020eab5"/>
+		<part name="03-14164-01_uya_chk-e1d0.u92" crc="a020eab5"/>
+		<part name="03-14159-01_uya_chk-ca48.u69" crc="79abb979"/>
+		<part name="03-14159-01_uya_chk-ca48.u69" crc="79abb979"/>
+		<part repeat="0x4000">00</part>
+		<part name="03-14158-01_uya_chk-18c8.u68" crc="0c583385"/>
+		<part name="03-14158-01_uya_chk-18c8.u68" crc="0c583385"/>
+		<part name="03-14162-01_uya_chk-10e0.u90" crc="0e1769e3"/>
+		<part name="03-14162-01_uya_chk-10e0.u90" crc="0e1769e3"/>
+		<part name="03-14157-01_uya_chk-1727.u67" crc="d30a385d"/>
+		<part name="03-14161-01_uya_chk-010f.u89" crc="5c17401e"/>
+		<!-- settings, then the battery RAM as the game leaves it after "erase all player statistics" -->
+		<part name="eeprom-upyoural.bin" crc="8c622ba1"/>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part repeat="0x3dd0">00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part>43 49 4E FF FF FF 67 00 79 00 30 01 C7 00 2D 02 07 00 46 00 14 00 19 00 28 00 D1 02 00 00 67 00 67 00 4E 00 4E 00 4E 00 00 00 00 00 00 00</part>
+		<part repeat="0x34">00</part>
+		<part>01 00</part>
+	</rom>
+	<nvram index="4" size="16512"/>
+</misterromdescription>

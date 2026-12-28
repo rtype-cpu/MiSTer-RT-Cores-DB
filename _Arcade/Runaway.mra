@@ -1,0 +1,26 @@
+<misterromdescription>
+	<name>Runaway</name>
+	<setname>runaways</setname>
+	<parent>runaways</parent>
+	<mameversion>0289</mameversion>
+	<rbf>dai3wakusei</rbf>
+	<year>1979</year>
+	<manufacturer>Sun Electronics</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="High Speed,Start 1P,Start 2P,Coin,Test,Pause" default="A,Start,R,Select,,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="4" name="Switch 7 (unknown)" ids="Off,On"/>
+		<dip bits="5" name="Lives" ids="4,3"/>
+	</switches>
+
+	<rom index="1"><part>08 00 00</part></rom>
+	<rom index="0" zip="runaways.zip" md5="none">
+		<part name="gf10" crc="3d8ace0a"/>
+		<part name="gf11" crc="a67b889f"/>
+		<part name="gf12" crc="10350c4c"/>
+	</rom>
+</misterromdescription>

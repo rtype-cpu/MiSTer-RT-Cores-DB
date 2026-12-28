@@ -1,0 +1,50 @@
+<misterromdescription>
+	<!-- Prototype. Marked as not working properly in MAME. PATCHED: 17 bytes of the program are changed so that the coin settings work. -->
+	<name>Dynamic Trial 7</name>
+	<setname>dt7</setname>
+	<rbf>dynamictrial7</rbf>
+	<mameversion>0289</mameversion>
+	<year>1993</year>
+	<manufacturer>Toaplan</manufacturer>
+	<category>Racing</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="Accelerator,Brake,Weapon,Start,Coin,Coin Slot 2,Service Coin,Tilt,Test Switch,Pause" default="A,B,X,Start,Select,Y,L,-,-,R"/>
+	<rom index="0" zip="dt7.zip" md5="none">
+		<part name="main.11" crc="01646c22"/>
+		<part name="2.21" crc="a08e25ed"/>
+		<part name="3a.49" crc="ba8e378c"/>
+		<part name="3b.50" crc="a9e4c6c7"/>
+		<part name="3c.51" crc="ffc6fa95"/>
+		<part name="3d.52" crc="3faaa3e7"/>
+		<part name="4a.30" crc="53627ea6"/>
+		<part name="4b.31" crc="a7e20eb4"/>
+		<part name="4c.32" crc="ad0fc76a"/>
+		<part name="4d.33" crc="280f97af"/>
+		<part name="7adpcm.37" crc="aefce555"/>
+		<part name="7text.115" crc="7fb47a44"/>
+		<!-- coin routine: its reads of the coin tables land 100h too low; the number per country gets the missing 100h. Every byte is explained in README.md -->
+		<patch offset="0x2abdd">01</patch>
+		<patch offset="0x2b11d">01</patch>
+		<patch offset="0x2b11f">01</patch>
+		<patch offset="0x2b121">01</patch>
+		<patch offset="0x2b123">01</patch>
+		<patch offset="0x2b125">01</patch>
+		<patch offset="0x2b127">01</patch>
+		<patch offset="0x2b129">01</patch>
+		<patch offset="0x2b12b">01</patch>
+		<patch offset="0x2b12d">01</patch>
+		<patch offset="0x2b12f">01</patch>
+		<patch offset="0x2b131">01</patch>
+		<patch offset="0x2b133">01</patch>
+		<patch offset="0x2b135">01</patch>
+		<patch offset="0x2b137">01</patch>
+		<patch offset="0x2b139">01</patch>
+		<patch offset="0x2b13b">01</patch>
+	</rom>
+	<nvram index="4" size="512"/>
+</misterromdescription>

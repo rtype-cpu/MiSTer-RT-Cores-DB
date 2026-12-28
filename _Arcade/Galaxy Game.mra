@@ -1,0 +1,27 @@
+<misterromdescription>
+	<name>Galaxy Game</name>
+	<setname>galgame</setname>
+	<rbf>galgame</rbf>
+	<mameversion>0276</mameversion>
+	<year>1971</year>
+	<manufacturer>Computer Recreations, Inc</manufacturer>
+	<category>Shooter</category>
+	<region>USA</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="Torpedo,Thrust,Hyperspace,1 Player,2 Players,Coin 10c,Coin 25c,Pause,Gravity Switch,Sun Switch,Speed Switch" default="A,B,X,Start,Y,Select,R,L"/>
+	<switches default="00">
+		<dip name="Gravity" bits="0" ids="Positive,Negative"/>
+		<dip name="Sun" bits="1" ids="Sun and Gravity,No Sun"/>
+		<dip name="Speed" bits="2" ids="Slow,Fast"/>
+		<dip name="Players" bits="3" ids="Two,One"/>
+		<dip name="Free Play" bits="4" ids="Off,On"/>
+	</switches>
+	<rom index="0" zip="galgame.zip" md5="none">
+		<part name="sw97.lst" crc="838018a5"/>
+	</rom>
+</misterromdescription>

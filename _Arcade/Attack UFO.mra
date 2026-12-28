@@ -1,0 +1,32 @@
+<misterromdescription>
+	<name>Attack UFO</name>
+	<setname>attckufo</setname>
+	<rbf>attackufo</rbf>
+	<mameversion>0276</mameversion>
+	<year>1980</year>
+	<manufacturer>Ryoto Electric Co.</manufacturer>
+	<category>Shooter</category>
+	<region>Japan</region>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,X,Select,L"/>
+	<switches default="0C">
+		<dip name="Ships" bits="0,1" ids="3,4,5,6"/>
+		<dip name="Bonus Ship" bits="2" ids="1500,1000"/>
+		<dip name="Unused" bits="3" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="attckufo.zip" md5="none">
+		<part name="1" crc="b32a36ab"/>
+		<part name="2" crc="35fc8424"/>
+		<part name="3" crc="6341c8c4"/>
+		<part name="4" crc="1ed1d93f"/>
+		<part name="5" crc="3380e0f4"/>
+		<part name="6" crc="8103e031"/>
+		<part name="7" crc="43a41012"/>
+		<part name="8" crc="9ce93eb0"/>
+	</rom>
+</misterromdescription>

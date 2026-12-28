@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>Space Fighter Mark II (set 1)</name>
+	<setname>spfghmk2</setname>
+	<parent>spfghmk2</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astrofighter</rbf>
+	<year>1979</year>
+	<manufacturer>Data East</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="1" name="Lives" ids="3,5"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr" values="0,1,2"/>
+		<dip bits="4,5" name="Free Credit" ids="1500,2000,2500,3000"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="spfghmk2.zip" md5="none">
+		<part repeat="0x2400">FF</part>
+		<part name="2708.5e" crc="cd5f66de"/>
+		<part name="2708.5d" crc="385cca72"/>
+		<part name="2708.5c" crc="e6eaac70"/>
+		<part name="2708.4h" crc="27945183"/>
+		<part name="2708.4e" crc="2115e25f"/>
+		<part name="2708.4d" crc="b9655874"/>
+		<part name="2708.4c" crc="7d67f6b5"/>
+		<part repeat="0x100">00</part>
+		<part name="709-5.1a" crc="61329fd1" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

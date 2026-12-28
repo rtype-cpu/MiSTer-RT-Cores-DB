@@ -1,0 +1,28 @@
+<misterromdescription>
+	<name>Alien Invaders</name>
+	<setname>alinvade</setname>
+	<rbf>alieninvaders</rbf>
+	<mameversion>0276</mameversion>
+	<year>1980</year>
+	<manufacturer>Forbes?</manufacturer>
+	<category>Shooter</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,X,Select,L"/>
+	<switches default="05">
+		<dip name="Lives" bits="0,1" ids="3,4,5,6"/>
+		<dip name="Bonus Life" bits="2" ids="13200,10000"/>
+	</switches>
+	<rom index="0" zip="alinvade.zip" md5="none">
+		<part name="alien28.708" crc="de376295"/>
+		<part name="alien29.708" crc="20212977"/>
+		<part name="alien30.708" crc="734b691c"/>
+		<part name="alien31.708" crc="5a70535c"/>
+		<part name="alien32.708" crc="332dd234"/>
+		<part name="alien33.708" crc="e0d57fc7"/>
+	</rom>
+</misterromdescription>

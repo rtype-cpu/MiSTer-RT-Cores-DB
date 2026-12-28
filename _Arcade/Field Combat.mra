@@ -1,0 +1,40 @@
+<misterromdescription>
+	<name>Field Combat</name>
+	<setname>fcombat</setname>
+	<mameversion>0276</mameversion>
+	<rbf>fieldcombat</rbf>
+	<year>1985</year>
+	<manufacturer>Jaleco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Fire,Army,Start 1P,Start 2P,Coin,Pause" default="A,B,Start,R,Select,L"></buttons>
+
+	<switches default="02,F0" base="0">
+		<dip bits="0,2" name="Lives" ids="1,2,3,4,5,5 (2),5 (3),Infinite"/>
+		<dip bits="3,4" name="Bonus Life" ids="10000,20000,30000,40000"/>
+		<dip bits="5,6" name="Difficulty (no effect)" ids="Easy,Medium,Hard,Hardest"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="9,11" name="Coinage" ids="1 Coin/1 Credit,2 Coins/1 Credit,1 Coin/2 Credits,3 Coins/1 Credit,1 Coin/3 Credits,4 Coins/1 Credit,1 Coin/4 Credits,5 Coins/1 Credit"/>
+	</switches>
+
+	<rom index="0" zip="fcombat.zip" md5="none">
+		<part name="fcombat2.t9" crc="30cb0c14"/>
+		<part name="fcombat3.10t" crc="e8511da0"/>
+		<part name="fcombat1.t5" crc="a0cc1216"/>
+		<part name="fcombat6.f3" crc="97282729"/>
+		<part name="fcombat8.d10" crc="e810941e"/>
+		<part name="fcombat9.d11" crc="f95988e6"/>
+		<part name="fcomba10.d12" crc="908f154c"/>
+		<part name="fcombat5.l3" crc="96194ca7"/>
+		<part name="fcombat4.p3" crc="efe098ab"/>
+		<part name="fcombat7.l11" crc="401061b5"/>
+		<part name="fcprom_d.k12" crc="9a348250"/>
+		<part name="fcprom_c.a9" crc="768ac120"/>
+		<part name="fcprom_b.c4" crc="ac9049f6"/>
+		<part name="fcprom_a.c2" crc="7ac480f0"/>
+	</rom>
+</misterromdescription>

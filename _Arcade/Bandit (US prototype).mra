@@ -1,0 +1,64 @@
+<misterromdescription>
+	<name>Bandit (US prototype)</name>
+	<setname>bandit</setname>
+	<mameversion>0289</mameversion>
+	<rbf>Bandit</rbf>
+	<year>1989</year>
+	<manufacturer>Data East USA</manufacturer>
+	<category>Driving / Shooter</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>1</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Fire,Bomb,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,Start,-,Select,-,R,L"></buttons>
+
+	<switches default="77,FF" base="0">
+		<dip bits="0" name="Speed Control" ids="Pedal,Joystick"/>
+		<dip bits="1" name="Steering" ids="Wheel,Joystick"/>
+		<dip bits="2" name="SW1-3 (unused)" ids="On,Off"/>
+		<dip bits="3" name="Track Select (debug)" ids="Off,On"/>
+		<dip bits="4" name="Flip Screen" ids="On,Off"/>
+		<dip bits="5" name="Intro Sounds" ids="Off,On"/>
+		<dip bits="6" name="After a Crash (debug)" ids="Restart,Show Registers"/>
+		<dip bits="7" name="Enemies" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="bandit.zip" md5="none">
+		<interleave output="16">
+			<part name="4.4" crc="01a29133" map="01"/>
+			<part name="1.1" crc="dc61b11f" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="5.5" crc="7dbfa088" map="01"/>
+			<part name="2.2" crc="3e81e138" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="6.6" crc="b12e33cc" map="01"/>
+			<part name="3.3" crc="30bf52cf" map="10"/>
+		</interleave>
+		<part name="8.8" crc="b0e79b9f"/>
+		<part name="7.7" crc="69259ca4"/>
+		<part name="mb7122e_a-2.17e" crc="a5cda23e"/>
+		<part repeat="31744">00</part>
+		<part name="25.25" crc="4047ff81"/>
+		<part name="26.26" crc="3a0a2f1e"/>
+		<part name="29.29" crc="32218c8a"/>
+		<part name="30.30" crc="6a5fe9a9"/>
+		<part name="27.27" crc="62970304"/>
+		<part name="28.28" crc="e018459f"/>
+		<part name="18.18" crc="ac38e585"/>
+		<part name="20.20" crc="2194f737"/>
+		<part name="22.22" crc="fcc6cb4d"/>
+		<part name="24.24" crc="aa3c33b6"/>
+		<part name="15.15" crc="84c03235"/>
+		<part name="16.16" crc="eaa35477"/>
+		<part name="11.11" crc="c9e6b57f"/>
+		<part name="12.12" crc="317f7e4a"/>
+		<part name="13.13" crc="0c063bec"/>
+		<part name="14.14" crc="2ebf06d3"/>
+		<part name="9.9" crc="046f9d58"/>
+		<part name="10.10" crc="3d2d704e"/>
+	</rom>
+</misterromdescription>

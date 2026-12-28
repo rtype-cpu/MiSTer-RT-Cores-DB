@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Gee Bee (UK)</name>
+	<setname>geebeea</setname>
+	<parent>geebee</parent>
+	<mameversion>0289</mameversion>
+	<rbf>warpwarp</rbf>
+	<year>1978</year>
+	<manufacturer>Namco (Alca license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,Start,R,Select,-,-,-"></buttons>
+
+	<switches default="10,FF" base="0">
+		<dip bits="0" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="1" name="Lives" ids="3,5"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr,Free Play"/>
+		<dip bits="4,5" name="Replay (3 / 5 lives)" ids="None,40k / 60k,70k / 100k,100k / 150k"/>
+	</switches>
+
+	<rom index="1"><part>08</part></rom>
+	<rom index="0" zip="geebeea.zip|geebee.zip" md5="none">
+		<part name="132" crc="23252fc7"/>
+		<part name="133" crc="0bc4d4ca"/>
+		<part name="134" crc="7899b4c1"/>
+		<part name="135" crc="0b6e6fcb"/>
+		<part repeat="0x3000">FF</part>
+		<part name="a_136" crc="bd01437d"/>
+		<part name="a_136" crc="bd01437d"/>
+	</rom>
+</misterromdescription>

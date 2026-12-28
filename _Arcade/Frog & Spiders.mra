@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Frog &amp; Spiders</name>
+	<setname>fspiderb</setname>
+	<parent>fspiderb</parent>
+	<mameversion>0289</mameversion>
+	<rbf>jollyjogger</rbf>
+	<year>1981</year>
+	<manufacturer>Taito Corporation (bootleg?)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Fire,Jump,Start 1P,Start 2P,Coin 1,Service,Tilt,Pause,Coin 2" default="A,B,Start,R,Select,,,L"></buttons>
+
+	<switches default="FF,70" base="0">
+		<dip bits="0,3" name="Coin A" ids="9c/1cr,8c/1cr,7c/1cr,6c/1cr,5c/1cr,4c/1cr,3c/1cr,2c/1cr,1c/1cr,1c/2cr,1c/3cr,1c/4cr,1c/5cr,1c/6cr,1c/7cr,1c/8cr" values="0,1,2,3,4,5,6,7,15,14,13,12,11,10,9,8"/>
+		<dip bits="4,7" name="Coin B" ids="9c/1cr,8c/1cr,7c/1cr,6c/1cr,5c/1cr,4c/1cr,3c/1cr,2c/1cr,1c/1cr,1c/2cr,1c/3cr,1c/4cr,1c/5cr,1c/6cr,1c/7cr,1c/8cr" values="0,1,2,3,4,5,6,7,15,14,13,12,11,10,9,8"/>
+		<dip bits="8,9" name="Lives" ids="3,4,5,6"/>
+		<dip bits="10,11" name="Bonus Life" ids="10000,20000,30000,40000"/>
+		<dip bits="12" name="Display Coinage" ids="No,Yes"/>
+		<dip bits="13" name="Show only 1P Coinage" ids="Yes,No"/>
+		<dip bits="14" name="Cabinet" ids="Upright,Cocktail" values="1,0"/>
+		<dip bits="15" name="Free Play" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="fspiderb.zip" md5="none">
+		<part name="1.5l" crc="3679cab1"/>
+		<part name="7.8j" crc="a7d8fc3c"/>
+		<part name="6.8h" crc="329d4716"/>
+		<part name="7.8j" crc="a7d8fc3c"/>
+		<part name="5.8f" crc="0457de7b"/>
+		<part name="4.8e" crc="26add629"/>
+		<part name="3.8c" crc="f74f83d9"/>
+		<part name="2.8b" crc="6e543acf"/>
+		<part name="8.1c" crc="4e39abad"/>
+		<part name="9.2c" crc="04dd1604"/>
+		<part name="10.5h" crc="d4bce323" offset="0x0" length="0x800"/>
+		<part name="11.7h" crc="7ab56309" offset="0x0" length="0x800"/>
+		<part name="82s123.1f" crc="cda6001a"/>
+	</rom>
+</misterromdescription>

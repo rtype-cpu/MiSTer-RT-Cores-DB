@@ -1,0 +1,30 @@
+<misterromdescription>
+	<name>Gee Bee (Japan)</name>
+	<setname>geebee</setname>
+	<parent>geebee</parent>
+	<mameversion>0289</mameversion>
+	<rbf>warpwarp</rbf>
+	<year>1978</year>
+	<manufacturer>Namco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,Start,R,Select,-,-,-"></buttons>
+
+	<switches default="10,FF" base="0">
+		<dip bits="0" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="1" name="Lives" ids="3,5"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr,Free Play"/>
+		<dip bits="4,5" name="Replay (3 / 5 lives)" ids="None,40k 80k / 60k 120k,70k 140k / 100k 200k,100k 200k / 150k 300k"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="geebee.zip" md5="none">
+		<part name="geebee.1k" crc="8a5577e0"/>
+		<part repeat="0x3000">FF</part>
+		<part name="geebee.3a" crc="f257b21b"/>
+		<part name="geebee.3a" crc="f257b21b"/>
+	</rom>
+</misterromdescription>

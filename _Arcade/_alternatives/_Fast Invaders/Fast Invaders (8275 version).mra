@@ -1,0 +1,45 @@
+<misterromdescription>
+	<name>Fast Invaders (8275 version)</name>
+	<setname>fi8275</setname>
+	<rbf>FastInvaders</rbf>
+	<mameversion>0289</mameversion>
+	<year>1979</year>
+	<manufacturer>Fiberglass</manufacturer>
+	<category>Shooter</category>
+	<region>Italy</region>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<about>MAME marks this game as NOT WORKING. See the README of the core for what is guessed.</about>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Tilt,Pause" default="A,Start,X,Select,Y,L"/>
+	<switches default="3C" base="0" page_id="1" page_name="Switches">
+		<dip name="Ships" bits="4,7" ids="1,2,3,4,5,6,7,8,9" values="1,2,3,4,5,6,7,8,9"/>
+	</switches>
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="fi8275.zip|fi6845.zip" md5="none">
+		<part name="r2.1a" crc="6180d652"/>
+		<part name="r2.1b" crc="f10baf3e"/>
+		<part name="r2.2a" crc="f446ef0d"/>
+		<part name="r2.2b" crc="b97e35a3"/>
+		<part name="r2.3a" crc="988f36da"/>
+		<part name="r2.3b" crc="be7dc34d"/>
+		<part name="r2.4a" crc="199cb227"/>
+		<part name="r2.4b" crc="ca41218a"/>
+		<part name="r2.5a" crc="e8ecf0da"/>
+		<part name="r2.5b" crc="cb2d8029"/>
+		<part name="r2.6a" crc="e4d4cc96"/>
+		<part name="r2.6b" crc="0c96ba4a"/>
+		<part name="r2.7a" crc="c9207fbd"/>
+		<part repeat="0x0E00">FF</part>
+		<part name="c2.1f" crc="9feca88a"/>
+		<part name="c2.1g" crc="79fc3963"/>
+		<part name="c2.1h" crc="936171e4"/>
+		<part name="c2.2f" crc="3bb16f55"/>
+		<part name="c2.2g" crc="19828c47"/>
+		<part name="c2.2h" crc="284ae4eb"/>
+		<part name="93427.bin" crc="f59c8573"/>
+	</rom>
+</misterromdescription>

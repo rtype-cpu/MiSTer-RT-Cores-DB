@@ -1,0 +1,49 @@
+<misterromdescription>
+	<name>Gigas (bootleg)</name>
+	<setname>gigasb</setname>
+	<parent>gigas</parent>
+	<mameversion>0289</mameversion>
+	<rbf>gigas</rbf>
+	<year>1986</year>
+	<manufacturer>bootleg</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>spinner</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="3F,FF,00" base="0">
+		<dip bits="0" name="Lives" ids="5,3"/>
+		<dip bits="1,2" name="Bonus Life" ids="Only 20000 Points,20000 &amp; 60000 Points,30000 &amp; 80000 Every 80000 Points,20000 &amp; 60000 Every 60000 Points"/>
+		<dip bits="3,4" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+		<dip bits="5" name="Allow Continue" ids="No,Yes"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="7" name="Flip Screen" ids="Off,On"/>
+		<dip bits="8,11" name="Coin A" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="12,15" name="Coin B" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+	</switches>
+
+	<rom index="1"><part>08</part></rom>
+	<rom index="0" zip="gigasb.zip|gigas.zip" md5="none">
+		<part name="g-7.r8" crc="daf4e88d" offset="0x4000" length="0x4000"/>
+		<part name="g-8.t8" crc="4ab4c1f1" offset="0x8000" length="0x8000"/>
+		<part repeat="0x4000">00</part>
+		<part name="g-7.r8" crc="daf4e88d" offset="0x0" length="0x4000"/>
+		<part name="g-8.t8" crc="4ab4c1f1" offset="0x0" length="0x8000"/>
+		<part repeat="0x4000">00</part>
+		<part name="g-4.3l" crc="8ed78981"/>
+		<part name="g-5.3k" crc="0645ec2d"/>
+		<part name="g-6.3fh" crc="99e9cb27"/>
+		<part name="g-1.3t" crc="d78fae6e"/>
+		<part name="g-3.3p" crc="37df4a4c"/>
+		<part name="g-2.3r" crc="3a46e354"/>
+		<part repeat="0xA000">00</part>
+		<part name="1.pr" crc="a784e71f"/>
+		<part name="6.pr" crc="376df30c"/>
+		<part name="5.pr" crc="4edff5bd"/>
+		<part name="4.pr" crc="fe201a4e"/>
+		<part name="2.pr" crc="5796cc4a"/>
+		<part name="3.pr" crc="28b5ee4c"/>
+	</rom>
+</misterromdescription>

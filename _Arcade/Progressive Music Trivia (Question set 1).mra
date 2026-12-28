@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Progressive Music Trivia (Question set 1)</name>
+	<setname>promutrv</setname>
+	<rbf>promutrv</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Enerdyne Technologies Inc.</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="Start 1 / A,Start 2 / B,Start 3 / C,Start 4 / Select,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Select,Start,R,L"/>
+	<rom index="0" zip="promutrv.zip" md5="none">
+		<part name="movie-tv.lo0" crc="dbf03e62"/>
+		<part name="movie-tv.hi0" crc="77f09aab"/>
+		<part name="scifi.lo1" crc="b5595f81"/>
+		<part name="enter3.hi1" crc="a8cf603b"/>
+		<part name="sports3.lo2" crc="bb28fa92"/>
+		<part name="life-sci.hi2" crc="975d48f4"/>
+		<part name="wars.lo3" crc="c437f9a8"/>
+		<part name="soaps.hi3" crc="9e20614d"/>
+		<part name="u16.u16" crc="e37d48be"/>
+		<part name="mt44ic.44" crc="8d543ea4"/>
+		<part name="mt46ic.46" crc="6d6e1f68"/>
+		<part name="mt48ic.48" crc="f2efe300"/>
+		<part name="mt50ic.50" crc="ee89d24e"/>
+		<part name="ic64.prm" crc="1cf9c914"/>
+		<part name="ic63.prm" crc="749da5a8"/>
+	</rom>
+	<nvram index="4" size="2048"/>
+</misterromdescription>

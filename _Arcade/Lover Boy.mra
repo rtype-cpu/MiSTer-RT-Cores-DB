@@ -1,0 +1,49 @@
+<misterromdescription>
+	<name>Lover Boy</name>
+	<setname>loverboy</setname>
+	<rbf>joinem</rbf>
+	<mameversion>0276</mameversion>
+	<year>1983</year>
+	<manufacturer>G.T Enterprise Inc</manufacturer>
+	<category>Maze</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<!-- Clockwise monitor: Flip Screen (added) = Off. Counterclockwise monitor: On -->
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button 1,-,-,-,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,Start,X,Select,R,L"/>
+	<switches default="80,00">
+		<dip name="Coinage" bits="0,3" ids="1 Coin/1 Play,1 Coin/2 Plays,1 Coin/3 Plays,1 Coin/4 Plays,2 Coins/1 Play,2 Coins/2 Plays,2 Coins/3 Plays,2 Coins/4 Plays,3 Coins/1 Play,3 Coins/2 Plays,3 Coins/3 Plays,3 Coins/4 Plays,4 Coins/1 Play,4 Coins/2 Plays,4 Coins/3 Plays,4 Coins/4 Plays"/>
+		<dip name="Unknown SW1-5" bits="4" ids="Off,On"/>
+		<dip name="Bonus Life" bits="5" ids="20000,30000"/>
+		<dip name="Lives" bits="6" ids="3,5"/>
+		<dip name="Cabinet" bits="7" ids="Cocktail,Upright"/>
+		<dip name="Unknown SW2-1" bits="8" ids="Off,On"/>
+		<dip name="Unknown SW2-2" bits="9" ids="Off,On"/>
+		<dip name="Unknown SW2-3" bits="10" ids="Off,On"/>
+		<dip name="Unknown SW2-4" bits="11" ids="Off,On"/>
+		<dip name="Unknown SW2-5" bits="12" ids="Off,On"/>
+		<dip name="Unknown SW2-6" bits="13" ids="Off,On"/>
+		<dip name="Unknown SW2-7" bits="14" ids="Off,On"/>
+		<dip name="Unknown SW2-8" bits="15" ids="Off,On"/>
+	</switches>
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="loverboy.zip" md5="none">
+		<part name="lover.r0" crc="ffec4e41"/>
+		<part name="lover.r2" crc="04052262"/>
+		<part name="lover.r4" crc="ce5f3b49"/>
+		<part name="lover.r6" crc="839d79b7"/>
+		<part repeat="0x5000">00</part>
+		<part name="lover.s0" crc="ec38111c"/>
+		<part repeat="0x1000">00</part>
+		<part name="lover.p3" crc="1a519c8f"/>
+		<part name="lover.p2" crc="e465372f"/>
+		<part name="lover.p1" crc="cda0d87e"/>
+		<part name="color.n11" crc="cf4a16ae" offset="0" length="0x100"/>
+		<part name="color.n12" crc="4b11ac21" offset="0" length="0x100"/>
+		<!-- start of the program: the board has an unknown protection chip that sends the processor to 019D. MAME changes the same bytes -->
+		<patch offset="0x12">9D 01</patch>
+	</rom>
+</misterromdescription>

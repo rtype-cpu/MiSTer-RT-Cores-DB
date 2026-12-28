@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Super Rider</name>
+	<setname>suprridr</setname>
+	<parent>suprridr</parent>
+	<mameversion>0289</mameversion>
+	<rbf>superrider</rbf>
+	<year>1983</year>
+	<manufacturer>Taito (Venture Line license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Accelerate,Jump,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="01" base="0">
+		<dip bits="0,2" name="Coinage" ids="2C 1C,1C 1C,1C 2C,1C 3C,1C 4C,1C 5C,1C 6C,1C 7C"/>
+		<dip bits="3,4" name="Timer Speed" ids="70% (Fast),80%,90%,100% (Slow)"/>
+		<dip bits="5" name="Bonus Points" ids="200000,400000"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Table"/>
+		<dip bits="7" name="Test Mode" ids="Hit,No Hit"/>
+	</switches>
+
+	<rom index="0" zip="suprridr.zip" md5="none">
+		<part name="sr8" crc="4a1f0a6c"/>
+		<part name="sr7" crc="523ee717"/>
+		<part name="sr4" crc="300370ae"/>
+		<part name="sr5" crc="c5bca683"/>
+		<part name="sr6" crc="563bab28"/>
+		<part name="sr3" crc="4b9d2ec5"/>
+		<part name="sr2" crc="6fe18e1d"/>
+		<part name="sr1" crc="f2ae64b3"/>
+		<part name="1" crc="caf12fa2"/>
+		<part name="2" crc="2b3c638e"/>
+		<part name="3" crc="2abdb5f4"/>
+		<part name="sr9" crc="1c5dba78"/>
+		<part name="sr10" crc="a57ac8d0"/>
+		<part name="sr11" crc="aa7ec7b2"/>
+		<part name="sr15" crc="744f3405"/>
+		<part name="sr16" crc="3e1a876b"/>
+		<part name="sr12" crc="81494fe8"/>
+		<part name="sr13" crc="63e94648"/>
+		<part name="sr14" crc="277a70af"/>
+		<part name="clr.1b" crc="87a79fe8"/>
+		<part name="clr.9c" crc="10d63240"/>
+		<part name="clr.8a" crc="917eabcd"/>
+	</rom>
+</misterromdescription>

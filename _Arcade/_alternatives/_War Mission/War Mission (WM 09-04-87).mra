@@ -1,0 +1,22 @@
+<misterromdescription>
+	<name>War Mission (WM 09-04-87)</name>
+	<setname>mag_wara</setname>
+	<rbf>cedarmagnet</rbf>
+	<mameversion>0276</mameversion>
+	<year>1987</year>
+	<manufacturer>EFO SA / Cedar</manufacturer>
+	<category>Shooter</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Guns,Bombs,-,Start 1P,Start 2P,Coin 1,Coin 2,Pause,Test" default="A,B,Start,Y,Select,R,L"/>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="mag_wara.zip|mag_war.zip|cedmag.zip" md5="none">
+		<part name="war mission wm 9_4_87.img" crc="6296ea6f"/>
+		<part name="magnet-master-vid-e03.bin" crc="86c4a4f0"/>
+	</rom>
+	<nvram index="4" size="5120"/>
+</misterromdescription>

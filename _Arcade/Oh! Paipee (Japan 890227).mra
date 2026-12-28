@@ -1,0 +1,48 @@
+<misterromdescription>
+	<name>Oh! Paipee (Japan 890227)</name>
+	<setname>ohpaipee</setname>
+	<mameversion>0276</mameversion>
+	<rbf>ohpaipee</rbf>
+	<year>1989</year>
+	<manufacturer>Nichibutsu</manufacturer>
+	<category>Puzzle / Adult</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>1</players>
+	<joystick>4-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Coin 1,Coin 2,Service,Pause" default="A,B,Select,R,Y,L"></buttons>
+
+	<switches default="E7,FF" base="0">
+		<dip bits="0,1" name="Difficulty (added name)" ids="4 (Hard),3,2,1 (Easy)"/>
+		<dip bits="2" name="Coinage" ids="1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="3" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="4" name="Game Sounds" ids="On,Off"/>
+		<dip bits="5" name="Flip Screen" ids="On,Off"/>
+		<dip bits="6" name="DIP 1-7" ids="On,Off"/>
+		<dip bits="7" name="Character Test" ids="On,Off"/>
+		<dip bits="8" name="DIP 2-1" ids="On,Off"/>
+		<dip bits="9" name="DIP 2-2" ids="On,Off"/>
+		<dip bits="10" name="DIP 2-3" ids="On,Off"/>
+		<dip bits="11" name="DIP 2-4" ids="On,Off"/>
+		<dip bits="12" name="DIP 2-5" ids="On,Off"/>
+		<dip bits="13" name="DIP 2-6" ids="On,Off"/>
+		<dip bits="14" name="DIP 2-7" ids="On,Off"/>
+		<dip bits="15" name="DIP 2-8" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="ohpaipee.zip" md5="none">
+		<part name="02.3h" crc="2b6c9afc"/>
+		<part name="01.2k" crc="6ea76e01"/>
+		<part name="03.8c" crc="33b12763"/>
+		<part name="04.8d" crc="303fcf10"/>
+		<part name="05.8f" crc="ce394575"/>
+		<part name="06.8f" crc="9d943b6e"/>
+		<part name="07.8h" crc="40c25d2f"/>
+		<part name="08.8j" crc="65520a0e"/>
+		<part name="09.8k" crc="3f4940f9"/>
+		<part name="10.8l" crc="325c80ff"/>
+		<part name="11.8m" crc="d779661b"/>
+	</rom>
+</misterromdescription>

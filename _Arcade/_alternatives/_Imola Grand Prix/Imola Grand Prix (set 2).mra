@@ -1,0 +1,50 @@
+<misterromdescription>
+	<name>Imola Grand Prix (set 2)</name>
+	<setname>imolagpo</setname>
+	<mameversion>0276</mameversion>
+	<rbf>imolagp</rbf>
+	<year>1981</year>
+	<manufacturer>RB Bologna</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>1</players>
+	<special_controls>steering wheel, pedal, gear lever</special_controls>
+	<num_buttons>4</num_buttons>
+	<buttons names="Gas,Shift Gear,Low Gear,High Gear,Coin 1,Coin 2,Pause" default="A,B,X,Y,Select,R,L"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,2" name="Coin 1" ids="1 Coin/1 Credit,2 Coins/1 Credit,3 Coins/1 Credit,4 Coins/1 Credit,5 Coins/1 Credit,6 Coins/1 Credit,7 Coins/1 Credit,8 Coins/1 Credit"/>
+		<dip bits="3,4" name="Extended Play At" ids="1500,2000,2500,3000"/>
+		<dip bits="5,7" name="Test" ids="Off,Test A (Steering),Test C (Coin 1),Test D (Coin 2),Memory,Colors and Sound,Grid and Displays,Unused"/>
+		<dip bits="8,10" name="Coin 2" ids="1 Coin/1 Credit,1 Coin/2 Credits,1 Coin/3 Credits,1 Coin/4 Credits,1 Coin/5 Credits,1 Coin/6 Credits,1 Coin/7 Credits,1 Coin/8 Credits"/>
+		<dip bits="11,12" name="Next Extended Play" ids="1000 more,1500 more,2000 more,6500 more"/>
+		<dip bits="13" name="Time" ids="Normal,Short"/>
+		<dip bits="14" name="Unused 2-7" ids="Off,On"/>
+		<dip bits="15" name="Unused 2-8" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="imolagpo.zip|imolagp.zip" md5="none">
+		<part name="yd.bin" crc="5eb61bb7"/>
+		<part name="yc.bin" crc="f7468a3b"/>
+		<part name="yb.bin" crc="9f21506e"/>
+		<part name="ya.bin" crc="23fbcf14"/>
+		<part name="xx.bin" crc="059d6294"/>
+		<part repeat="1024">FF</part>
+		<part name="xm.bin" crc="64ebb7de"/>
+		<part repeat="1024">FF</part>
+		<part name="xc.bin" crc="397fd1f3"/>
+		<part repeat="1024">FF</part>
+		<part repeat="1024">FF</part>
+		<part name="xi.bin" crc="ef54efa2"/>
+		<part name="xy.bin" crc="fea8e31e"/>
+		<part name="xd.bin" crc="0c601fc9"/>
+		<part name="xs.bin" crc="5d15ac52"/>
+		<part name="xa.bin" crc="a95f5461"/>
+		<part name="xp.bin" crc="4b6d63ef"/>
+		<part name="xo.bin" crc="c1d7f67c"/>
+		<part name="xr.bin" crc="8a8667aa"/>
+		<part name="xe.bin" crc="e0e81120"/>
+	</rom>
+</misterromdescription>

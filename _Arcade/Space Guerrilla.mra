@@ -1,0 +1,39 @@
+<misterromdescription>
+	<name>Space Guerrilla</name>
+	<setname>spaceg</setname>
+	<parent>spaceg</parent>
+	<mameversion>0276</mameversion>
+	<rbf>spaceguerrilla</rbf>
+	<year>1979</year>
+	<manufacturer>Omori Electric Co., Ltd.</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0" name="Coinage" ids="1c/1cr,2c/1cr"/>
+		<dip bits="1" name="Swarm Trips" ids="3,4"/>
+		<dip bits="2,3" name="Lives" ids="3,4,5,6"/>
+		<dip bits="4,5" name="Bonus Life" ids="10000,40000,30000,50000"/>
+		<dip bits="6,7" name="High Score Signal (no effect)" ids="10000,30000,40000,50000"/>
+	</switches>
+
+	<rom index="0" zip="spaceg.zip" md5="none">
+		<part name="1.9a" crc="d6f80b0e"/>
+		<part name="2.8a" crc="708b8eec"/>
+		<part name="3.9b" crc="7f0b5cb4"/>
+		<part name="4.8b" crc="8b40a154"/>
+		<part name="5.9c" crc="5279241c"/>
+		<part name="6.8c" crc="9b84fe3a"/>
+		<part name="7.9d" crc="95279b25"/>
+		<part name="8.8d" crc="6a824383"/>
+		<part name="13.9g" crc="dccc386f"/>
+		<part name="14.8g" crc="dc9a10c2"/>
+		<part name="15.9h" crc="55e2950d"/>
+		<part name="16.8h" crc="567259c4"/>
+		<part name="74s288.6a" crc="ae1f4acd"/>
+		<part name="74s288.6b" crc="ae1f4acd"/>
+	</rom>
+</misterromdescription>

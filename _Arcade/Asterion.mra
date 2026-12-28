@@ -1,0 +1,49 @@
+<misterromdescription>
+	<name>Asterion</name>
+	<setname>asterion</setname>
+	<parent>astrof</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astrofighter</rbf>
+	<year>1980</year>
+	<manufacturer>bootleg? (Olympia)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr" values="0,1,2"/>
+		<dip bits="4,5" name="Bonus Life" ids="5000,7000,10000,None"/>
+		<dip bits="6" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>34</part></rom>
+	<rom index="0" zip="asterion.zip|astrof.zip" md5="none">
+		<part repeat="0x1000">FF</part>
+		<part name="asterion eprom 12.bin" crc="9ba57987"/>
+		<part name="asterion eprom 11.bin" crc="8974715e"/>
+		<part name="asterion eprom 10.bin" crc="354cf432"/>
+		<part name="asterion eprom 9.bin" crc="4cee0c8b"/>
+		<part name="asterion eprom 5.bin" crc="9cb477f3"/>
+		<part name="asterion eprom 7.bin" crc="272de8f1"/>
+		<part name="asterion eprom 6.bin" crc="ff25acaa"/>
+		<part name="asterion eprom 4.bin" crc="6edf202d"/>
+		<part name="asterion eprom 8.bin" crc="47dccb04"/>
+		<part name="asterion eprom 2.bin" crc="86c6ae5c"/>
+		<part name="asterion eprom 3.bin" crc="b206deda"/>
+		<part name="asterion eprom 1.bin" crc="99008e90"/>
+		<part name="sn74s472.bin" crc="d437a9d8" offset="0x0" length="0x20"/>
+		<part name="sn74s472.bin" crc="d437a9d8" offset="0x40" length="0x20"/>
+		<part name="sn74s472.bin" crc="d437a9d8" offset="0x80" length="0x20"/>
+		<part name="sn74s472.bin" crc="d437a9d8" offset="0xC0" length="0x20"/>
+		<part name="sn74s472.bin" crc="d437a9d8" offset="0x100" length="0x20"/>
+		<part name="sn74s472.bin" crc="d437a9d8" offset="0x140" length="0x20"/>
+		<part name="sn74s472.bin" crc="d437a9d8" offset="0x180" length="0x20"/>
+		<part name="sn74s472.bin" crc="d437a9d8" offset="0x1C0" length="0x20"/>
+		<part name="sn74s470.bin" crc="3bf3ccb0" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

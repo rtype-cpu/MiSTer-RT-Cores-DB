@@ -1,0 +1,30 @@
+<misterromdescription>
+	<name>Monkey Magic</name>
+	<setname>mmagic</setname>
+	<rbf>MonkeyMagic</rbf>
+	<mameversion>0276</mameversion>
+	<year>1979</year>
+	<manufacturer>Nintendo</manufacturer>
+	<category>Ball &amp; Paddle</category>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<rotation>vertical (cw)</rotation>
+	<region>Japan</region>
+	<switches default="FF" base="0" page_id="1" page_name="Switches">
+		<dip name="Service Mode" bits="0" ids="On,Off"/>
+		<dip name="Bonus Life" bits="1,2" ids="30000,20000,15000,10000"/>
+		<dip name="Lives" bits="3,4" ids="6,5,4,3"/>
+	</switches>
+	<rom index="0" zip="mmagic.zip" md5="none">
+		<part name="1ai.2a" crc="ec772e2e"/>
+		<part name="2ai.3a" crc="e5d482ca"/>
+		<part name="3ai.4a" crc="e8d38deb"/>
+		<part name="4ai.45a" crc="3048bd6c"/>
+		<part name="5ai.5a" crc="2cab8f04"/>
+		<part name="6h.6hi" crc="b6321b6f"/>
+		<part name="7h.7hi" crc="9ec0e82c"/>
+		<part name="6j.6jk" crc="7ce83302"/>
+		<part name="7j.7jk" crc="b7eb8e1c"/>
+	</rom>
+	<buttons names="Serve,Start 1P,Start 2P,Coin,Pause" default="A,Start,X,Select,L"/>
+</misterromdescription>

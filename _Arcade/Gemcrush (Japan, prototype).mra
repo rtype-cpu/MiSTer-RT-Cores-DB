@@ -1,0 +1,28 @@
+<misterromdescription>
+	<name>Gemcrush (Japan, prototype)</name>
+	<setname>gemcrush</setname>
+	<rbf>Gemcrush</rbf>
+	<mameversion>0276</mameversion>
+	<year>1996</year>
+	<manufacturer>Star Fish</manufacturer>
+	<category>Ball &amp; Paddle</category>
+	<region>Japan</region>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>1</players>
+	<joystick>8-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start,Coin 1,Coin 2,Service,Pause" default="A,Start,Select,R,Y,L"/>
+	<switches default="FF" base="16" page_id="1" page_name="Switches">
+		<dip name="Coinage" bits="0,2" ids="4C-1C,4C-1C (2),3C-1C,2C-1C,1C-4C,1C-3C,1C-2C,1C-1C"/>
+		<dip name="Difficulty" bits="3,4" ids="Hard,Somewhat Hard,Easy,Normal"/>
+		<dip name="Nudity" bits="5" ids="Yes,No"/>
+		<dip name="Flip Screen" bits="6" ids="On,Off"/>
+		<dip name="Unused" bits="7" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="gemcrush.zip" md5="none">
+		<part crc="e1431390" name="gcj_00.ic2"/>
+		<part crc="5b9e7a6e" name="gcj_01.ic10"/>
+	</rom>
+</misterromdescription>

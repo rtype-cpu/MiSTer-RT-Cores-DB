@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Astro Wars (set 2)</name>
+	<setname>astrowara</setname>
+	<parent>astrowar</parent>
+	<mameversion>0289</mameversion>
+	<rbf>zaccariagalaxia</rbf>
+	<year>1980</year>
+	<manufacturer>Zaccaria / Zelco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin A,Coin B,Pause" default="A,Start,R,Select,,L"></buttons>
+
+	<switches default="04,10" base="0">
+		<dip bits="0,1" name="Coin A" ids="1 Coin 1 Credit,1 Coin 2 Credits,1 Coin 3 Credits,1 Coin 5 Credits"/>
+		<dip bits="2" name="Coin B" ids="2 Coins 1 Credit,1 Coin 1 Credit"/>
+		<dip bits="3" name="Lives" ids="3,5"/>
+		<dip bits="4,5" name="Difficulty" ids="Easy,Medium,Medium 2,Hard"/>
+		<dip bits="8" name="High Score" ids="Normal,Random"/>
+		<dip bits="9,10" name="Random High Score" ids="Low,Medium,Medium-High,High"/>
+		<dip bits="11,12" name="Bonus Life" ids="None,3000,5000,7000"/>
+		<dip bits="13" name="Switch 2N:2 (unknown)" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="astrowara.zip|astrowar.zip" md5="none">
+		<part name="3.8h" crc="73d45b59"/>
+		<part name="4.10h" crc="01c471cf"/>
+		<part name="5.11h" crc="2ce443b1"/>
+		<part name="6.13h" crc="e085c293"/>
+		<part name="7.8i" crc="80078a6c"/>
+		<part repeat="0xC00">00</part>
+		<part name="8.10i" crc="9535d0a9"/>
+		<part name="9.11i" crc="f3bea168"/>
+		<part name="10.13i" crc="c2a07996"/>
+		<part name="11.11l" crc="b59423cb"/>
+		<part name="12.13l" crc="be0356c2"/>
+		<part repeat="0xC00">00</part>
+		<part name="1.1d" crc="c63187ed"/>
+		<part name="2.3d" crc="d301503d"/>
+	</rom>
+</misterromdescription>

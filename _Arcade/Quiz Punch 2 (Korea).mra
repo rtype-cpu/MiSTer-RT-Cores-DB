@@ -1,0 +1,53 @@
+<misterromdescription>
+	<name>Quiz Punch 2 (Korea)</name>
+	<region>Korea</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>quizpun2</setname>
+	<parent>quizpun2</parent>
+	<rbf>QuizPunch</rbf>
+	<mameversion>0289</mameversion>
+	<mamestatus>not working in MAME</mamestatus>
+	<year>1989</year>
+	<manufacturer>Space Computer</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2</players>
+	<joystick></joystick>
+	<special_controls>four answer buttons</special_controls>
+	<num_buttons>4</num_buttons>
+	<buttons names="Answer 1,Answer 2,Answer 3,Answer 4,Start 1P,Coin,Start 2P,Pause" default="A,B,X,Y,Start,Select,R,L"/>
+	<!-- a bit is 1 when the switch is off -->
+	<switches default="FF">
+		<dip name="Service Mode (Reset)" bits="0" ids="On,Off"/>
+		<dip name="Demo Sounds" bits="1" ids="On,Off"/>
+		<dip name="Coinage" bits="2,3" ids="3 Coins 1 Credit,2 Coins 1 Credit,1 Coin 2 Credits,1 Coin 1 Credit"/>
+		<dip name="Seconds to Answer" bits="4,5" ids="13,8,7,6"/>
+		<dip name="Lives" bits="6,7" ids="5,4,3,2"/>
+	</switches>
+	<rom index="1"><part>01</part></rom>
+	<!-- u118 is known as a bad dump: some questions are damaged -->
+	<rom index="0" zip="quizpun2.zip" md5="b75ee24c575191acd4ca6abc72ac2a57">
+		<part name="u117" crc="e9d1d05e"/>
+		<part name="u118" crc="1f232707"/>
+		<part name="u119" crc="c73b82f7"/>
+		<part name="u120" crc="700648b8"/>
+		<part name="u21" crc="8ac86759"/>
+		<part name="u20" crc="67640a46"/>
+		<part name="u29" crc="cd8ff05b"/>
+		<part name="u30" crc="8612b443"/>
+		<part name="u1" crc="58506040"/>
+		<part name="u2" crc="9294a19c"/>
+		<part name="u111" crc="14bdaffc"/>
+		<part name="u26" crc="151de8af"/>
+		<part name="u27" crc="2afdafea"/>
+		<part name="u28" crc="c8bd85ad"/>
+		<part name="u22" crc="f40768b5"/>
+		<part name="u2a" crc="13afc2bd"/>
+	</rom>
+	<nvram index="4" size="128"/>
+</misterromdescription>

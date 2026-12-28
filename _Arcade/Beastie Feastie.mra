@@ -1,0 +1,31 @@
+<misterromdescription>
+	<name>Beastie Feastie</name>
+	<setname>beastf</setname>
+	<parent>suprglob</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1984</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="FE" base="0">
+		<dip bits="0" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="1" name="Free Play" ids="On,Off"/>
+		<dip bits="6" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="7" name="Flip Screen" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="beastf.zip|suprglob.zip" md5="none">
+		<part name="u_1__beastie__feastie__b09084.m5l2764k.u1" crc="820d4019"/>
+		<part name="u_2__beastie__feastie__b09084.m5l2764k.u2" crc="967405d8"/>
+		<part name="u_3__beastie__feastie__b09084.m5l2764k.u3" crc="3edb5381"/>
+		<part name="u_4__beastie__feastie__b09084.m5l2764k.u4" crc="c8cd9640"/>
+	</rom>
+	<rom index="4" zip="beastf.zip|suprglob.zip" md5="none"><part name="beastf.nv" crc="98017b09"/></rom>
+	<nvram index="4" size="4096"/>
+</misterromdescription>

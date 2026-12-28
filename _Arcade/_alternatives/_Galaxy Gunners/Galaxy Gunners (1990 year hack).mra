@@ -1,0 +1,62 @@
+<misterromdescription>
+	<name>Galaxy Gunners (1990 year hack)</name>
+	<setname>galaxygnh</setname>
+	<rbf>galaxygunners</rbf>
+	<mameversion>0276</mameversion>
+	<year>1990</year>
+	<manufacturer>Electronic Devices Italy</manufacturer>
+	<category>Shooter</category>
+	<region>Italy</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Shot,Bomb,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,X,Select,R,L"/>
+	<switches default="FF,F9">
+		<dip name="Coinage" bits="0,2" ids="Free Play,4 Coins 1 Credit,3 Coins 1 Credit,2 Coins 1 Credit,1 Coin 4 Credits,1 Coin 3 Credits,1 Coin 2 Credits,1 Coin 1 Credit"/>
+		<dip name="Demo Sounds (no effect)" bits="3" ids="Off,On"/>
+		<dip name="Allow Continue (no effect)" bits="4" ids="No,Yes"/>
+		<dip name="Difficulty" bits="5,6" ids="Hardest,Harder,Hard,Normal"/>
+		<dip name="Service Mode" bits="7" ids="On,Off"/>
+		<dip name="Test Sound" bits="8" ids="On,Off"/>
+		<dip name="Lives" bits="9,11" ids="8,7,6,5,4,3,2,1"/>
+		<dip name="Bonus Life" bits="12,13" ids="40000,30000,20000,10000"/>
+		<dip name="Unknown 7" bits="14" ids="On,Off"/>
+		<dip name="Unknown 8" bits="15" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="galaxygnh.zip|galaxygn.zip" md5="none">
+		<part name="gg03.bin" crc="9e469189"/>
+		<part name="2_eo_a.bin" crc="9d893ea5"/>
+		<part name="gg01.bin" crc="ad0e5b29"/>
+		<part name="gg20.bin" crc="f5c65a85"/>
+		<part name="gg54.bin" crc="b3621119"/>
+		<part name="gg38.bin" crc="52b70f3e"/>
+		<part name="gg22.bin" crc="ea49fee4"/>
+		<part name="gg55.bin" crc="bffe278f"/>
+		<part name="gg39.bin" crc="3f7df1e6"/>
+		<part name="gg23.bin" crc="4dcbbc99"/>
+		<part name="gg56.bin" crc="0306069e"/>
+		<part name="gg40.bin" crc="f635aa7e"/>
+		<part name="gg24.bin" crc="733f5dcf"/>
+		<part name="gg57.bin" crc="c3919bef"/>
+		<part name="16_cj3_b.bin" crc="ff9a3872"/>
+		<part name="gg25.bin" crc="1d094f95"/>
+		<part name="gg58.bin" crc="4a459cb8"/>
+		<part name="gg42.bin" crc="ae7a8e1e"/>
+		<part name="gg26.bin" crc="c2f310b4"/>
+		<part name="gg59.bin" crc="c8d4fbc2"/>
+		<part name="gg43.bin" crc="74d3a0df"/>
+		<part name="gg27.bin" crc="c2cfd3f9"/>
+		<part name="gg60.bin" crc="6e32b549"/>
+		<part name="gg44.bin" crc="fcda6efa"/>
+		<part name="gg28.bin" crc="4d4fc01c"/>
+		<part name="gg61.bin" crc="177a767a"/>
+		<part name="gg45.bin" crc="2ba49d47"/>
+		<part name="gg29.bin" crc="c1c68148"/>
+		<part name="gg62.bin" crc="0fb2d41a"/>
+		<part name="gg46.bin" crc="5f1bf8ad"/>
+		<part name="gg30.bin" crc="ded7cacf"/>
+	</rom>
+</misterromdescription>

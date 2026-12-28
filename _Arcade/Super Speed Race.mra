@@ -1,0 +1,32 @@
+<misterromdescription>
+	<name>Super Speed Race</name>
+	<setname>sspeedr</setname>
+	<mameversion>0276</mameversion>
+	<rbf>superspeedrace</rbf>
+	<year>1979</year>
+	<manufacturer>Midway (Taito license)</manufacturer>
+	<category>Racing</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>1</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls>steering wheel, pedal, shifter</special_controls>
+	<num_buttons>2</num_buttons>
+	<buttons names="Gas,Shift,Low Gear,High Gear,Coin,Tilt,Pause" default="A,B,X,Y,Select,,L"></buttons>
+
+	<switches default="28" base="0">
+		<dip bits="0,1" name="Coinage" ids="1 Coin/1 Credit,2 Coins/1 Credit,1 Coin/2 Credits,2 Coins/3 Credits"/>
+		<dip bits="2,3" name="Game Time" ids="60 seconds,70 seconds,80 seconds,90 seconds"/>
+		<dip bits="4" name="Extended Time" ids="20 seconds,30 seconds"/>
+		<dip bits="5,7" name="Service Mode" ids="Play Mode,RAM/ROM Test,Accelerator Adjustment" values="1,5,7"/>
+	</switches>
+
+	<rom index="0" zip="sspeedr.zip" md5="none">
+		<part name="ssr0000.pgm" crc="bfc7069a"/>
+		<part name="ssr0800.pgm" crc="ec46b59a"/>
+		<part name="ssrm762a.f3" crc="de4653a9"/>
+		<part name="ssrm762b.j3" crc="ef6a1cd6"/>
+		<part name="ssrm762c.l3" crc="ebaad3ee"/>
+	</rom>
+</misterromdescription>

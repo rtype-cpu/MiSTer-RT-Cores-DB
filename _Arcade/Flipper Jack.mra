@@ -1,0 +1,38 @@
+<misterromdescription>
+	<name>Flipper Jack</name>
+	<setname>flipjack</setname>
+	<!-- Added, not on the board: Flip Screen, Pause, and stick down = Shoot, stick up = Shake.
+	     The core's menu has "Stick = Shoot and Shake"; Off leaves the four buttons of the board. -->
+	<mameversion>0289</mameversion>
+	<rbf>flipperjack</rbf>
+	<year>1983</year>
+	<manufacturer>Jackson Co., Ltd.</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<buttons names="Left Flipper,Right Flipper,Shoot,Shake,Start 1P,Start 2P,Coin,Pause" default="A,B,X,Y,Start,R,Select"></buttons>
+
+	<switches default="F6" base="0">
+		<dip bits="0" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="1" name="Coinage" ids="1c/1cr,1c/2cr" values="1,0"/>
+		<dip bits="2" name="Drop Target" ids="On,Off" values="1,0"/>
+		<dip bits="3" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="5" name="First Bonus" ids="150000,200000" values="1,0"/>
+		<dip bits="4" name="Next Bonus every" ids="70000,100000" values="1,0"/>
+		<dip bits="6" name="Bonus gives" ids="Ball,Credit" values="1,0"/>
+		<dip bits="7" name="Balls" ids="3,5" values="1,0"/>
+	</switches>
+
+	<rom index="0" zip="flipjack.zip" md5="none">
+		<part name="3.d5" crc="123bd992"/>
+		<part name="1.l5" crc="4632263b"/>
+		<part name="2.m5" crc="e2bdce13"/>
+		<part name="4.f5" crc="d27e0184"/>
+		<part name="s.s5" crc="34515a7b"/>
+		<part name="cg.l6" crc="8d87f6b9"/>
+		<part name="b.h6" crc="bbc8fdcc"/>
+		<part name="r.f6" crc="8c02fe71"/>
+		<part name="g.d6" crc="8624d07f"/>
+		<part name="m3-7611-5.f8" crc="f0248102"/>
+	</rom>
+</misterromdescription>

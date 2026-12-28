@@ -1,0 +1,34 @@
+<misterromdescription>
+	<name>Kaitei Takara Sagashi</name>
+	<setname>kaitei</setname>
+	<parent>kaitei</parent>
+	<mameversion>0289</mameversion>
+	<rbf>warpwarp</rbf>
+	<year>1980</year>
+	<manufacturer>K'K-Tokki</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,-,-"></buttons>
+
+	<switches default="3F,FF" base="0">
+		<dip bits="0" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="1,2" name="Lives" ids="7,6,5,4"/>
+		<dip bits="3,4" name="Bonus Life" ids="10000,8000,6000,4000"/>
+	</switches>
+
+	<rom index="1"><part>06</part></rom>
+	<rom index="0" zip="kaitei.zip" md5="none">
+		<part name="kaitei_7.1k" crc="32f70d48"/>
+		<part name="kaitei_7.1k" crc="32f70d48"/>
+		<part name="kaitei_1.1m" crc="9a7ab3b9"/>
+		<part name="kaitei_2.1p" crc="5eeb0fff"/>
+		<part name="kaitei_3.1s" crc="5dff4df7"/>
+		<part name="kaitei_4.1t" crc="e5f303d6"/>
+		<part repeat="0x2000">FF</part>
+		<part name="kaitei_5.bin" crc="60fdb795"/>
+		<part name="kaitei_6.bin" crc="21399ace"/>
+	</rom>
+</misterromdescription>

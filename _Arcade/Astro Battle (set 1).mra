@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Astro Battle (set 1)</name>
+	<setname>abattle</setname>
+	<parent>astrof</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astrofighter</rbf>
+	<year>1979</year>
+	<manufacturer>bootleg? (Sidam)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr" values="0,1,2"/>
+		<dip bits="4,5" name="Bonus Life" ids="5000,7000,10000,None"/>
+		<dip bits="6" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>34</part></rom>
+	<rom index="0" zip="abattle.zip|astrof.zip" md5="none">
+		<part repeat="0x1000">FF</part>
+		<part name="10405-b.bin" crc="9ba57987"/>
+		<part name="10405-a.bin" crc="3fbbeeba"/>
+		<part name="10405-9.bin" crc="354cf432"/>
+		<part name="10405-8.bin" crc="4cee0c8b"/>
+		<part name="10405-4.bin" crc="9cb477f3"/>
+		<part name="10405-6.bin" crc="272de8f1"/>
+		<part name="10405-5.bin" crc="ff25acaa"/>
+		<part name="10405-3.bin" crc="6edf202d"/>
+		<part name="10405-7.bin" crc="02a35ad9"/>
+		<part name="10405-1.bin" crc="c68f6657"/>
+		<part name="10405-2.bin" crc="b206deda"/>
+		<part name="10405-0.bin" crc="c836a152"/>
+		<part name="2h-prot.bin" crc="a6bdd18c" offset="0x0" length="0x100"/>
+		<part name="8f-clr.bin" crc="3bf3ccb0" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

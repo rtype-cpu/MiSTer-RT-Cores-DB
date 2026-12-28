@@ -1,0 +1,45 @@
+<misterromdescription>
+	<name>Tri-Sports</name>
+	<setname>trisport</setname>
+	<rbf>trisports</rbf>
+	<mameversion>0289</mameversion>
+	<year>1989</year>
+	<manufacturer>Bally Midway</manufacturer>
+	<category>Sports</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<joystick>trackball</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Start-Set,Select,Coin 1,Coin 2,Service Coin,Tilt,Test Switch,Pause" default="A,B,Select,Start,X,Y,L,R"/>
+	<switches default="FF">
+		<dip name="Coinage" bits="0,2" ids="Battery Options,Free Play,4 Coins/1 Credit,3 Coins/1 Credit,1 Coin/3 Credits,1 Coin/2 Credits,2 Coins/1 Credit,1 Coin/1 Credit"/>
+		<dip name="Pool Turns" bits="3,4" ids="8,6,5,7"/>
+		<dip name="Bowling Difficulty" bits="5" ids="Advanced,Standard"/>
+		<dip name="Shot Timer" bits="6" ids="Slower,Standard"/>
+		<dip name="Golf Holes" bits="7" ids="4,3"/>
+	</switches>
+	<rom index="0" zip="trisport.zip" md5="none">
+		<interleave output="16">
+			<part name="tri_sports_a5_la3.a5" crc="fe1e9e37" map="01"/>
+			<part name="tri_sports_b5_la3.b5" crc="f352ec81" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="tri_sports_a6_la3.a6" crc="9c6a1398" map="01"/>
+			<part name="tri_sports_b6_la3.b6" crc="597b564c" map="10"/>
+		</interleave>
+		<interleave output="32">
+			<part name="tri_sports_h15_la2.h15" crc="18a44d43" map="0001"/>
+			<part name="tri_sports_h17_la2.h17" crc="874cd237" map="0010"/>
+			<part name="tri_sports_h18_la2.h18" crc="f7637a18" map="0100"/>
+			<part name="tri_sports_h14_la2.h14" crc="403f9401" map="1000"/>
+		</interleave>
+		<part name="tri_sports_u4_sl1.u4" crc="0ed8c904"/>
+		<part name="tri_sports_u19_sl1.u19" crc="b57d7d7e"/>
+		<part name="tri_sports_u20_sl1.u20" crc="3ae15c08"/>
+		<part name="tri_sports_e2_la2.e2" crc="f61149a0"/>
+		<part name="tri_sports_e1_la2.e1" crc="cf753497"/>
+	</rom>
+	<nvram index="4" size="16384"/>
+</misterromdescription>

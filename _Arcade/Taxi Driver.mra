@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Taxi Driver</name>
+	<setname>taxidriv</setname>
+	<parent>taxidriv</parent>
+	<mameversion>0276</mameversion>
+	<rbf>taxidriver</rbf>
+	<year>1984</year>
+	<manufacturer>Graphic Techno</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="00,04,00" base="0">
+		<dip bits="0,3" name="Coin A" ids="1C 1C,1C 2C,1C 3C,1C 4C,1C 5C,1C 6C,1C 7C,2C 1C,2C 3C,2C 5C,3C 1C,3C 2C,3C 4C,4C 1C,4C 2C,Free Play"/>
+		<dip bits="4,7" name="Coin B" ids="1C 1C,1C 2C,1C 3C,1C 4C,1C 5C,1C 6C,1C 7C,2C 1C,2C 3C,2C 5C,3C 1C,3C 2C,3C 4C,4C 1C,4C 2C,Free Play"/>
+		<dip bits="8,9" name="Lives" ids="3,4,5,255 (cheat)"/>
+		<dip bits="10" name="Cabinet" ids="Table,Upright"/>
+		<dip bits="11,13" name="Unknown 1" ids="1,2,3,4,5,6,7,8"/>
+		<dip bits="14" name="Unknown 2" ids="0,1"/>
+		<dip bits="15" name="Unused" ids="Off,On"/>
+		<dip bits="16,18" name="Fuel Consumption" ids="1 (slowest),2,3,4,5,6,7,8 (fastest)"/>
+		<dip bits="19,21" name="Unknown 3" ids="1,2,3,4,5,6,7,8"/>
+		<dip bits="22,23" name="Unknown 4" ids="40/30,30/20,20/15,10/10"/>
+	</switches>
+
+	<rom index="0" zip="taxidriv.zip" md5="none">
+		<part name="1.ic87" crc="6b2424e9"/>
+		<part name="2.ic86" crc="15111229"/>
+		<part name="3.ic85" crc="a7782eee"/>
+		<part name="4.ic84" crc="8eb0b16b"/>
+		<part name="8.ic4" crc="9f9a3865"/>
+		<part name="9.ic5" crc="b28b766c"/>
+		<part name="7.ic14" crc="2b4cbfe6"/>
+		<part name="5.m.ic68" crc="a3aa5f2f"/>
+		<part name="6.1.ic35" crc="bfddd550"/>
+		<part name="11.30.ic87" crc="7485eaea"/>
+		<part name="14.31.ic110" crc="0d99a33e"/>
+		<part name="15.32.ic111" crc="410fdf7c"/>
+		<part name="10.40.ic99" crc="c370b177"/>
+		<part name="12.21.ic88" crc="684b7bb0"/>
+		<part name="13.20.ic89" crc="d1ef110e"/>
+		<part name="tbp18s030.ic2" crc="c366a9c5"/>
+	</rom>
+</misterromdescription>

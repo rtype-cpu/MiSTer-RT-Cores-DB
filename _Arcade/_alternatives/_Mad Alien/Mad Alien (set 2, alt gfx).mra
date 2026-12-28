@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Mad Alien (set 2, alt gfx)</name>
+	<setname>madalienb</setname>
+	<parent>madalien</parent>
+	<mameversion>0276</mameversion>
+	<rbf>madalien</rbf>
+	<year>1980</year>
+	<manufacturer>Data East Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Missile,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0,1" name="Cars" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Coinage" ids="1 Coin/1 Play,1 Coin/2 Plays,2 Coins/1 Play,2 Coins/1 Play"/>
+		<dip bits="4,5" name="Bonus Car" ids="3000,5000,7000,None"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="0" zip="madalienb.zip|madalien.zip" md5="none">
+		<part repeat="4096">00</part>
+		<part name="mk-6.c4" crc="90be68af"/>
+		<part name="mj-6.4e" crc="aba10cbb"/>
+		<part name="m7-6.3f" crc="c3af484c"/>
+		<part name="m6-6.3hj" crc="78ca5a87"/>
+		<part name="m5-6.3k" crc="070e81ea"/>
+		<part name="m4-6.3l" crc="98225cb0"/>
+		<part name="m3-6.4f" crc="52fea0fc"/>
+		<part name="m2-6.4hj" crc="dba6c4f6"/>
+		<part name="m1-6.4k" crc="06991af6"/>
+		<part name="m0-6.4l" crc="57752b47"/>
+		<part name="m8-1.4de" crc="46162e7e"/>
+		<part name="m9-1.3de" crc="4175f5c4"/>
+		<part name="ma-.2bc" crc="aab16446"/>
+		<part name="mf-1.4h" crc="9b04c446"/>
+		<part name="mc-1.3k" crc="2710c47e"/>
+		<part name="me-1.3l" crc="7328a425"/>
+		<part name="md-1.3m" crc="b5329929"/>
+		<part repeat="1024">00</part>
+		<part name="mb-.5cd" crc="cb801e49"/>
+		<part name="prom.7e" crc="e622396a"/>
+	</rom>
+</misterromdescription>

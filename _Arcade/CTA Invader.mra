@@ -1,0 +1,35 @@
+<misterromdescription>
+	<name>CTA Invader</name>
+	<setname>ctainv</setname>
+	<mameversion>0276</mameversion>
+	<rbf>BeamInvader</rbf>
+	<year>19??</year>
+	<manufacturer>bootleg (CTA Corporation)</manufacturer>
+	<category>Shooter</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="04" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Bonus Life" ids="1000,1500,2000,2500"/>
+		<dip bits="5,6" name="Faster Bombs At" ids="29 Enemies,24 Enemies,19 Enemies,14 Enemies"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="ctainv.zip|beaminv.zip" md5="none">
+		<part name="0.bin" crc="363cd088"/>
+		<part name="1.bin" crc="04057d07"/>
+		<part name="2.bin" crc="569a3fe9"/>
+		<part name="3.bin" crc="772db93e"/>
+		<part name="4.bin" crc="c9f671d9"/>
+		<part name="5.bin" crc="a028342f"/>
+		<part repeat="2048">00</part>
+		<part name="6.bin" crc="06dcb63c"/>
+		<part repeat="23552">00</part>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,30 @@
+<misterromdescription>
+	<name>The Dealer</name>
+	<setname>dealer</setname>
+	<parent>dealer</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1984</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<buttons names="Hold 1,Hold 2,Hold 3,Hold 4,Hold 5,Cancel,Draw,Stand,Play,Coin,Service,Pause" default="Y,X,L,R,B,L2,A,R2,Start,Select,,"></buttons>
+
+	<switches default="FE" base="0">
+		<dip bits="0" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="1" name="Free Play" ids="On,Off"/>
+		<dip bits="6" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="7" name="Flip Screen" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>03</part></rom>
+	<rom index="0" zip="dealer.zip" md5="none">
+		<part name="u1.bin" crc="e06f3563"/>
+		<part name="u2.bin" crc="726bbbd6"/>
+		<part name="u3.bin" crc="ab721455"/>
+		<part name="u4.bin" crc="ddb903e4"/>
+	</rom>
+	<rom index="4" zip="dealer.zip" md5="none"><part name="dealer.nv" crc="a6f88459"/></rom>
+	<nvram index="4" size="4096"/>
+</misterromdescription>

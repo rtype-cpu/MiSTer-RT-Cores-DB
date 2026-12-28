@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Trivia ? Whiz (6221-02, Vertical)</name>
+	<setname>trvwzv</setname>
+	<rbf>triviawhiz</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Merit</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4</players>
+	<num_buttons>5</num_buttons>
+	<buttons names="Answer A,Answer B,Answer C,Answer D,Answer E,Coin 1,Coin 2,Pause,Books,Service" default="A,B,X,Y,R,Select,Start,L"/>
+	<switches default="FE" base="0">
+		<dip bits="0" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="1" name="Answers Shown" ids="On,Off"/>
+		<dip bits="2" name="On 0 Points" ids="Game Over,Continue"/>
+		<dip bits="3" name="Coin A" ids="2 Coins/1 Credit,1 Coin/1 Credit"/>
+		<dip bits="4" name="Coin Lockout at" ids="10 Credits,2 Credits"/>
+		<dip bits="5" name="Coin Lockout" ids="On,Off"/>
+		<dip bits="6" name="Cabinet" ids="Cocktail,Upright"/>
+	</switches>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="trvwzv.zip|trvwz.zip" md5="none">
+		<part name="ent-001_01" crc="c68ce954"/>
+		<part name="ent-001_02" crc="aac4ff63"/>
+		<part name="gen-001_01" crc="5deb1900"/>
+		<part repeat="0x4000">FF</part>
+		<part name="gen-001_02" crc="d2b53b6a"/>
+		<part name="spo-001_01" crc="7b56315d"/>
+		<part name="spo-001_02" crc="148b63ee"/>
+		<part name="spo-001_03" crc="a6af8e41"/>
+		<part repeat="0x18000">FF</part>
+		<part name="6221-02_u5.u5" crc="fd3531ac"/>
+		<part name="6221-02_u6.u6" crc="29e43d0e"/>
+		<part name="trvs_u39.u39" crc="b9d9a80e"/>
+		<part name="trvs_u38.u38" crc="8348083e"/>
+		<part name="trvs_u37.u37" crc="b4d3c9f4"/>
+		<part name="trvs_u40.u40" crc="1f0ff6e0"/>
+	</rom>
+	<nvram index="4" size="2048"/>
+</misterromdescription>

@@ -1,0 +1,26 @@
+<misterromdescription>
+	<name>Warp-1</name>
+	<setname>warp1</setname>
+	<parent>warp1</parent>
+	<mameversion>0289</mameversion>
+	<rbf>dai3wakusei</rbf>
+	<year>1979</year>
+	<manufacturer>Sun Electronics</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Test,Pause" default="A,Start,R,Select,,L"></buttons>
+
+	<switches default="20" base="0">
+		<dip bits="5" name="High Score Table" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>02 14 F0</part></rom>
+	<rom index="0" zip="warp1.zip" md5="none">
+		<part name="tvg_23.6" crc="c956b3a8"/>
+		<part name="tvg_24.7" crc="6cca323d"/>
+		<part name="tvg_25.8" crc="5aa6eb1e"/>
+		<part name="tvg_26.9" crc="840c1a75"/>
+	</rom>
+</misterromdescription>

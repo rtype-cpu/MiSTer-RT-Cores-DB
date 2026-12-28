@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Daifugo (Japan)</name>
+	<region>Japan</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<!-- PARTLY AN IMITATION: the program of the 8741 (coins and keys) was never dumped. This core imitates that chip, see the README. MAME: protection not emulated. -->
+	<setname>daifugo</setname>
+	<parent>daifugo</parent>
+	<rbf>Daifugo</rbf>
+	<mameversion>0289</mameversion>
+	<year>1983</year>
+	<manufacturer>Seta Kikaku / Sega (Esco Trading Co license)</manufacturer>
+	<category>Card game</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls>card panel</special_controls>
+	<num_buttons>3</num_buttons>
+	<buttons names="Play Card,Yes,No / Pass,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,X,Start,R,Select,-,L"/>
+	<switches default="F8">
+		<dip name="Difficulty" bits="0,1" ids="Easy,Normal,Hard,Hardest"/>
+		<dip name="Coinage" bits="2" ids="1 Coin 1 Credit,1 Coin 2 Credits"/>
+		<dip name="Flip Screen" bits="3" ids="On,Off"/>
+		<dip name="CPU Cards" bits="4" ids="Not Open,Open"/>
+		<dip name="Time" bits="5" ids="300,400"/>
+	</switches>
+	<rom index="0" zip="daifugo.zip" md5="51dd141bb3f23102962c8ced050f5136">
+		<part name="ca2_1.1c" crc="cef063a1"/>
+		<part name="ca2_2.1d" crc="29e17bb9"/>
+		<part name="ca2_3.1e" crc="570dc665"/>
+		<part name="ca2_4.1h" crc="85a1707c"/>
+		<part name="ca1_5.7c" crc="36f08de2"/>
+		<part name="ca1_6.7d" crc="c70b8f3d"/>
+		<part name="ca1_7.7e" crc="12a6ba09"/>
+		<part name="tbp18s030.7l" crc="bd674823"/>
+		<part name="tbp24s10.6k" crc="6bd28c7a"/>
+	</rom>
+</misterromdescription>

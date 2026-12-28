@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Tank Busters</name>
+	<setname>tankbust</setname>
+	<parent>tankbust</parent>
+	<mameversion>0289</mameversion>
+	<rbf>tankbusters</rbf>
+	<year>1985</year>
+	<manufacturer>Tehkan / Valadon Automation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Fire,Turret,Start 1P,Start 2P,Coin,Coin 2,Pause,Coin 3,Coin 4" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="6B,00" base="0">
+		<dip bits="0,1" name="Difficulty" ids="Very Hard,Normal,Hard,Easy"/>
+		<dip bits="2" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="3" name="Language" ids="French,English"/>
+		<dip bits="4" name="Bonus Life" ids="60000,None"/>
+		<dip bits="5" name="Coin 1 / Coin 2" ids="2C 1C / 1C 1C,1C 1C / 1C 2C"/>
+		<dip bits="6,7" name="Lives" ids="4,3,2,1"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Table"/>
+	</switches>
+
+	<rom index="0" zip="tankbust.zip" md5="none">
+		<part name="a-s4-6.bin" crc="8ebe7317"/>
+		<part name="a-s7-9.bin" crc="047aee33"/>
+		<part repeat="0x2000">00</part>
+		<part name="a-s5_7.bin" crc="dd4800ca"/>
+		<part name="a-s6-8.bin" crc="f8801238"/>
+		<part name="a-s8-10.bin" crc="9e826faa"/>
+		<part name="a-b3-1.bin" crc="b0f56102"/>
+		<part name="b-r3-14.bin" crc="4310a815"/>
+		<part name="a-d5-2.bin" crc="0bbf3fdb"/>
+		<part name="a-d6-3.bin" crc="4398dc21"/>
+		<part name="a-d7-4.bin" crc="aca197fc"/>
+		<part name="a-d8-5.bin" crc="1e6edc17"/>
+		<part name="b-m4-11.bin" crc="eb88ee1f"/>
+		<part name="b-m5-12.bin" crc="4c65f399"/>
+		<part name="b-m6-13.bin" crc="a5baa413"/>
+		<part name="tb-prom.1s8" crc="dfaa086c"/>
+		<part name="tb-prom.2r8" crc="ec50d674"/>
+		<part name="tb-prom.3p8" crc="3e70eafd"/>
+		<part name="tb-prom.4k8" crc="624f40d2"/>
+	</rom>
+</misterromdescription>

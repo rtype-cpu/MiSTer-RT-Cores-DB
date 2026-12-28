@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Puzzle Star (Sang Ho Soft)</name>
+	<setname>pzlestar</setname>
+	<mameversion>0276</mameversion>
+	<rbf>pzlestar</rbf>
+	<year>1991</year>
+	<manufacturer>Sang Ho Soft</manufacturer>
+	<category>Puzzle (adults only)</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>0</num_buttons>
+	<buttons names="Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="Start,X,Select,R,L"></buttons>
+
+	<switches default="3F,3F" base="0">
+		<dip bits="0,1" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+		<dip bits="2,3" name="Coinage" ids="3 Coins/1 Credit,2 Coins/1 Credit,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="4" name="Unknown SW1:4" ids="On,Off"/>
+		<dip bits="5" name="Unknown SW1:3" ids="On,Off"/>
+		<dip bits="6" name="Display Numbers on Tiles" ids="Off,On"/>
+		<dip bits="8" name="Unknown P1 1" ids="On,Off"/>
+		<dip bits="9" name="Unknown P1 2" ids="On,Off"/>
+		<dip bits="10" name="Unknown P1 3" ids="On,Off"/>
+		<dip bits="11" name="Unknown P2 1" ids="On,Off"/>
+		<dip bits="12" name="Unknown P2 2" ids="On,Off"/>
+		<dip bits="13" name="Unknown P2 3" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="pzlestar.zip" md5="none">
+		<part name="rom01.bin" crc="0b327a3b"/>
+		<part name="rom02.bin" crc="dc859437"/>
+		<part name="rom03.bin" crc="f92b5624"/>
+		<part name="rom04.bin" crc="929e7491"/>
+		<part name="rom05.bin" crc="8c6f71e5"/>
+		<part name="rom06.bin" crc="84599227"/>
+		<part name="rom08.bin" crc="18d2bfe2"/>
+		<part name="rom07.bin" crc="6f64cc35"/>
+		<part name="rom09.bin" crc="19a31115"/>
+		<part name="rom10.bin" crc="c003328b"/>
+		<part name="rom11.bin" crc="d36c1f92"/>
+		<part name="rom12.bin" crc="baa82727"/>
+		<part name="rom13.bin" crc="8b4b6a2c"/>
+	</rom>
+</misterromdescription>

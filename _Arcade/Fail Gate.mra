@@ -1,0 +1,40 @@
+<misterromdescription>
+	<name>Fail Gate</name>
+	<setname>failgate</setname>
+	<rbf>FailGate</rbf>
+	<mameversion>0276</mameversion>
+	<year>1991</year>
+	<manufacturer>Success</manufacturer>
+	<category>Shooter</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Shock Wave,Thrust,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,Start,X,Select,R,Y,L"/>
+	<switches default="FF,FF">
+		<dip name="Coin A" bits="0,2" ids="5 Coins 1 Credit,4 Coins 1 Credit,3 Coins 1 Credit,2 Coins 1 Credit,1 Coin 4 Credits,1 Coin 3 Credits,1 Coin 2 Credits,1 Coin 1 Credit"/>
+		<dip name="Coin B" bits="3,5" ids="5 Coins 1 Credit,4 Coins 1 Credit,3 Coins 1 Credit,2 Coins 1 Credit,1 Coin 4 Credits,1 Coin 3 Credits,1 Coin 2 Credits,1 Coin 1 Credit"/>
+		<dip name="Lives" bits="8" ids="5,3"/>
+		<dip name="Starting Energy" bits="9,10" ids="2700,1800,2100,2400"/>
+		<dip name="Energy per Pickup" bits="11,12" ids="180,150,90,120"/>
+		<dip name="Difficulty" bits="13,14" ids="Hardest,Hard,Medium,Easy"/>
+	</switches>
+	<rom index="0" zip="failgate.zip" md5="none">
+		<part name="back1.fail.1c" crc="de6bb59b"/>
+		<part name="back1.fail.1b" crc="0421b0f7"/>
+		<part name="back0.fail.1b" crc="a80066d6"/>
+		<part name="back0.fail.1c" crc="71aae804"/>
+		<part name="obj.fail.1a" crc="b32f1357"/>
+		<part name="fail.k19" crc="b8ed4b0d"/>
+		<part name="fail.k20" crc="893132a0"/>
+		<part name="fail.f7" crc="9d74085e"/>
+		<part name="fail.f6" crc="9cb6e402"/>
+		<part name="fail.f11" crc="845047d0"/>
+		<part name="fail.d16" crc="c784cc55"/>
+		<part name="back1.fail.2b" crc="36eead99"/>
+		<part name="back0.fail.2b" crc="dbb1709f"/>
+		<part name="obj.fail.2a" crc="5d11f0de"/>
+	</rom>
+</misterromdescription>

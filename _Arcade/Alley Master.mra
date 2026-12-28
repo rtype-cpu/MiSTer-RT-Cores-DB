@@ -1,0 +1,67 @@
+<misterromdescription>
+	<name>Alley Master</name>
+	<region>USA</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>alleymas</setname>
+	<parent>upyoural</parent>
+	<rbf>UpYourAlley</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Cinematronics</manufacturer>
+	<category>Sports - Bowling</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<joystick>analog</joystick>
+	<special_controls>two analog sticks</special_controls>
+	<num_buttons>4</num_buttons>
+	<buttons names="Arrow Left,Arrow Right,Man Left,Man Right,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Start,R,Select,-,-,L"/>
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="alleymas.zip|upyoural.zip" md5="21aac3c1d5af74314744662b5ebfa266">
+		<!-- master processor -->
+		<part name="02-13509-00.u101" crc="4273e260"/>
+		<part name="02-13509-00.u101" crc="4273e260"/>
+		<part name="02-13510-00.u102" crc="eb6575aa"/>
+		<part name="02-13511-00.u103" crc="cc9d778c"/>
+		<part name="02-13512-00.u104" crc="8edb129b"/>
+		<part name="02-13513-00.u105" crc="a342dc8e"/>
+		<part name="02-13514-00.u106" crc="b396c254"/>
+		<part name="02-13515-00.u107" crc="3ca13e8c"/>
+		<!-- slave processor -->
+		<part name="03-14150-01_uya_chk-3c1d.u3" crc="3fee63ae"/>
+		<part name="03-14150-01_uya_chk-3c1d.u3" crc="3fee63ae"/>
+		<part name="03-14151-01_uya_chk-05a7.u4" crc="d302b5d1"/>
+		<part name="03-14152-01_uya_chk-c686.u5" crc="79bdb24d"/>
+		<part name="03-14153-01_uya_chk-9254.u6" crc="f0b15d68"/>
+		<part name="03-14154-01_uya_chk-2d51.u7" crc="6974036c"/>
+		<part name="03-14155-01_uya_chk-42b6.u8" crc="a4357b5a"/>
+		<part name="03-14156-01_uya_chk-43e3.u9" crc="6d74274e"/>
+		<!-- characters, background map -->
+		<part name="02-13501-00.u093" crc="54456e6f"/>
+		<part name="02-13501-00.u093" crc="54456e6f"/>
+		<part name="02-13502-00.u094" crc="edc240da"/>
+		<part name="02-13502-00.u094" crc="edc240da"/>
+		<part name="02-13503-00.u095" crc="19793ed0"/>
+		<part name="02-13503-00.u095" crc="19793ed0"/>
+		<part repeat="0x4000">00</part>
+		<part name="03-14164-01_uya_chk-e1d0.u92" crc="a020eab5"/>
+		<part name="03-14164-01_uya_chk-e1d0.u92" crc="a020eab5"/>
+		<part name="03-14159-01_uya_chk-ca48.u69" crc="79abb979"/>
+		<part name="03-14159-01_uya_chk-ca48.u69" crc="79abb979"/>
+		<part repeat="0x4000">00</part>
+		<part name="03-14158-01_uya_chk-18c8.u68" crc="0c583385"/>
+		<part name="03-14158-01_uya_chk-18c8.u68" crc="0c583385"/>
+		<part name="03-14162-01_uya_chk-10e0.u90" crc="0e1769e3"/>
+		<part name="03-14162-01_uya_chk-10e0.u90" crc="0e1769e3"/>
+		<part repeat="0x4000">00</part>
+		<part repeat="0x4000">00</part>
+		<!-- settings, empty battery RAM -->
+		<part name="eeprom-upyoural.bin" crc="8c622ba1"/>
+		<part repeat="0x4000">00</part>
+	</rom>
+	<nvram index="4" size="16512"/>
+</misterromdescription>

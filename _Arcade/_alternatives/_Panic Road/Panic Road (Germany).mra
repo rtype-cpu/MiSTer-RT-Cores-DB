@@ -1,0 +1,59 @@
+<misterromdescription>
+	<name>Panic Road (Germany)</name>
+	<setname>panicrg</setname>
+	<rbf>panicroad</rbf>
+	<mameversion>0276</mameversion>
+	<year>1986</year>
+	<manufacturer>Seibu Kaihatsu (Taito license)</manufacturer>
+	<category>Pinball</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="Left Flipper,Right Flipper,Left Shake,Right Shake,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,X,Y,Start,R,Select,-,L"/>
+	<switches default="BF,BE">
+		<dip name="Coin 1" bits="0,2" ids="5 Coins 1 Credit,1 Coin 5 Credits,3 Coins 1 Credit,1 Coin 2 Credits,4 Coins 1 Credit,1 Coin 3 Credits,2 Coins 1 Credit,1 Coin 1 Credit"/>
+		<dip name="Coin 2" bits="3,4" ids="2 Coins 3 Credits,1 Coin 2 Credits,2 Coins 1 Credit,1 Coin 1 Credit"/>
+		<dip name="Service Mode" bits="5" ids="On,Off"/>
+		<dip name="Continue" bits="6" ids="Yes,No"/>
+		<dip name="Unknown (1-8)" bits="7" ids="On,Off"/>
+		<dip name="Demo Sounds" bits="8" ids="On,Off"/>
+		<dip name="Difficulty" bits="9,10" ids="Hardest,Hard,Medium,Easy"/>
+		<dip name="Extra Ball" bits="11,12" ids="500k then each 1000k,200k then each 400k,100k then each 200k,50k then each 100k"/>
+		<dip name="Balls" bits="13,14" ids="4,3,2,1"/>
+		<dip name="Cabinet" bits="15" ids="Cocktail,Upright"/>
+	</switches>
+	<rom index="0" zip="panicrg.zip|panicr.zip|t5182.zip" md5="none">
+		<interleave output="32">
+			<part name="2a.bin" crc="3ac0e5b4" map="0001"/>
+			<part name="2b.bin" crc="567d327b" map="0010"/>
+			<part name="2c.bin" crc="cd77ec79" map="0100"/>
+			<part name="2d.bin" crc="218d2c3e" map="1000"/>
+		</interleave>
+		<interleave output="16">
+			<part name="2j.bin" crc="80f05923" map="01"/>
+			<part name="2k.bin" crc="35f07bca" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="2g.19m" crc="cf759403" map="01"/>
+			<part name="1g.19n" crc="06877f9b" map="10"/>
+		</interleave>
+		<part name="22d.bin" crc="eb1a46e1"/>
+		<part name="5d.bin" crc="f3466906"/>
+		<part name="7d.bin" crc="8032c1e9"/>
+		<interleave output="16">
+			<part name="13f.bin" crc="4e6b3c04" map="01"/>
+			<part name="15f.bin" crc="d735b572" map="10"/>
+		</interleave>
+		<part name="t5182.rom" crc="d354c8fc"/>
+		<part name="b.14c" crc="145d1e0d"/>
+		<part name="a.15c" crc="c75772bc"/>
+		<part name="c.13c" crc="11c11bbd"/>
+		<part name="12d.bpr" crc="0df8aa3c"/>
+		<part name="8a.bpr" crc="908684a6"/>
+		<part name="10j.bpr" crc="1dd80ee1"/>
+		<part name="d.9b" crc="f99cac4b"/>
+		<part name="10l.bpr" crc="f3f29695"/>
+	</rom>
+</misterromdescription>

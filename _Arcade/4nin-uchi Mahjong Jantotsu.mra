@@ -1,0 +1,40 @@
+<misterromdescription>
+	<name>4nin-uchi Mahjong Jantotsu</name>
+	<setname>jantotsu</setname>
+	<rbf>jantotsu</rbf>
+	<mameversion>0276</mameversion>
+	<year>1983</year>
+	<manufacturer>Sanritsu</manufacturer>
+	<category>Mahjong</category>
+	<region>Japan</region>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls>mahjong panel</special_controls>
+	<num_buttons>6</num_buttons>
+	<buttons names="Press Tile,Pon,Chi,Kan,Reach,Ron,Start 1P,Coin 1,Start 2P,Coin 2,Nagare,Yes,No,Pause" default="A,B,X,Y,L,R,Start,Select"/>
+	<switches default="90,47">
+		<dip name="Coinage" bits="0" ids="1 Coin/1 Play,1 Coin/2 Plays"/>
+		<dip name="Your Time, 1 Player" bits="2,4" ids="30 s,50 s,70 s,90 s,110 s,130 s,150 s,170 s"/>
+		<dip name="Your Time, 2 Players" bits="5,7" ids="30 s,50 s,70 s,90 s,110 s,130 s,150 s,170 s"/>
+		<dip name="Computer Waits" bits="8,10" ids="3.4 s,2.9 s,2.4 s,1.8 s,1.3 s,0.8 s,0.5 s,0.2 s"/>
+		<dip name="Service Mode" bits="12" ids="Off,On"/>
+		<dip name="Music" bits="13" ids="On,Off"/>
+		<dip name="Background" bits="14,15" ids="Black,Blue,Green,Purple"/>
+	</switches>
+	<rom index="0" zip="jantotsu.zip" md5="none">
+		<part name="jat-00.2b" crc="bed10f86"/>
+		<part name="jat-01.3b" crc="cc9312e9"/>
+		<part name="jat-02.4b" crc="292969f1"/>
+		<part name="jat-03.2e" crc="7452ff63"/>
+		<part name="jat-04.3e" crc="734e029f"/>
+		<part name="jat-05.4e" crc="1a725e1a"/>
+		<part name="jat-43.9b" crc="3c1d843c"/>
+		<part name="jat-42.8b" crc="3ac3efbf"/>
+		<part name="jat-41.7b" crc="ce08ed71"/>
+		<part name="jat-40.6b" crc="2275253e"/>
+		<part name="jat-60.10p" crc="65528ae0"/>
+	</rom>
+</misterromdescription>

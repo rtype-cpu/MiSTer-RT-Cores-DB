@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Halley's Comet (US)</name>
+	<setname>halleysc</setname>
+	<rbf>HalleysComet</rbf>
+	<mameversion>0289</mameversion>
+	<year>1986</year>
+	<manufacturer>Taito America (Coin-It license)</manufacturer>
+	<category>Shooter / Flying Vertical</category>
+	<rotation>vertical (cw)</rotation>
+	<players>2</players>
+	<joystick>8-way</joystick>
+	<resolution>15kHz</resolution>
+	<buttons names="Fire,Hyperspace,Start 1P,Start 2P,Coin,Pause,Coin 2,Service,Tilt" default="A,B,Start,R,Select,L" count="2"/>
+	<switches default="FE,FF,FF,FF">
+		<dip bits="1" name="Flip Screen" ids="On,Off"/>
+		<dip bits="3" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="2" name="Test Mode" ids="On,Off"/>
+		<dip bits="8,9" name="Difficulty" ids="Hardest,Hard,Easy,Medium"/>
+		<dip bits="10,11" name="Bonus Life" ids="100k 600k 500k+,200k 1200k 1000k+,200k 1000k 800k+,200k 800k 600k+"/>
+		<dip bits="12,13" name="Lives" ids="4 no bonus,4,2,3"/>
+		<dip bits="4,5" name="Coin A" ids="2C/3P,2C/1P,1C/2P,1C/1P"/>
+		<dip bits="6,7" name="Coin B" ids="2C/3P,2C/1P,1C/2P,1C/1P"/>
+		<dip bits="0" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="29" name="Coin Slots" ids="1,2"/>
+		<dip bits="18,20" name="Start Area (hold Start)" ids="22 Saturn,19 Uranus,16 Neptune,13 Pluto,10 Sun,7 Mercury,4 Venus,1 Earth"/>
+		<dip bits="22" name="Invincible (hold Start)" ids="On,Off"/>
+		<dip bits="23" name="Endless Lives (hold Start)" ids="On,Off"/>
+		<dip bits="17" name="Free Play (hold Start)" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="halleysc.zip" md5="none">
+		<part crc="a5e82b3e" name="a62_01.30"/>
+		<part crc="25f5bcd3" name="a62_02.31"/>
+		<part crc="e65d8312" name="a62-15.52"/>
+		<part crc="fad74dfe" name="a62_04.50"/>
+		<part crc="c5834a7a" name="a62_12.78"/>
+		<part crc="3ae7231e" name="a62_10.77"/>
+		<part crc="b9210dbe" name="a62_08.80"/>
+		<part crc="1165a622" name="a62-16.79"/>
+		<part crc="d0e9974e" name="a62_11.89"/>
+		<part crc="e93ef281" name="a62_09.88"/>
+		<part crc="64c95e8b" name="a62_07.91"/>
+		<part crc="c3c877ef" name="a62_05.90"/>
+		<part crc="7ce290db" name="a62_13.5"/>
+		<part crc="ea74b1a2" name="a62_14.4"/>
+	</rom>
+</misterromdescription>

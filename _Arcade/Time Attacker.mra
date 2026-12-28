@@ -1,0 +1,41 @@
+<misterromdescription>
+	<name>Time Attacker</name>
+	<setname>tattack</setname>
+	<rbf>timeattacker</rbf>
+	<mameversion>0276</mameversion>
+	<year>1983</year>
+	<manufacturer>Shonan</manufacturer>
+	<category>Ball &amp; Paddle</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls>spinner, paddle</special_controls>
+	<num_buttons>1</num_buttons>
+	<region>Japan</region>
+
+	<rom index="0" zip="tattack.zip" md5="none">
+		<part name="rom.9a" crc="47120994"/>
+		<part name="rom.6c" crc="88ce45cf"/>
+	</rom>
+	<!-- 7910cq, the melody chip, was never dumped and is not needed: the core plays the tune itself -->
+
+	<!-- SW1, SW2 and the medal output of the board (not a switch) -->
+	<switches default="DF,FD,01">
+		<dip bits="0,3" name="Game Time" ids="2:00,2:05,2:10,2:15,2:20,2:25,2:30,2:35,2:40,2:45,2:50,2:55,3:00,3:05,3:10,3:15"/>
+		<dip bits="4" name="Blinking Brick 30 Seconds" ids="Once Only,No Limit"/>
+		<dip bits="5" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="6,7" name="Balls" ids="3,5,7,Infinite"/>
+		<dip bits="8" name="Oil Zones" ids="No,Yes"/>
+		<dip bits="9" name="Coinage" ids="1 Coin 1 Play,1 Coin 2 Plays"/>
+		<dip bits="10" name="Game Mode" ids="5 Bricks (Test),Normal"/>
+		<dip bits="11" name="SW2:4 (Unused)" ids="On,Off"/>
+		<dip bits="12,13" name="Enemies" ids="No,At 40 Bricks,At 20 Bricks,Yes"/>
+		<dip bits="14" name="Enemies In Last 30 Seconds" ids="No,Yes"/>
+		<dip bits="15" name="Oil Zones In Last 30 Seconds" ids="No,Yes"/>
+		<dip bits="16" name="Medal Output (not a switch)" ids="Type A,Type B"/>
+	</switches>
+
+	<buttons names="Serve,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"/>
+</misterromdescription>

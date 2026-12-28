@@ -1,0 +1,53 @@
+<misterromdescription>
+	<name>Quiz Punch (Korea)</name>
+	<region>Korea</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>quizpun</setname>
+	<parent>quizpun</parent>
+	<rbf>QuizPunch</rbf>
+	<mameversion>0289</mameversion>
+	<mamestatus>not working in MAME</mamestatus>
+	<year>1988</year>
+	<manufacturer>Space Computer</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2</players>
+	<joystick></joystick>
+	<special_controls>four answer buttons</special_controls>
+	<num_buttons>4</num_buttons>
+	<buttons names="Answer 1,Answer 2,Answer 3,Answer 4,Start 1P,Coin,Start 2P,Pause" default="A,B,X,Y,Start,Select,R,L"/>
+	<!-- a bit is 1 when the switch is off -->
+	<switches default="FF">
+		<dip name="Service Mode (Reset)" bits="0" ids="On,Off"/>
+		<dip name="Demo Sounds" bits="1" ids="On,Off"/>
+		<dip name="Coinage" bits="2,3" ids="3 Coins 1 Credit,2 Coins 1 Credit,1 Coin 2 Credits,1 Coin 1 Credit"/>
+		<dip name="Seconds to Answer" bits="4,5" ids="9,8,7,6"/>
+		<dip name="Lives" bits="6,7" ids="5,4,3,2"/>
+	</switches>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="quizpun.zip" md5="227d89ebad891cb05a7e1777a1ddb721">
+		<part name="11.u117" crc="13541476"/>
+		<part name="12.u118" crc="678b57c1"/>
+		<part name="13.u119" crc="9c0ee0de"/>
+		<part name="14.u120" crc="21c11262"/>
+		<part name="04.u21" crc="fa8d64f4"/>
+		<part name="03.u20" crc="8dda8167"/>
+		<part name="09.u29" crc="b9f28569"/>
+		<part name="10.u30" crc="db5762c0"/>
+		<part name="01.u1" crc="58506040"/>
+		<part name="02.u2" crc="9294a19c"/>
+		<part name="15.u111" crc="0ffe42d9"/>
+		<part name="06.u26" crc="6d071b6d"/>
+		<part name="07.u27" crc="0f8b516e" length="0x2000"/>
+		<part name="08.u28" crc="51c0c5cb"/>
+		<part name="05.u22" crc="515f337e"/>
+		<part name="68705p5.bin" crc="2e52bc67"/>
+		<part repeat="0x1800">00</part>
+	</rom>
+	<nvram index="4" size="128"/>
+</misterromdescription>

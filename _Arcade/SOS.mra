@@ -1,0 +1,30 @@
+<misterromdescription>
+	<name>SOS</name>
+	<setname>sos</setname>
+	<parent>sos</parent>
+	<mameversion>0289</mameversion>
+	<rbf>warpwarp</rbf>
+	<year>1979</year>
+	<manufacturer>K'K-Tokki (Namco license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,-,-"></buttons>
+
+	<switches default="2A,FF" base="0">
+		<dip bits="0" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="1,2" name="Lives" ids="2,3,4,5"/>
+		<dip bits="3,4" name="Coinage" ids="Free Play,1c/1cr,1c/2cr,2c/1cr"/>
+		<dip bits="5" name="Nudity" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>03</part></rom>
+	<rom index="0" zip="sos.zip" md5="none">
+		<part name="sos.p1" crc="f70bdafb"/>
+		<part name="sos.p2" crc="58e9c480"/>
+		<part repeat="0x3000">FF</part>
+		<part name="sos.chr" crc="66f983e4"/>
+	</rom>
+</misterromdescription>

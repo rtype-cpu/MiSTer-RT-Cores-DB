@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Counter Run (bootleg set 3)</name>
+	<setname>countrunb3</setname>
+	<parent>countrun</parent>
+	<mameversion>0289</mameversion>
+	<rbf>gigas</rbf>
+	<year>1988</year>
+	<manufacturer>bootleg</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>horizontal</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way, spinner</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="BF,FF,FF" base="0">
+		<dip bits="0" name="Lives" ids="2,3"/>
+		<dip bits="1,2" name="Bonus Life" ids="ONLY 20000 Points,30000 80000 and every 80000 Points,20000 &amp; 60000 Points,20000 60000 and every 60000 Points"/>
+		<dip bits="3,4" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+		<dip bits="5" name="Allow Continue" ids="No,Yes"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="7" name="Flip Screen" ids="On,Off"/>
+		<dip bits="8,11" name="Coin A" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="12,15" name="Coin B" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,1c/25cr,2c/1cr,3c/2cr,1c/2cr,1c/50cr,2c/3cr,3c/4cr,1c/3cr,1c/10cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="23" name="Coin Slots" ids="1,2"/>
+	</switches>
+
+	<rom index="1"><part>82</part></rom>
+	<rom index="0" zip="countrunb3.zip|countrun.zip" md5="none">
+		<part name="electric_16.t2" crc="14061503"/>
+		<part repeat="0x10000">00</part>
+		<part name="electric_10.m2" crc="41cd6adb" offset="0x4000" length="0x4000"/>
+		<part name="electric_11.l2" crc="2a94c9e3" offset="0x4000" length="0x4000"/>
+		<part name="electric_12.g2" crc="40492c87" offset="0x4000" length="0x4000"/>
+		<part name="electric_13.f2" crc="6cb26eda" offset="0x4000" length="0x4000"/>
+		<part name="electric_14.d2" crc="a2f7502c" offset="0x4000" length="0x4000"/>
+		<part name="electric_15.c2" crc="39fc7e8d" offset="0x4000" length="0x4000"/>
+		<part name="electric_9.o2" crc="2c3b6f8f"/>
+		<part repeat="0x2000">00</part>
+		<part name="n82s129n.9l" crc="63c114ad"/>
+		<part name="n82s129n.8l" crc="d16f95cc"/>
+		<part name="n82s129n.9h" crc="217db2c1"/>
+		<part name="n82s129n.8h" crc="8d983949"/>
+		<part name="n82s129n.9m" crc="33e87550"/>
+		<part name="n82s129n.8m" crc="c77d0077"/>
+	</rom>
+</misterromdescription>

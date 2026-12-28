@@ -1,0 +1,39 @@
+<misterromdescription>
+	<name>Tomahawk 777 (rev 5)</name>
+	<setname>tomahawk</setname>
+	<parent>tomahawk</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astrofighter</rbf>
+	<year>1980</year>
+	<manufacturer>Data East</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr" values="0,1,2"/>
+		<dip bits="4,5" name="Bonus Life" ids="5000,7000,10000,None"/>
+		<dip bits="6" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="tomahawk.zip" md5="none">
+		<part repeat="0x1C00">FF</part>
+		<part name="thawk.l8" crc="b01dab4b"/>
+		<part name="thawk.l7" crc="3a6549e8"/>
+		<part name="thawk.l6" crc="863e47f7"/>
+		<part name="thawk.l5" crc="de0183bc"/>
+		<part name="thawk.l4" crc="11e9c7ea"/>
+		<part name="thawk.l3" crc="ec44d388"/>
+		<part name="thawk.l2" crc="dc0a0f54"/>
+		<part name="thawk.l1" crc="1d9dab9c"/>
+		<part name="thawk.l0" crc="d21a1eba"/>
+		<part repeat="0x100">00</part>
+		<part name="t777.clr" crc="d6a528fd" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

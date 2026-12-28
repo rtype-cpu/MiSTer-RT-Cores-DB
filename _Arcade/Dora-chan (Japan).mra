@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Dora-chan (Japan)</name>
+	<setname>dorachan</setname>
+	<mameversion>0276</mameversion>
+	<rbf>BeamInvader</rbf>
+	<year>1980</year>
+	<manufacturer>Alpha Denshi Co. / Craul Denshi</manufacturer>
+	<category>Maze</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="FF" base="0">
+		<dip bits="5" name="Switch 6 (no effect seen)" ids="On,Off"/>
+		<dip bits="6" name="Switch 7 (no effect seen)" ids="On,Off"/>
+		<dip bits="7" name="Switch 8 (animal moves)" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>03</part></rom>
+	<rom index="0" zip="dorachan.zip" md5="none">
+		<part name="c1.e1" crc="29d66a96"/>
+		<part name="d2.e2" crc="144b6cd1"/>
+		<part name="d3.e3" crc="a9a1bed7"/>
+		<part name="d4.e5" crc="099ddf4b"/>
+		<part name="c5.e6" crc="49449dab"/>
+		<part name="d6.e7" crc="5e409680"/>
+		<part repeat="2048">00</part>
+		<part name="c7.e8" crc="b331a5ff"/>
+		<part repeat="15360">00</part>
+		<part name="d8.rom" crc="5fe1e731"/>
+		<part name="d9.rom" crc="338881a8"/>
+		<part name="d10.rom" crc="f8c59517"/>
+		<part name="d11.rom" crc="c2e0f066"/>
+		<part name="d12.rom" crc="275e5dc1"/>
+		<part name="d13.rom" crc="24ccfcf9"/>
+		<part name="d14.rom" crc="c0d3ee84"/>
+		<part repeat="1024">00</part>
+	</rom>
+</misterromdescription>

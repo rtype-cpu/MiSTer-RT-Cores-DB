@@ -1,0 +1,67 @@
+<misterromdescription>
+	<name>Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype)</name>
+	<setname>divebomb</setname>
+	<mameversion>0276</mameversion>
+	<rbf>divebomber</rbf>
+	<year>1989</year>
+	<manufacturer>Konami</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,Select,R,Y,L"></buttons>
+
+	<!-- The board has four banks, the game reads the first two. MAME calls the coin switches unknown; they were tested in MAME. -->
+	<switches default="FF,02,FF,FF" base="0">
+		<dip bits="0,3" name="Coinage" ids="Free Play,4C 3C,4C 1C,3C 4C,3C 2C,3C 1C,2C 5C,2C 3C,2C 1C,1C 7C,1C 6C,1C 5C,1C 4C,1C 3C,1C 2C,1C 1C"/>
+		<dip bits="4,7" name="Coinage 2 (no effect)" ids="Free Play,4C 3C,4C 1C,3C 4C,3C 2C,3C 1C,2C 5C,2C 3C,2C 1C,1C 7C,1C 6C,1C 5C,1C 4C,1C 3C,1C 2C,1C 1C"/>
+		<dip bits="8,9" name="Lives" ids="9,7,5,3"/>
+		<dip bits="10" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="11" name="Unknown SW2:4" ids="On,Off"/>
+		<dip bits="12" name="Unknown SW2:5" ids="On,Off"/>
+		<dip bits="13" name="Unknown SW2:6" ids="On,Off"/>
+		<dip bits="14" name="Unknown SW2:7" ids="On,Off"/>
+		<dip bits="15" name="Unknown SW2:8" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="divebomb.zip" md5="none">
+		<part name="u1.27512" crc="99af1e18"/>
+		<part name="u2.27512" crc="99c8d516"/>
+		<part name="u3.27512" crc="5ab4af3c"/>
+		<part repeat="0x10000">00</part>
+		<part name="u5.27512" crc="6726d022"/>
+		<part name="u6.27512" crc="756b8a12"/>
+		<part name="u7.27512" crc="01c07d84"/>
+		<part name="u8.27512" crc="5b9e7caa"/>
+		<interleave output="32">
+			<part name="u15.27c100" crc="ccba7fa0" map="0001"/>
+			<part name="u16.27c100" crc="16891fef" map="0010"/>
+			<part name="u17.27c100" crc="f4cbc97f" map="0100"/>
+			<part name="u18.27c100" crc="91ab9d89" map="1000"/>
+		</interleave>
+		<part name="u9.27512" crc="c842f831"/>
+		<part name="u10.27512" crc="c77f3574"/>
+		<part name="u11.27512" crc="8d46be7d"/>
+		<part repeat="0x10000">00</part>
+		<part name="u20.27256" crc="89a30c82"/>
+		<part name="u21.27256" crc="3896d3f6"/>
+		<part name="u19.27256" crc="16e26fb9"/>
+		<interleave output="16">
+			<part name="u22.27256" crc="f816f9c5" map="01"/>
+			<part name="u23.27256" crc="d2600570" map="10"/>
+		</interleave>
+		<part name="u29.mb7122.bin" crc="8b3d60d2"/>
+		<part name="u30.mb7122.bin" crc="0aeb1a88"/>
+		<part name="u31.mb7122.bin" crc="75cf5f3d"/>
+		<part name="u34.mb7122.bin" crc="e0e2d93b"/>
+		<part name="u33.mb7122.bin" crc="4df75f4f"/>
+		<part name="u32.mb7122.bin" crc="e2e4b443"/>
+		<part name="u37.mb7122.bin" crc="55c17465"/>
+		<part name="u36.mb7122.bin" crc="0c1ecdb5"/>
+		<part name="u35.mb7122.bin" crc="e890259d"/>
+		<part name="u83.mb7114.bin" crc="d216110d"/>
+		<part name="u82.mb7114.bin" crc="52637774"/>
+		<part name="u81.mb7114.bin" crc="c59b0857"/>
+	</rom>
+</misterromdescription>

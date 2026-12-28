@@ -1,0 +1,41 @@
+<misterromdescription>
+	<name>Tunnel Hunt</name>
+	<setname>tunhunt</setname>
+	<rbf>tunnelhunt</rbf>
+	<mameversion>0289</mameversion>
+	<year>1979</year>
+	<manufacturer>Atari</manufacturer>
+	<category>Shooter</category>
+	<region>World</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>1</players>
+	<joystick>analog</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Fire,Shield,Start,Coin,Coin 2,Pause,Tilt" default="A,B,Start,Select,-,L,-"/>
+	<switches default="02,09">
+		<dip name="Coinage" bits="0,1" ids="Free Play,1 Coin/2 Plays,1 Coin/1 Play,2 Coins/1 Play"/>
+		<dip name="Coin 2 Value" bits="2,3" ids="1,4,5,6"/>
+		<dip name="Coin 1 Value" bits="4" ids="1,2"/>
+		<dip name="Bonus Coins" bits="5,6" ids="None,2 Coins give 1 extra,4 Coins give 1 extra,5 Coins give 1 extra"/>
+		<dip name="Lives" bits="8,9" ids="2,3,4,5"/>
+		<dip name="Bonus Life" bits="10,11" ids="None,30000 and 100000,60000 and 100000,90000 and 100000"/>
+		<dip name="Language" bits="12,13" ids="English,German,French,Spanish"/>
+	</switches>
+	<rom index="0" zip="tunhunt.zip" md5="none">
+		<part name="001.lm1" crc="2601a3a4"/>
+		<part name="002.k1" crc="29bbf3df"/>
+		<part name="136000.103" crc="1a6a60a4"/>
+		<part name="004.fh1" crc="4d6c920e"/>
+		<part name="005.ef1" crc="e17badf0"/>
+		<part name="006.d1" crc="c3ae8519"/>
+		<part name="019.c10" crc="d6fd45a9"/>
+		<part name="016.a8" crc="830e6c34"/>
+		<part name="017.b8" crc="5bef8b5a"/>
+		<part name="013.d11" crc="66f1f5eb"/>
+		<part name="014.c11" crc="662444b2"/>
+		<part name="015.n4" crc="00e224a0"/>
+		<part name="018.h9" crc="6547c208"/>
+	</rom>
+</misterromdescription>

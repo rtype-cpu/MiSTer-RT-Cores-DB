@@ -1,0 +1,37 @@
+<misterromdescription>
+	<name>Catapult</name>
+	<setname>catapult</setname>
+	<!-- The only known ROM dump is damaged, so this game does not run properly. -->
+	<parent>catapult</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1982</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0" name="Coinage" ids="1c/1cr,1c/2cr"/>
+		<dip bits="4,6" name="Lives" ids="3,4,5,6" values="0,1,4,5"/>
+		<dip bits="1,5" name="Difficulty" ids="1,2,3,4" values="0,1,16,17"/>
+		<dip bits="2,3" name="Bonus Life" ids="20000,40000,60000,80000"/>
+		<dip bits="7" name="Demo Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>C0</part></rom>
+	<rom index="0" zip="catapult.zip" md5="none">
+		<part name="co3223.u10" crc="50abcfd2"/>
+		<part name="co3223.u09" crc="fd5a9a1c"/>
+		<part name="co3223.u08" crc="4bfc36f3"/>
+		<part name="co3223.u07" crc="4113bb99"/>
+		<part name="co3223.u06" crc="966bb9f5"/>
+		<part name="co3223.u05" crc="65f9fb9a"/>
+		<part name="co3223.u04" crc="648453bc"/>
+		<part name="co3223.u11" crc="08fb8c28"/>
+		<part repeat="0x800">FF</part>
+		<part name="co3223.u66" crc="e7de76a7"/>
+	</rom>
+</misterromdescription>

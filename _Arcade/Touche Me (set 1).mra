@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Touche Me (set 1)</name>
+	<setname>toucheme</setname>
+	<mameversion>0276</mameversion>
+	<rbf>ladyfrog</rbf>
+	<year>1990</year>
+	<manufacturer>Unknown</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="FA,FF" base="0">
+		<dip bits="0,1" name="Lives" ids="4,2,3,1"/>
+		<dip bits="2" name="Continue" ids="Yes,No"/>
+		<dip bits="3" name="SW1-4 (unknown)" ids="On,Off"/>
+		<dip bits="4" name="Free Play" ids="On,Off"/>
+		<dip bits="5" name="SW1-6 (unknown)" ids="On,Off"/>
+		<dip bits="6,7" name="Coinage" ids="1 Coin/4 Credits,2 Coins/1 Credit,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="8" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="9" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="10" name="SW2-3 (unknown)" ids="On,Off"/>
+		<dip bits="11,12" name="SW2-4,5 (delay)" ids="Longest,Short,Long,Shortest"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="toucheme.zip" md5="none">
+		<part name="2.ic107" crc="26f4580b"/>
+		<part name="1.ic115" crc="902589aa"/>
+		<interleave output="16">
+			<part name="6.ic8" crc="d257382f" map="01"/>
+			<part name="3.ic32" crc="223b4435" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="7.ic9" crc="feb1b974" map="01"/>
+			<part name="4.ic33" crc="96dcc2f3" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="8.ic10" crc="fc6808bf" map="01"/>
+			<part name="5.ic34" crc="b8667a6b" map="10"/>
+		</interleave>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,49 @@
+<misterromdescription>
+	<name>Chicken Farm</name>
+	<setname>cfarm</setname>
+	<rbf>ChickenFarm</rbf>
+	<mameversion>0276</mameversion>
+	<year>1999</year>
+	<manufacturer>LAI Games</manufacturer>
+	<category>Redemption</category>
+	<players>1</players>
+	<joystick>3 buttons</joystick>
+	<rotation>vertical (cw)</rotation>
+	<resolution>15kHz</resolution>
+	<region>World</region>
+	<switches default="30,9B" base="0" page_id="1" page_name="Switches">
+		<dip name="Coinage" bits="6,7" ids="1 Coin/1 Credit,2 Coins/1 Credit,3 Coins/1 Credit,1 Coin/2 Credits"/>
+		<dip name="Demo Sounds" bits="5" ids="Off,On"/>
+		<dip name="Bonus Tickets" bits="4" ids="Fixed,+1 per Game"/>
+		<dip name="Starting Jackpot" bits="8,10" ids="0,5,8,10,12,15,18,20"/>
+		<dip name="Bonus Screen" bits="11,12" ids="1,2,3,4"/>
+		<dip name="Eggs per Ticket" bits="13,15" ids="10,8,6,5,4,3,2,1"/>
+	</switches>
+	<rom index="0" zip="cfarm.zip" md5="none">
+		<!-- pictures -->
+		<interleave output="16">
+			<part name="cf-gr1.bin" crc="2241a06e" map="01"/>
+			<part name="cf-gr2.bin" crc="31182263" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="cf-gr4.bin" crc="0883a6f2" map="01"/>
+			<part name="cf-gr3.bin" crc="572f45d6" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="cf-gr6.bin" crc="8709a62c" map="01"/>
+			<part name="cf-gr5.bin" crc="6de18621" map="10"/>
+		</interleave>
+		<!-- program -->
+		<interleave output="16">
+			<part name="cf-v2-vc8.bin" crc="93bcf145" map="01"/>
+			<part name="cf-v2-vc9.bin" crc="954421f9" map="10"/>
+		</interleave>
+		<!-- sound -->
+		<part name="cf-s-u20.bin" crc="715a12dd"/>
+		<part name="cf-s-u21.bin" crc="bc27e3d5"/>
+		<part name="cf-s-u18.bin" crc="63984658"/>
+		<!-- work memory, cleared -->
+		<part repeat="0x80000">00</part>
+	</rom>
+	<buttons names="Eat (Red),Trash (Blue),Farm (Yellow),Coin,Pause,Service,Test,Ticket Notch" default="A,B,X,Select,L,R,Y"/>
+</misterromdescription>

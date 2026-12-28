@@ -1,0 +1,51 @@
+<misterromdescription>
+	<name>Chinese Hero (older, set 2)</name>
+	<setname>chinhero3</setname>
+	<parent>chinhero</parent>
+	<mameversion>0289</mameversion>
+	<rbf>chinesehero</rbf>
+	<year>1984</year>
+	<manufacturer>Taiyo System</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (simultaneous)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Punch,Jump-Kick,Tumbling,Button 4,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Start,R,Select,,,L"></buttons>
+
+	<switches default="01" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,Infinite" values="1,2,3,0"/>
+		<dip bits="2" name="Unknown" ids="Off,On"/>
+		<dip bits="3,4" name="Coinage" ids="3c/1cr,2c/1cr,1c/1cr,1c/2cr" values="3,2,0,1"/>
+		<dip bits="5" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="6,7" name="Difficulty" ids="Easy,Medium,Hard,Hardest"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="chinhero3.zip|chinhero.zip" md5="none">
+		<part name="1-11-22.ic2" crc="9b24f886"/>
+		<part name="2-11-22.ic3" crc="39c66686"/>
+		<part name="3-11-22.ic4" crc="2d51135e"/>
+		<part repeat="0x2000">00</part>
+		<part name="4-11-22.ic31" crc="6ab2e836"/>
+		<part name="5.128" crc="4e4f3f92"/>
+		<part name="ic49.10" crc="8c0e43d1"/>
+		<part repeat="0x2000">00</part>
+		<part name="ic21.11" crc="3a37fb45"/>
+		<part name="ic22.12" crc="bc21c002"/>
+		<part repeat="0x4000">00</part>
+		<part name="ic114.18" crc="fc4183a8"/>
+		<part name="ic113.17" crc="d713d7fe"/>
+		<part name="ic112.16" crc="dd5170ca"/>
+		<part name="ic111.15" crc="20f6052e"/>
+		<part name="ic99.13" crc="a8e2a3f4"/>
+		<part name="ic110.14" crc="9bc2d568"/>
+		<part name="v_ic36_r" crc="16ae1692"/>
+		<part name="v_ic35_g" crc="b3d0a074"/>
+		<part name="v_ic27_b" crc="353a2d11"/>
+		<part name="v_ic28_m" crc="7ca273c1"/>
+		<part name="v_ic69" crc="410d6f86"/>
+		<part name="v_ic108" crc="d33c02ae"/>
+		<part name="v_ic12" crc="0de07e89"/>
+		<part name="v_ic15_p" crc="7e0a0581"/>
+	</rom>
+</misterromdescription>

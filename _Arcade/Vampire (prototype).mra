@@ -1,0 +1,44 @@
+<misterromdescription>
+	<name>Vampire (prototype?)</name>
+	<setname>vampire</setname>
+	<mameversion>0276</mameversion>
+	<rbf>vampire</rbf>
+	<year>1983</year>
+	<manufacturer>Entertainment Enterprises, Ltd.</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Hide,Hide 2,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="E0,7F" base="0">
+		<dip bits="0,1" name="Coin A" ids="1 Coin/1 Credit,2 Coins/1 Credit,1 Coin/3 Credits,4 Coins/3 Credits"/>
+		<dip bits="2,3" name="Coin B" ids="1 Coin/1 Credit,2 Coins/1 Credit,3 Coins/1 Credit,4 Coins/3 Credits"/>
+		<dip bits="4" name="Lives" ids="3,5"/>
+		<dip bits="5" name="Bonus Life" ids="Every 10000,At 10000 only"/>
+		<dip bits="6" name="Night Length" ids="2 minutes,1 minute"/>
+		<dip bits="7" name="Unused 1-8" ids="On,Off"/>
+		<dip bits="8" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="9" name="Unused 2-2" ids="On,Off"/>
+		<dip bits="10" name="Unused 2-3" ids="On,Off"/>
+		<dip bits="11" name="Unused 2-4" ids="On,Off"/>
+		<dip bits="12" name="Unused 2-5" ids="On,Off"/>
+		<dip bits="13" name="Unused 2-6" ids="On,Off"/>
+		<dip bits="14" name="Unused 2-7" ids="On,Off"/>
+		<dip bits="15" name="Infinite Lives (Cheat)" ids="Off,On"/>
+	</switches>
+
+	<rom index="0" zip="vampire.zip" md5="none">
+		<part name="1h.1h" crc="7e69ff9b"/>
+		<part name="2h.2h" crc="e94155f8"/>
+		<part name="3h.3h" crc="ce27dd90"/>
+		<part name="4h.4h" crc="a25f00bc"/>
+		<part name="s_9d.9d" crc="e13a7aef"/>
+		<part name="cg_p1.6e" crc="042661a4"/>
+		<part name="cg_p2.7e" crc="e9dd9dff"/>
+		<part name="tb24s10.16a" crc="bc60a2eb"/>
+		<part name="tb24s10.16b" crc="aa6b627b"/>
+	</rom>
+</misterromdescription>

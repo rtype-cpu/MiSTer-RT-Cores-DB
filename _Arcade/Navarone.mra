@@ -1,0 +1,30 @@
+<misterromdescription>
+	<name>Navarone</name>
+	<setname>navarone</setname>
+	<parent>navarone</parent>
+	<mameversion>0289</mameversion>
+	<rbf>warpwarp</rbf>
+	<year>1980</year>
+	<manufacturer>Namco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,-,-"></buttons>
+
+	<switches default="16,FF" base="0">
+		<dip bits="0" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="1" name="Lives" ids="2,3"/>
+		<dip bits="2,3" name="Bonus Life (2 / 3 lives)" ids="None,5000 / 6000,6000 / 7000,7000 / 8000"/>
+		<dip bits="4,5" name="Coinage" ids="Free Play,1c/1cr,1c/2cr,2c/1cr"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="navarone.zip" md5="none">
+		<part name="navarone.p1" crc="5a32016b"/>
+		<part name="navarone.p2" crc="b1c86fe3"/>
+		<part repeat="0x3000">FF</part>
+		<part name="navarone.chr" crc="b26c6170"/>
+	</rom>
+</misterromdescription>

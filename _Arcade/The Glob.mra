@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>The Glob</name>
+	<setname>theglob</setname>
+	<parent>suprglob</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1983</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0" name="Coinage" ids="1c/1cr,1c/2cr"/>
+		<dip bits="4,6" name="Lives" ids="3,4,5,6" values="0,1,4,5"/>
+		<dip bits="1,5" name="Difficulty" ids="1 (Easy),2,3,4,5,6,7,8 (Hard)" values="0,1,16,17,2,3,18,19"/>
+		<dip bits="3" name="Bonus Life" ids="10000 + Difficulty x 10000,90000 + Difficulty x 10000"/>
+		<dip bits="7" name="Demo Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>80</part></rom>
+	<rom index="0" zip="theglob.zip|suprglob.zip" md5="none">
+		<part name="globu10.bin" crc="08fdb495"/>
+		<part name="globu9.bin" crc="827cd56c"/>
+		<part name="globu8.bin" crc="d1219966"/>
+		<part name="globu7.bin" crc="b1649da7"/>
+		<part name="globu6.bin" crc="b3457e67"/>
+		<part name="globu5.bin" crc="89d582cd"/>
+		<part name="globu4.bin" crc="7ee9fdeb"/>
+		<part name="globu11.bin" crc="9e05dee3"/>
+		<part repeat="0x800">FF</part>
+		<part name="82s123.u66" crc="f4f6ddc5"/>
+	</rom>
+</misterromdescription>

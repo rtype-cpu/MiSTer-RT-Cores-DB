@@ -1,0 +1,30 @@
+<misterromdescription>
+	<name>Block Fever</name>
+	<setname>blockfvr</setname>
+	<rbf>BlockFever</rbf>
+	<mameversion>0289</mameversion>
+	<year>1978</year>
+	<manufacturer>Nintendo</manufacturer>
+	<category>Ball &amp; Paddle</category>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<rotation>vertical (cw)</rotation>
+	<region>Japan</region>
+	<switches default="FF" base="0" page_id="1" page_name="Switches">
+		<dip name="Replay" bits="0" ids="On,Off"/>
+		<dip name="Replay Points" bits="1,2" ids="1600,1200,800,400"/>
+		<dip name="Lives" bits="3,4" ids="6,5,4,3"/>
+		<dip name="Game A Flashing Blocks" bits="5" ids="4,2"/>
+		<dip name="Game A Blocks Descend" bits="6" ids="8,4"/>
+		<dip name="Service Mode" bits="7" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="blockfvr.zip" md5="none">
+		<part name="d1_.4" crc="c3efd8e7"/>
+		<part name="c1_.3" crc="c0540779"/>
+		<part name="b1_.2" crc="8ba0436d"/>
+		<part name="a1_.1" crc="e6de8867"/>
+		<part name="mr005.9" crc="0b2f27a5"/>
+		<part name="mr006.20" crc="eadec4c5"/>
+	</rom>
+	<buttons names="Serve,Start 1P,Start 2P,Coin,Game Select,Pause" default="A,Start,X,Select,Y,L"/>
+</misterromdescription>

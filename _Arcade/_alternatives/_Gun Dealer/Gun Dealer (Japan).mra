@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>Gun Dealer (Japan)</name>
+	<setname>gundealrt</setname>
+	<mameversion>0276</mameversion>
+	<rbf>GunDealer</rbf>
+	<year>1990</year>
+	<manufacturer>Dooyong (Tecmo license)</manufacturer>
+	<category>Puzzle / Cards</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2</players>
+	<joystick>4-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Service,Pause" default="A,B,Start,R,Select,L,X,Y"></buttons>
+
+	<switches default="2F,FF" base="0">
+		<dip bits="0" name="Unknown SW1:8" ids="On,Off"/>
+		<dip bits="1" name="Unknown SW1:7" ids="On,Off"/>
+		<dip bits="2,3" name="Difficulty" ids="Hardest,Hard,Medium,Easy"/>
+		<dip bits="4" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="5" name="Unknown SW1:3" ids="On,Off"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="7" name="Flip Screen" ids="Off,On"/>
+		<dip bits="8,10" name="Coin A" ids="5 Coins/1 Credit,4 Coins/1 Credit,3 Coins/1 Credit,2 Coins/1 Credit,1 Coin/4 Credits,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="11,13" name="Coin B" ids="5 Coins/1 Credit,4 Coins/1 Credit,3 Coins/1 Credit,2 Coins/1 Credit,1 Coin/4 Credits,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="14,15" name="Unknown SW2:2,1" ids="0,1,2,3"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="gundealrt.zip|gundealr.zip" md5="none">
+		<part name="1.3j" crc="1d951292"/>
+		<part name="3.6p" crc="01f99de2"/>
+		<part name="2.6b" crc="508ed0d0"/>
+	</rom>
+</misterromdescription>

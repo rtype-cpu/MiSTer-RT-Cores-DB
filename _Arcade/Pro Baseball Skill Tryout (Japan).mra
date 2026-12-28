@@ -1,0 +1,41 @@
+<misterromdescription>
+	<name>Pro Baseball Skill Tryout (Japan)</name>
+	<setname>tryout</setname>
+	<rbf>tryout</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Data East Corporation</manufacturer>
+	<category>Sports / Baseball</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,Start,X,Select,R,Y,L"/>
+	<switches default="BF" base="16" page_id="1" page_name="Switches">
+		<dip name="Coin 1" bits="0,1" ids="2C-1C (1C-5C),1C-3C (1C-3C),1C-2C (1C-2C),1C-1C (1C-1C)"/>
+		<dip name="Coin 2" bits="2,3" ids="2C-1C (4C-1C),1C-3C (3C-1C),1C-2C (2C-1C),1C-1C (1C-1C)"/>
+		<dip name="Coin Prices in ( )" bits="5" ids="On,Off"/>
+		<dip name="Difficulty" bits="4" ids="Hard,Normal"/>
+		<dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+		<dip name="Unused" bits="7" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="tryout.zip" md5="none">
+		<part crc="d046231b" name="ch10-1.bin"/>
+		<part crc="4d00b6f0" name="ch11.bin"/>
+		<part crc="bcd221be" name="ch12.bin"/>
+		<part crc="8b33d968" name="ch00-1.bin"/>
+		<part crc="a9619c58" name="ch13.bin"/>
+		<part crc="9c5e275b" name="ch09.bin"/>
+		<part crc="88396abb" name="ch08.bin"/>
+		<part crc="901b5f5e" name="ch07.bin"/>
+		<part crc="d937e326" name="ch06.bin"/>
+		<part crc="27f0e7be" name="ch05.bin"/>
+		<part crc="019e0b75" name="ch04.bin"/>
+		<part crc="b87e2464" name="ch03.bin"/>
+		<part crc="62369772" name="ch02.bin"/>
+		<part crc="ee6d57b5" name="ch01.bin"/>
+		<part crc="8ce19925" name="ch14.bpr"/>
+	</rom>
+</misterromdescription>

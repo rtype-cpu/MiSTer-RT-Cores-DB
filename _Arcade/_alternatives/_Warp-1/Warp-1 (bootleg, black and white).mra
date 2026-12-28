@@ -1,0 +1,29 @@
+<misterromdescription>
+	<name>Warp-1 (bootleg, black and white)</name>
+	<setname>warp1bl</setname>
+	<parent>warp1</parent>
+	<mameversion>0289</mameversion>
+	<rbf>dai3wakusei</rbf>
+	<year>1979</year>
+	<manufacturer>bootleg (Igleck)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Test,Pause" default="A,Start,R,Select,,L"></buttons>
+
+	<switches default="20" base="0">
+		<dip bits="5" name="High Score Table" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>01 DF FF</part></rom>
+	<rom index="0" zip="warp1bl.zip|warp1.zip" md5="none">
+		<part name="0" crc="d4383a9a"/>
+		<part name="1" crc="6005eddc"/>
+		<part name="2" crc="76ea7ebc"/>
+		<part name="3" crc="0c34ef33"/>
+		<part name="4" crc="41ffad36"/>
+		<part name="5" crc="f67a1e1d"/>
+		<part name="6" crc="44e9327f"/>
+	</rom>
+</misterromdescription>

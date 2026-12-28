@@ -1,0 +1,63 @@
+<misterromdescription>
+	<name>Solar War</name>
+	<setname>solarwar</setname>
+	<rbf>videopinball</rbf>
+	<mameversion>0289</mameversion>
+	<year>1979</year>
+	<manufacturer>Atari</manufacturer>
+	<category>Pinball</category>
+	<region>World</region>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>1-4 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="Left Flipper,Right Flipper,Ball Shooter,Nudge,Start,Coin,Pause,Coin 2,Tilt" default="A,B,X,Y,Start,Select,L,R"/>
+	<switches default="39">
+		<dip name="Coinage" bits="6,7" ids="Free Play,1 Coin/2 Credits,1 Coin/1 Credit,2 Coins/1 Credit"/>
+		<dip name="Balls" bits="3" ids="5,3"/>
+		<dip name="Replay" bits="2" ids="On,Off (80000 points)"/>
+		<dip name="Extra Ball" bits="1" ids="On,Off (50000 points)"/>
+		<dip name="Replay Level" bits="0" ids="180000 (5 balls: 300000),300000 (5 balls: 500000)"/>
+	</switches>
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="solarwar.zip" md5="none">
+		<interleave output="16">
+			<part name="36159-01.e0" crc="0db9f0fc" map="01"/>
+			<part name="36154-01.k0" crc="64629efc" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="36160-01.d0" crc="63a25dee" map="01"/>
+			<part name="36155-01.j0" crc="5fa64f47" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="36167-01.h1" crc="5a85bca8" map="01"/>
+			<part name="36166-01.h1" crc="6ce095a6" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="36161-01.c0" crc="a9e2e08f" map="01"/>
+			<part name="36157-01.h0" crc="30b6eb18" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="36169-01.e1" crc="f702127c" map="01"/>
+			<part name="36164-01.k1" crc="3dcded96" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="36163-02.a0" crc="3e176619" map="01"/>
+			<part name="36156-02.h0" crc="e51363fb" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="36168-01.f1" crc="5ccbcf7e" map="01"/>
+			<part name="36165-01.j1" crc="e2ee4f7d" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="36162-02.b0" crc="cec1baaa" map="01"/>
+			<part name="36158-02.f0" crc="2606b87e" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="34259-01.d5" crc="6cd98c06" map="01"/>
+			<part name="34258-01.c5" crc="91a5f117" map="10"/>
+		</interleave>
+		<part name="34257-01.m1" crc="50245866"/>
+	</rom>
+</misterromdescription>

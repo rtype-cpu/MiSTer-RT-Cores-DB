@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Car Jamboree</name>
+	<setname>carjmbre</setname>
+	<parent>carjmbre</parent>
+	<mameversion>0289</mameversion>
+	<rbf>carjamboree</rbf>
+	<year>1983</year>
+	<manufacturer>Omori Electric Co., Ltd.</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Speed,Start 1P,Start 2P,Coin A,Coin B,Service,Pause" default="A,Start,R,Select,,,L"></buttons>
+
+	<switches default="80" base="0">
+		<dip bits="0,1" name="Coin A" ids="1c/1cr,1c/2cr,2c/1cr,Free Play"/>
+		<dip bits="2" name="Coin B" ids="1c/5cr,1c/6cr"/>
+		<dip bits="3,4" name="Lives" ids="3,4,5,Free"/>
+		<dip bits="5" name="Bonus Life" ids="10000 + every 100000,20000 + every 100000"/>
+		<dip bits="6" name="Game Repeating" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail" values="1,0"/>
+	</switches>
+
+	<rom index="0" zip="carjmbre.zip" md5="none">
+		<part name="c1" crc="62b21739"/>
+		<part name="c2" crc="9ab1a0fa"/>
+		<part name="c3" crc="bb29e100"/>
+		<part name="c4" crc="c63d8f97"/>
+		<part name="c5" crc="4d593942"/>
+		<part name="c6" crc="fb576963"/>
+		<part name="c7" crc="2b8c4511"/>
+		<part name="c8" crc="51cc22a7"/>
+		<part name="c15" crc="7d7779d1"/>
+		<part name="c10" crc="75ddbe56"/>
+		<part name="c9" crc="2accb821"/>
+		<part name="c11" crc="d90cd126"/>
+		<part name="c12" crc="b3bb39d7"/>
+		<part name="c13" crc="3004010b"/>
+		<part name="c14" crc="fb5f0d31"/>
+		<part name="c.d19" crc="220bceeb"/>
+		<part name="c.d18" crc="7b9ed1b0"/>
+	</rom>
+</misterromdescription>

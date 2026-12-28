@@ -1,0 +1,45 @@
+<misterromdescription>
+	<name>Trivia ? Whiz Edition 3 (6221-04, U5-0E, Vertical)</name>
+	<setname>trvwz3v</setname>
+	<rbf>triviawhiz</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Merit</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4</players>
+	<num_buttons>5</num_buttons>
+	<buttons names="Answer A,Answer B,Answer C,Answer D,Answer E,Coin 1,Coin 2,Pause,Books,Service" default="A,B,X,Y,R,Select,Start,L"/>
+	<switches default="FE" base="0">
+		<dip bits="0" name="Demo Sounds (no effect)" ids="On,Off"/>
+		<dip bits="1" name="Answers Shown" ids="On,Off"/>
+		<dip bits="2" name="On 0 Points" ids="Game Over,Continue"/>
+		<dip bits="3" name="Coin A" ids="2 Coins/1 Credit,1 Coin/1 Credit"/>
+		<dip bits="4" name="Coin Lockout at" ids="10 Credits,2 Credits"/>
+		<dip bits="5" name="Coin Lockout" ids="On,Off"/>
+		<dip bits="6" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="7" name="Cocktail Type" ids="Single Side,Regular"/>
+	</switches>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="trvwz3v.zip|trvwz3.zip" md5="none">
+		<part name="spo-002_01" crc="974dca96"/>
+		<part name="spo-002_02" crc="e15ef8d0"/>
+		<part name="spo-002_03" crc="503115a1"/>
+		<part name="ent-002_01" crc="0e4fe73d"/>
+		<part name="ent-002_02" crc="f56c0935"/>
+		<part name="ent-002_03" crc="057f6676"/>
+		<part name="gen-002_01" crc="1fa46b86"/>
+		<part name="gen-002_02" crc="b395cd97"/>
+		<part name="sex-002_01" crc="15d16703"/>
+		<part name="sex-002_02" crc="647f3394"/>
+		<part name="6221-05_u5-0e.u5" crc="97b8d320"/>
+		<part name="6221-05_u6-0e.u6" crc="2e86288d"/>
+		<part name="trvs_u39.u39" crc="b9d9a80e"/>
+		<part name="trvs_u38.u38" crc="8348083e"/>
+		<part name="trvs_u37.u37" crc="b4d3c9f4"/>
+		<part name="trvs_u40a.u40" crc="fbfae092"/>
+	</rom>
+	<nvram index="4" size="2048"/>
+</misterromdescription>

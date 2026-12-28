@@ -1,0 +1,48 @@
+<misterromdescription>
+	<!-- Not working in MAME. The ROMs are used as they were dumped. ROM 6.8s, the program of the second
+	     table, is a bad dump: the game crashes when it gets there. The colours are MAME's guess. -->
+	<name>Super Wing</name>
+	<setname>superwng</setname>
+	<rbf>superwing</rbf>
+	<mameversion>0289</mameversion>
+	<year>1985</year>
+	<manufacturer>Wing</manufacturer>
+	<category>Pinball</category>
+	<region>Japan</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick></joystick>
+	<num_buttons>4</num_buttons>
+	<buttons names="Left Flipper,Right Flipper,Shoot,Tilt,Start 1P,Start 2P,Coin 1,Coin 2,Pause,Payout" default="L,R,A,B,Start,X,Select,Y,L3"/>
+	<switches default="80,07">
+		<dip name="Hopper Sensor" bits="0" ids="Low at Coin,High at Coin"/>
+		<dip name="Tilt" bits="1" ids="Never,Yes"/>
+		<dip name="Lamps, Next Ball" bits="2" ids="Reset,Kept"/>
+		<dip name="Cabinet" bits="3" ids="Upright,Cocktail"/>
+		<dip name="Win Credits At" bits="4,5" ids="600k +1000k,400k +700k,200k +400k,200k +200k"/>
+		<dip name="Payout By" bits="6" ids="Pulses,Hopper"/>
+		<dip name="Balls" bits="7" ids="5,3"/>
+		<dip name="Coin 1" bits="8,9" ids="1 Coin/10 Plays,1 Coin/5 Plays,1 Coin/2 Plays,1 Coin/1 Play"/>
+		<dip name="Coin 2" bits="10,11" ids="1 Coin/2 Plays,1 Coin/1 Play,2 Coins/1 Play,3 Coins/1 Play"/>
+		<dip name="Payout Mode" bits="12,13" ids="None,Pulse per Win,Coin per Win,Credits on Button"/>
+		<dip name="Extra Ball" bits="14,15" ids="120k +180k,100k +150k,80k +100k,70k +80k"/>
+	</switches>
+	<rom index="0" zip="superwng.zip" md5="none">
+		<part name="2.5l" crc="8d102f8d"/>
+		<part name="3.5m" crc="3b08bd19"/>
+		<part name="4.5p" crc="6a49746d"/>
+		<part name="5.5r" crc="ebd23487"/>
+		<part name="6.8s" crc="774433e0"/>
+		<part name="7.8p" crc="b472603c"/>
+		<part name="1.1a" crc="a70aa39e"/>
+		<!-- Colours: both colour PROMs are not dumped, this is the table MAME made up for them (superwng.cpp, BSD-3-Clause) -->
+		<part>
+			00 C4 FF 87 00 B0 FF 2F 00 07 FF E0 00 86 FF C6
+			00 07 3F FF 00 B0 38 27 00 20 FF 27 00 A4 FF 87
+			00 58 A8 27 00 38 3F 27 00 80 E4 38 00 87 FF 07
+			00 C0 07 3F 00 1F 3F FF 00 86 05 FF 00 C0 E8 FF
+		</part>
+	</rom>
+</misterromdescription>

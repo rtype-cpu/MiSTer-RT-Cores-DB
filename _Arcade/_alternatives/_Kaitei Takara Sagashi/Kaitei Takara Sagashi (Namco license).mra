@@ -1,0 +1,29 @@
+<misterromdescription>
+	<name>Kaitei Takara Sagashi (Namco license)</name>
+	<setname>kaitein</setname>
+	<parent>kaitei</parent>
+	<mameversion>0289</mameversion>
+	<rbf>warpwarp</rbf>
+	<year>1980</year>
+	<manufacturer>K'K-Tokki (Namco license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,-,-"></buttons>
+
+	<switches default="15,FF" base="0">
+		<dip bits="0,1" name="Lives" ids="2,3,4,5"/>
+		<dip bits="2,3" name="Bonus Life" ids="None,2000,4000,6000"/>
+		<dip bits="4,5" name="Coinage" ids="Free Play,1c/1cr,1c/2cr,2c/1cr"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="kaitein.zip|kaitei.zip" md5="none">
+		<part name="kaitein.p1" crc="d88e10ae"/>
+		<part name="kaitein.p2" crc="aa9b5763"/>
+		<part repeat="0x3000">FF</part>
+		<part name="kaitein.chr" crc="3125af4d"/>
+	</rom>
+</misterromdescription>

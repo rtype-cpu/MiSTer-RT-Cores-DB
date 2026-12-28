@@ -1,0 +1,40 @@
+<misterromdescription>
+	<name>Gomoku Narabe Renju</name>
+	<setname>gomoku</setname>
+	<mameversion>0276</mameversion>
+	<rbf>gomoku</rbf>
+	<year>1981</year>
+	<manufacturer>Nichibutsu</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Place Stone,Start 1P,Start 2P,Coin 1,Coin 2,Service Coin,Pause" default="A,Start,R,Select,X,Y,L"></buttons>
+
+	<switches default="00,10" base="0">
+		<dip bits="0" name="Service Mode" ids="Off,On"/>
+		<dip bits="1,2" name="Lives" ids="2,4,3,5"/>
+		<dip bits="3" name="Time" ids="60,80"/>
+		<dip bits="4,5" name="Coin 1" ids="1 Coin/1 Credit,3 Coins/1 Credit,2 Coins/1 Credit,Free Play"/>
+		<dip bits="6,7" name="Coin 2 and Service" ids="1 Coin/1 Credit,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/4 Credits"/>
+		<dip bits="12" name="Cabinet" ids="Cocktail,Upright"/>
+	</switches>
+
+	<rom index="0" zip="gomoku.zip" md5="none">
+		<part name="rj_1.7a" crc="ed20d539"/>
+		<part name="rj_2.7c" crc="26a28516"/>
+		<part name="rj_3.7d" crc="d05db072"/>
+		<part name="rj_4.7f" crc="6e3d1c18"/>
+		<part name="rj_5.4e" crc="eaf541b4"/>
+		<part repeat="0x800">00</part>
+		<part name="rj_6.4r" crc="ed26ae36"/>
+		<part name="rj_7.3c" crc="d1ed1365"/>
+		<part name="rj_prom.8n" crc="9ba43222"/>
+		<part name="rj_prom.7p" crc="5b5464f8"/>
+		<part name="rj_prom.7r" crc="3004585a"/>
+		<part name="rj_prom.1m" crc="5da2f2bd"/>
+		<part name="rj_prom.1l" crc="fe4ef393"/>
+	</rom>
+</misterromdescription>

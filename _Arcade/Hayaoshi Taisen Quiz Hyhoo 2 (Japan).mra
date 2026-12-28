@@ -1,0 +1,51 @@
+<misterromdescription>
+	<name>Hayaoshi Taisen Quiz Hyhoo 2 (Japan)</name>
+	<setname>hyhoo2</setname>
+	<mameversion>0276</mameversion>
+	<rbf>hyhoo</rbf>
+	<year>1987</year>
+	<manufacturer>Nichibutsu</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>4 (simultaneous)</players>
+	<joystick>none</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="A,B,C,Start,Start 2P,Coin 1,Coin 2,Pause,Service,Test,Memory Reset" default="A,B,X,Start,R,Select,L,Y"></buttons>
+
+	<switches default="3C,FF" base="0">
+		<dip bits="0,1" name="Difficulty" ids="4 (Easy),3,2,1 (Hard)"/>
+		<dip bits="2,3" name="Quiz Count" ids="14,12,10,8"/>
+		<dip bits="4,5" name="Coinage" ids="1 Coin/5 Credits,1 Coin/4 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="6" name="Game Sounds" ids="On,Off"/>
+		<dip bits="7" name="Sexy Quiz" ids="Off,On"/>
+		<dip bits="8" name="Question Viewer" ids="On,Off"/>
+		<dip bits="9" name="First Questions" ids="Set 2,Set 1"/>
+		<dip bits="12" name="Character ROM Test" ids="On,Off"/>
+		<dip bits="13" name="Medal Payout" ids="On,Off"/>
+		<dip bits="14,15" name="Medal From" ids="99 Points,85 Points,80 Points,75 Points"/>
+	</switches>
+
+	<rom index="0" zip="hyhoo2.zip" md5="none">
+		<part name="hyhoo2.2" crc="d8733cdc"/>
+		<part name="hyhoo2.1" crc="4a1d9493"/>
+		<part name="hyhoo2.3" crc="d7e82b23"/>
+		<part name="hy1506-1.1i" crc="42c9fa34"/>
+		<part name="hy1506-1.2i" crc="4c14972f"/>
+		<part name="hy1506-1.3i" crc="4a18c783"/>
+		<part name="hy1506-1.4i" crc="df26de46"/>
+		<part name="hyhoo2.s01" crc="20f93ff0"/>
+		<part name="hyhoo2.s02" crc="82a2b590"/>
+		<part name="hyhoo2.s03" crc="a921b5ba"/>
+		<part name="hyhoo2.s04" crc="ea389c82"/>
+		<part name="hyhoo2.s05" crc="89ca44fa"/>
+		<part name="hyhoo2.s06" crc="f9bebf40"/>
+		<part name="hyhoo2.s07" crc="3a219376"/>
+		<part name="hyhoo2.s08" crc="ac008d3f"/>
+		<part name="hyhoo2.s09" crc="5b364a79"/>
+		<part name="hyhoo2.s10" crc="944b01bb"/>
+		<part name="hyhoo2.s11" crc="5f4e455b"/>
+		<part name="hyhoo2.s12" crc="92a07b8a"/>
+	</rom>
+	<nvram index="4" size="4096"/>
+</misterromdescription>

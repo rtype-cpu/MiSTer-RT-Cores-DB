@@ -1,0 +1,48 @@
+<misterromdescription>
+	<name>Telephone Mahjong (Japan 890111)</name>
+	<setname>telmahjn</setname>
+	<mameversion>0276</mameversion>
+	<rbf>msjiken</rbf>
+	<year>1988</year>
+	<manufacturer>Nichibutsu</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<special_controls>mahjong panel</special_controls>
+	<num_buttons>2</num_buttons>
+	<buttons names="Tile,-,Pon,Chi,Kan,Reach,Ron,Start 1P,Coin,Start 2P,Pause,Service,Test,Credit Clear,Memory Reset,Analyzer" default="A,X,Y,L,R,R2,Start,Select,L2,R3"></buttons>
+
+	<switches default="9F" base="0">
+		<dip bits="0,2" name="Difficulty" ids="8 (Hard),7,6,5,4,3,2,1 (Easy)"/>
+		<dip bits="3" name="Coinage" ids="1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="4" name="Flip Screen" ids="On,Off"/>
+		<dip bits="5" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="6" name="Game Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="telmahjn.zip" md5="none">
+		<part name="telm_03.bin" crc="851bff09"/>
+		<part name="telm_02.bin" crc="5b278b68"/>
+		<part name="telm_01.bin" crc="06f00282"/>
+		<part name="telm_04.bin" crc="54114564"/>
+		<part name="telm_05.bin" crc="369b2c83"/>
+		<part name="telm_06.bin" crc="790e8016"/>
+		<part name="telm_07.bin" crc="55ee68e8"/>
+		<part name="telm_08.bin" crc="f0928fb0"/>
+		<part name="telm_09.bin" crc="ecc99d13"/>
+		<part name="telm_10.bin" crc="2036f1bd"/>
+		<part name="telm_11.bin" crc="1cc59a34"/>
+		<part name="telm_12.bin" crc="ea719867"/>
+		<part name="telm_13.bin" crc="e23049d2"/>
+		<part name="telm_14.bin" crc="61e773c0"/>
+		<part name="telm_15.bin" crc="c062cf30"/>
+		<part name="telm_16.bin" crc="ceb37abd"/>
+		<part name="telm_17.bin" crc="5e0cab0c"/>
+		<part name="telm_18.bin" crc="8ca01f4e"/>
+		<part name="telm_19.bin" crc="07362f98"/>
+		<part name="telm_m1.bin" crc="2199e3e9" offset="0x20000"/>
+	</rom>
+</misterromdescription>

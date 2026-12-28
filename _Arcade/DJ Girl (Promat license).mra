@@ -1,0 +1,53 @@
+<misterromdescription>
+	<name>DJ Girl (Promat license)</name>
+	<setname>djgirl</setname>
+	<parent>discoboy</parent>
+	<mameversion>0276</mameversion>
+	<rbf>discoboy</rbf>
+	<year>1993</year>
+	<manufacturer>Soft Art / Promat</manufacturer>
+	<category>Shooter / Adult</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Shoot,Jump,Start 1P,Start 2P,Coin 1,Pause,Coin 2" default="A,B,Start,R,Select,L,X"></buttons>
+
+	<switches default="FF,7F" base="0">
+		<dip bits="0,2" name="Coinage" ids="4 Coins/1 Credit,3 Coins/1 Credit,2 Coins/3 Credits,2 Coins/1 Credit,1 Coin/4 Credits,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="3" name="Bonus Life" ids="Every 300000,Every 150000"/>
+		<dip bits="4" name="Lives" ids="4,3"/>
+		<dip bits="5,6" name="Difficulty" ids="Easy,Hardest,Hard,Normal"/>
+		<dip bits="7" name="Service Mode" ids="On,Off"/>
+		<dip bits="15" name="Demo Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="djgirl.zip|discoboy.zip" md5="none">
+		<part name="djgirl.u2" crc="95912ee3"/>
+		<part name="djgirl.u18" crc="05f0daaf"/>
+		<part name="2.u28" crc="7c2ed174"/>
+		<part name="1.u45" crc="c266c6df"/>
+		<interleave output="16">
+			<part name="djgirl.u94" crc="c436f1e5" map="01"/>
+			<part name="djgirl.u95" crc="ddea540e" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="djgirl.u124" crc="0b0bf653" map="01"/>
+			<part name="djgirl.u125" crc="fcac2cb8" map="10"/>
+		</interleave>
+		<interleave output="32">
+			<part name="djgirl.u80" crc="74f18c8b" map="0001"/>
+			<part name="djgirl.u81" crc="077ccd1c" map="0010"/>
+			<part name="djgirl.u78" crc="746bcf74" map="0100"/>
+			<part name="djgirl.u79" crc="a17e04f8" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part name="djgirl.u50" crc="02a52a90" map="0001"/>
+			<part name="djgirl.u5" crc="39abacac" map="0010"/>
+			<part name="djgirl.u46" crc="3853d794" map="0100"/>
+			<part name="djgirl.u49" crc="b3f580c5" map="1000"/>
+		</interleave>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,142 @@
+<misterromdescription>
+	<name>Ten Spot</name>
+	<setname>tenspot</setname>
+	<mameversion>0289</mameversion>
+	<rbf>tenspot</rbf>
+	<year>1982</year>
+	<manufacturer>Thomas Automatics</manufacturer>
+	<category>Shooter</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Fire,Shield,Start 1P,Start 2P,Coin 1,Coin 2,Next Game,Pause" default="A,B,Start,R,Select,X,Y,L"></buttons>
+	<!-- marked "not working" in MAME: the wiring between the menu board and the game board is deduced -->
+
+	<switches default="00,04,41,10,04,41,10,03" base="0">
+		<dip bits="4,5" name="0 Survival Coin" ids="1C/1C,1C/2C,2C/1C,Free"/>
+		<dip bits="0,1" name="0 Survival Bonus" ids="10000,30000,20000,40000"/>
+		<dip bits="2" name="0 Survival Lives" ids="3,5"/>
+		<dip bits="3" name="0 Survival Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="10" name="1 Moon Cr. Coin 1" ids="2C/1C,1C/1C"/>
+		<dip bits="11" name="1 Moon Cr. Coin 2" ids="1C/5C,1C/3C"/>
+		<dip bits="6" name="1 Moon Cr. Bonus" ids="50000,30000"/>
+		<dip bits="9" name="1 Moon Cr. Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="16" name="2 Cruiser Coin 1" ids="2C/1C,1C/1C"/>
+		<dip bits="17" name="2 Cruiser Coin 2" ids="1C/5C,1C/3C"/>
+		<dip bits="12" name="2 Cruiser Bonus" ids="7000,None"/>
+		<dip bits="14" name="2 Cruiser Lives" ids="3,5"/>
+		<dip bits="15" name="2 Cruiser Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="22" name="3 Rescue Coin 1" ids="2C/1C,1C/1C"/>
+		<dip bits="23" name="3 Rescue Coin 2" ids="1C/5C,1C/3C"/>
+		<dip bits="18" name="3 Rescue Bonus" ids="5000,10000"/>
+		<dip bits="21" name="3 Rescue Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="28" name="4 Uniwars Coin 1" ids="2C/1C,1C/1C"/>
+		<dip bits="29" name="4 Uniwars Coin 2" ids="1C/5C,1C/3C"/>
+		<dip bits="24" name="4 Uniwars Bonus" ids="7000,None"/>
+		<dip bits="26" name="4 Uniwars Lives" ids="3,5"/>
+		<dip bits="27" name="4 Uniwars Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="34" name="5 Batman Coin 1" ids="2C/1C,1C/1C"/>
+		<dip bits="35" name="5 Batman Coin 2" ids="1C/5C,1C/3C"/>
+		<dip bits="30" name="5 Batman Bonus" ids="30000,50000"/>
+		<dip bits="32" name="5 Batman Lives" ids="3,5"/>
+		<dip bits="33" name="5 Batman Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="40" name="6 UFO Coin 1" ids="2C/1C,1C/1C"/>
+		<dip bits="41" name="6 UFO Coin 2" ids="1C/5C,1C/3C"/>
+		<dip bits="36" name="6 UFO Bonus" ids="7000,None"/>
+		<dip bits="38" name="6 UFO Lives" ids="3,5"/>
+		<dip bits="39" name="6 UFO Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="46" name="7 Balloon Coin 1" ids="2C/1C,1C/1C"/>
+		<dip bits="47" name="7 Balloon Coin 2" ids="1C/5C,1C/3C"/>
+		<dip bits="42" name="7 Balloon Bonus" ids="15000,20000"/>
+		<dip bits="44" name="7 Balloon Lives" ids="2,3"/>
+		<dip bits="45" name="7 Balloon Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="52" name="8 Omega Coin 1" ids="2C/1C,1C/1C"/>
+		<dip bits="53" name="8 Omega Coin 2" ids="1C/5C,1C/3C"/>
+		<dip bits="48" name="8 Omega Bonus" ids="10000,20000"/>
+		<dip bits="50" name="8 Omega Lives" ids="3,5"/>
+		<dip bits="51" name="8 Omega Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="58" name="9 Atlantis Coin" ids="1C/1C,2C/1C"/>
+		<dip bits="56" name="9 Atlantis Lives" ids="5,3"/>
+		<dip bits="57" name="9 Atlantis Cabinet" ids="Cocktail,Upright"/>
+	</switches>
+
+	<rom index="0" zip="tenspot.zip" md5="none">
+		<part name="svt1-a.a1" crc="5806d0e6"/>
+		<part name="svt2-a.a2" crc="847c16d0"/>
+		<part name="svt3-a.a3" crc="63a6990b"/>
+		<part repeat="0x1000">FF</part>
+		<part name="mct1-a.b1" crc="90a74a0b"/>
+		<part name="mct2-a.b2" crc="9bb1e8e8"/>
+		<part name="mct3-a.b3" crc="6d19c439"/>
+		<part name="mct4-a.b4" crc="dd029a6e"/>
+		<part name="sct1-a.c1" crc="5068e89c"/>
+		<part name="sct2-a.c2" crc="96013308"/>
+		<part name="sct3-a.c3" crc="3c6ef851"/>
+		<part repeat="0x1000">FF</part>
+		<part name="mrt1-a.d1" crc="eb63c4e0"/>
+		<part name="mrt2-a.d2" crc="e4ba463a"/>
+		<part name="mrt3-a.d3" crc="62d7b1ce"/>
+		<part repeat="0x1000">FF</part>
+		<part name="uwt1-a.e1" crc="1379be84"/>
+		<part name="uwt2-a.e2" crc="ed8e5260"/>
+		<part name="uwt3-a.e3" crc="9abd1570"/>
+		<part name="uwt4-b.e4" crc="daea5232"/>
+		<part name="bmt1-a.f1" crc="2aecaaa0"/>
+		<part name="bmt2-a.f2" crc="1972ff4c"/>
+		<part name="bmt3-a.f3" crc="34c0728d"/>
+		<part name="bmt4-a.f4" crc="fc2e8de1"/>
+		<part name="rut1-a.h1" crc="364b0689"/>
+		<part name="rut2-a.h2" crc="ed448821"/>
+		<part name="rut3-a.h3" crc="312d5d37"/>
+		<part name="rut4-a.h4" crc="2281b279"/>
+		<part name="kbt1-a.j1" crc="6bcdfaef"/>
+		<part name="kbt2-a.j2" crc="3652c64b"/>
+		<part name="kbt3-a.j3" crc="946447c6"/>
+		<part repeat="0x1000">FF</part>
+		<part name="omt1-a.k1" crc="8fc41a53"/>
+		<part name="omt2-a.k2" crc="a3073430"/>
+		<part name="omt3-a.k3" crc="b0de1fa2"/>
+		<part repeat="0x1000">FF</part>
+		<part name="bat1-a.l1" crc="5849dd36"/>
+		<part name="bat2-a.l2" crc="adc2ce4b"/>
+		<part name="bat3-a.l3" crc="81270ace"/>
+		<part name="bat4-a.l4" crc="bd751ba9"/>
+		<part name="syt5-a.a5" crc="7f804605"/>
+		<part name="svt5-a.a6" crc="fff07c86"/>
+		<part name="mct5-a.b5" crc="ac1a6a62"/>
+		<part name="mct6-a.b6" crc="dc19ec73"/>
+		<part name="sct5-a.c5" crc="272a0037"/>
+		<part name="sct6-a.c6" crc="d6b35f01"/>
+		<part name="mrt5-a.d5" crc="cc6bb4bc"/>
+		<part name="mrt6-a.d6" crc="4b4e6c62"/>
+		<part name="uwt5-a.e5" crc="49a1c892"/>
+		<part name="uwt6-a.e6" crc="9d27e53d"/>
+		<part name="bmt5-a.f5" crc="ee71a2de"/>
+		<part name="bmt6-a.f6" crc="ea538ab9"/>
+		<part name="rut5-a.h5" crc="6fb16866"/>
+		<part name="rut6-a.h6" crc="5ae0dc50"/>
+		<part name="kbt5-a.j5" crc="ea36f825"/>
+		<part name="kbt6-a.j6" crc="2b8b46bc"/>
+		<part name="omt5-a.k5" crc="5ab402c8"/>
+		<part name="omt6-a.k6" crc="2552e470"/>
+		<part name="bat5-a.l5" crc="b9701513"/>
+		<part name="bat6-a.l6" crc="54b423b7"/>
+		<part name="clr3.a7" crc="aefcf6b1"/>
+		<part name="clr2.b7" crc="6a0c7d87"/>
+		<part name="clr1.c7" crc="4e3caeab"/>
+		<part name="clr1.d7" crc="4e3caeab"/>
+		<part name="clr1.e7" crc="4e3caeab"/>
+		<part name="clr1.f7" crc="4e3caeab"/>
+		<part name="clr1.h7" crc="4e3caeab"/>
+		<part name="clr1.j7" crc="4e3caeab"/>
+		<part name="clr1.k7" crc="4e3caeab"/>
+		<part name="clr1.l7" crc="4e3caeab"/>
+		<part repeat="0xC0">00</part>
+		<part name="u1.u1" crc="f18006f7"/>
+		<part repeat="0x500">00</part>
+		<part name="tenu2-d.u2" crc="58c7fe3b"/>
+	</rom>
+</misterromdescription>

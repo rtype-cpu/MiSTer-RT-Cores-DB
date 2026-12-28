@@ -1,0 +1,50 @@
+<misterromdescription>
+	<name>Mahjong Satsujin Jiken (Japan 881017)</name>
+	<setname>msjiken</setname>
+	<mameversion>0276</mameversion>
+	<rbf>msjiken</rbf>
+	<year>1988</year>
+	<manufacturer>Nichibutsu</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<special_controls>mahjong panel</special_controls>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1 / Tile,Button 2,Pon,Chi,Kan,Reach,Ron,Start 1P,Coin,Start 2P,Pause,Service,Test,Credit Clear,Memory Reset,Analyzer" default="A,B,X,Y,L,R,R2,Start,Select,L2,R3"></buttons>
+
+	<switches default="9F" base="0">
+		<dip bits="0,2" name="Difficulty" ids="8 (Hard),7,6,5,4,3,2,1 (Easy)"/>
+		<dip bits="3" name="Coinage" ids="1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="4" name="Flip Screen" ids="On,Off"/>
+		<dip bits="5" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="6" name="Game Sounds" ids="On,Off"/>
+		<dip bits="7" name="Control Type" ids="JAMMA,ROYAL"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="msjiken.zip" md5="none">
+		<part name="msjn_11.bin" crc="723499ef"/>
+		<part name="msjn_12.bin" crc="810e299e"/>
+		<part repeat="0x10000">00</part>
+		<part name="msjn_01.bin" crc="42dc6211"/>
+		<part name="msjn_02.bin" crc="3bc29b14"/>
+		<part name="msjn_03.bin" crc="442c838d"/>
+		<part name="msjn_04.bin" crc="42aff870"/>
+		<part name="msjn_05.bin" crc="50735648"/>
+		<part name="msjn_06.bin" crc="76b72d64"/>
+		<part name="msjn_07.bin" crc="aabd0c75"/>
+		<part name="msjn_08.bin" crc="c87ef18a"/>
+		<part name="msjn_10r.bin" crc="274700d2"/>
+		<part name="msjn_10.bin" crc="4c1deff9"/>
+		<part name="msjn_04r.bin" crc="cac5a5cf"/>
+		<part name="msjn_05r.bin" crc="a2200fb2"/>
+		<part name="msjn_06r.bin" crc="528061b1"/>
+		<part name="msjn_07r.bin" crc="d2d2dae6"/>
+		<part name="msjn_08r.bin" crc="dec0e799"/>
+		<part name="msjn_09r.bin" crc="552167d9"/>
+		<part name="msjn_09.bin" crc="df62249e"/>
+		<part name="msjn_09.bin" crc="df62249e"/>
+	</rom>
+</misterromdescription>

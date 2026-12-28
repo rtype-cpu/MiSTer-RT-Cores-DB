@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Super Pinball Action (US)</name>
+	<setname>spbactn</setname>
+	<mameversion>0276</mameversion>
+	<rbf>SuperPinballAction</rbf>
+	<year>1991</year>
+	<manufacturer>Tecmo</manufacturer>
+	<category>Pinball / Adult</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>4 (alternating)</players>
+	<joystick>none</joystick>
+	<num_buttons>4</num_buttons>
+	<buttons names="Left Flipper,Right Flipper,Shot/Shake L,Shot/Shake R,Start 1-4P,Coin 1,Coin 2,Service,Pause" default="Y,A,X,B,Start,Select,R,L"></buttons>
+
+	<switches default="FF,FF" base="0">
+		<dip bits="0,2" name="Coin 1" ids="1 Coin/1 Credit 5 Coins/6 Credits,2 Coins/1 Credit 3 Coins/2 Credits,4 Coins/1 Credit,3 Coins/1 Credit,2 Coins/1 Credit,1 Coin/1 Credit 2 Coins/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="3,5" name="Coin 2" ids="1 Coin/1 Credit 5 Coins/6 Credits,2 Coins/1 Credit 3 Coins/2 Credits,4 Coins/1 Credit,3 Coins/1 Credit,2 Coins/1 Credit,1 Coin/1 Credit 2 Coins/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="6,7" name="Balls" ids="2,5,4,3"/>
+		<dip bits="8,9" name="Difficulty" ids="Very Hard,Hard,Easy,Normal"/>
+		<dip bits="10,11" name="Extra Ball" ids="None,100K and 500K,200K,200K and 800K"/>
+		<dip bits="12" name="Hit Difficulty" ids="Difficult,Normal"/>
+		<dip bits="13" name="Change Software" ids="Yes,No"/>
+		<dip bits="14" name="Demo Sounds" ids="Off,On"/>
+	</switches>
+
+	<rom index="0" zip="spbactn.zip" md5="none">
+		<interleave output="16">
+			<part name="rom1.bin" crc="6741bd3f" map="01"/>
+			<part name="rom2.bin" crc="488cc511" map="10"/>
+		</interleave>
+		<part name="a-u14.3" crc="57f4c503"/>
+		<part name="a-u19" crc="87427d7d"/>
+		<interleave output="16">
+			<part name="b-u98" crc="315eab4d" map="01"/>
+			<part name="b-u99" crc="7b76efd9" map="10"/>
+		</interleave>
+		<part name="b-u104" crc="b648a40a"/>
+		<part name="b-u105" crc="0172d79a"/>
+		<interleave output="16">
+			<part name="b-u110" crc="862ebacd" map="01"/>
+			<part name="b-u111" crc="1cc1379a" map="10"/>
+		</interleave>
+	</rom>
+</misterromdescription>

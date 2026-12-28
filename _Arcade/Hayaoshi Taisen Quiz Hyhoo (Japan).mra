@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Hayaoshi Taisen Quiz Hyhoo (Japan)</name>
+	<setname>hyhoo</setname>
+	<mameversion>0276</mameversion>
+	<rbf>hyhoo</rbf>
+	<year>1987</year>
+	<manufacturer>Nichibutsu</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>4 (simultaneous)</players>
+	<joystick>none</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="A,B,C,Start,Start 2P,Coin 1,Coin 2,Pause,Service,Test,Memory Reset" default="A,B,X,Start,R,Select,L,Y"></buttons>
+
+	<switches default="BC,FF" base="0">
+		<dip bits="0,1" name="Difficulty" ids="4 (Easy),3,2,1 (Hard)"/>
+		<dip bits="2,3" name="Quiz Count" ids="20,18,16,12"/>
+		<dip bits="4,5" name="Coinage" ids="1 Coin/5 Credits,1 Coin/4 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="6" name="Game Sounds" ids="On,Off"/>
+		<dip bits="7" name="Show Right Answer" ids="Off,On"/>
+		<dip bits="8" name="Bonus Game" ids="Off,On"/>
+		<dip bits="9" name="Sexy Quiz" ids="Off,On"/>
+		<dip bits="10" name="Picture Quiz" ids="Off,On"/>
+		<dip bits="11" name="Play Mode" ids="2 Players,4 Players"/>
+		<dip bits="13" name="Medal Payout" ids="On,Off"/>
+		<dip bits="14,15" name="Medal Rate" ids="95%,90%,85%,80%"/>
+	</switches>
+
+	<rom index="0" zip="hyhoo.zip" md5="none">
+		<part name="hyhoo.1" crc="c2852861"/>
+		<part repeat="0x8000">FF</part>
+		<part name="hyhoo.2" crc="1fffcc84"/>
+		<part name="hy1506-1.1i" crc="42c9fa34"/>
+		<part name="hy1506-1.2i" crc="4c14972f"/>
+		<part name="hy1506-1.3i" crc="4a18c783"/>
+		<part name="hy1506-1.4i" crc="df26de46"/>
+		<part repeat="0x80000">FF</part>
+		<part name="hyhoo.3" crc="b641c5a6"/>
+	</rom>
+	<nvram index="4" size="4096"/>
+</misterromdescription>

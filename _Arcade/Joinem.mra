@@ -1,0 +1,50 @@
+<misterromdescription>
+	<name>Joinem</name>
+	<setname>joinem</setname>
+	<rbf>joinem</rbf>
+	<mameversion>0276</mameversion>
+	<year>1983</year>
+	<manufacturer>Global Corporation</manufacturer>
+	<category>Maze</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<!-- Clockwise monitor: Flip Screen (added) = Off. Counterclockwise monitor: On -->
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>0</num_buttons>
+	<buttons names="Button 1,Button 2,-,-,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,X,Select,R,L"/>
+	<switches default="00,01">
+		<dip name="Coin A" bits="0,1" ids="1 Coin/1 Play,2 Coins/1 Play,1 Coin/3 Plays,4 Coins/3 Plays"/>
+		<dip name="Coin B" bits="2,3" ids="1 Coin/1 Play,2 Coins/1 Play,3 Coins/1 Play,4 Coins/3 Plays"/>
+		<dip name="Lives" bits="4" ids="3,5"/>
+		<dip name="Bonus Life" bits="5" ids="Every 20000,20000 Only"/>
+		<dip name="Unknown SW1-7" bits="6" ids="Off,On"/>
+		<dip name="Unknown SW1-8" bits="7" ids="Off,On"/>
+		<dip name="Cabinet" bits="8" ids="Cocktail,Upright"/>
+		<dip name="Unknown SW2-2" bits="9" ids="Off,On"/>
+		<dip name="Unknown SW2-3" bits="10" ids="Off,On"/>
+		<dip name="Unknown SW2-4" bits="11" ids="Off,On"/>
+		<dip name="Unknown SW2-5" bits="12" ids="Off,On"/>
+		<dip name="Service Mode" bits="13" ids="Off,On"/>
+		<dip name="Unknown SW2-7" bits="14" ids="Off,On"/>
+		<dip name="255 Lives (Cheat)" bits="15" ids="Off,On"/>
+	</switches>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="joinem.zip" md5="none">
+		<part name="join1.r0" crc="b5b2e2cc"/>
+		<part name="join2.r2" crc="bcf140e6"/>
+		<part name="join3.r4" crc="fe04e4d4"/>
+		<part repeat="0x6000">00</part>
+		<part name="join7.s0" crc="bb8a7814"/>
+		<part repeat="0x1000">00</part>
+		<part name="join4.p3" crc="4964c82c"/>
+		<part name="join4.p3" crc="4964c82c"/>
+		<part name="join5.p2" crc="ae78fa89"/>
+		<part name="join5.p2" crc="ae78fa89"/>
+		<part name="join6.p1" crc="2b533261"/>
+		<part name="join6.p1" crc="2b533261"/>
+		<part name="l82s129.11n" crc="7b724211"/>
+		<part name="h82s129.12n" crc="2e81c5ff"/>
+	</rom>
+</misterromdescription>

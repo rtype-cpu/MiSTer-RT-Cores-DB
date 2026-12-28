@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Imola Grand Prix (set 1)</name>
+	<setname>imolagp</setname>
+	<mameversion>0276</mameversion>
+	<rbf>imolagp</rbf>
+	<year>1981</year>
+	<manufacturer>RB Bologna</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>1</players>
+	<special_controls>steering wheel, pedal, gear lever</special_controls>
+	<num_buttons>4</num_buttons>
+	<buttons names="Gas,Shift Gear,Low Gear,High Gear,Coin 1,Coin 2,Pause" default="A,B,X,Y,Select,R,L"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,2" name="Coin 1" ids="1 Coin/1 Credit,2 Coins/1 Credit,3 Coins/1 Credit,4 Coins/1 Credit,5 Coins/1 Credit,6 Coins/1 Credit,7 Coins/1 Credit,8 Coins/1 Credit"/>
+		<dip bits="3,4" name="Extended Play At" ids="1500,2000,2500,3000"/>
+		<dip bits="5,7" name="Test" ids="Off,Test A (Steering),Test C (Coin 1),Test D (Coin 2),Memory,Colors and Sound,Grid and Displays,Unused"/>
+		<dip bits="8,10" name="Coin 2" ids="1 Coin/1 Credit,1 Coin/2 Credits,1 Coin/3 Credits,1 Coin/4 Credits,1 Coin/5 Credits,1 Coin/6 Credits,1 Coin/7 Credits,1 Coin/8 Credits"/>
+		<dip bits="11,12" name="Next Extended Play" ids="1000 more,1500 more,2000 more,6500 more"/>
+		<dip bits="13" name="Time" ids="Normal,Short"/>
+		<dip bits="14" name="Unused 2-7" ids="Off,On"/>
+		<dip bits="15" name="Unused 2-8" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="imolagp.zip" md5="none">
+		<part name="03.bin" crc="a8be1c83"/>
+		<part name="01.bin" crc="aa6fc1ea"/>
+		<part name="04.bin" crc="c45c459c"/>
+		<part name="02.bin" crc="a80e193b"/>
+		<part name="12.bin" crc="f9658100"/>
+		<part name="08.bin" crc="3a23a90e"/>
+		<part name="11.bin" crc="5252e22e"/>
+		<part name="07.bin" crc="ce3459ff"/>
+		<part name="10.bin" crc="a043ded9"/>
+		<part name="06.bin" crc="3ff5997d"/>
+		<part name="09.bin" crc="b5eb210e"/>
+		<part name="05.bin" crc="f59e426e"/>
+	</rom>
+</misterromdescription>

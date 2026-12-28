@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>The Glob (earlier)</name>
+	<setname>theglob2</setname>
+	<parent>suprglob</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1983</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0" name="Coinage" ids="1c/1cr,1c/2cr"/>
+		<dip bits="4,6" name="Lives" ids="3,4,5,6" values="0,1,4,5"/>
+		<dip bits="1,5" name="Difficulty" ids="1 (Easy),2,3,4,5,6,7,8 (Hard)" values="0,1,16,17,2,3,18,19"/>
+		<dip bits="3" name="Bonus Life" ids="10000 + Difficulty x 10000,90000 + Difficulty x 10000"/>
+		<dip bits="7" name="Demo Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>80</part></rom>
+	<rom index="0" zip="theglob2.zip|suprglob.zip" md5="none">
+		<part name="611293.u10" crc="870af7ce"/>
+		<part name="611293.u9" crc="a3679782"/>
+		<part name="611293.u8" crc="67499d1a"/>
+		<part name="611293.u7" crc="55e53aac"/>
+		<part name="611293.u6" crc="c64ad743"/>
+		<part name="611293.u5" crc="f93c3203"/>
+		<part name="611293.u4" crc="ceea0018"/>
+		<part name="611293.u11" crc="6ac83f9b"/>
+		<part repeat="0x800">FF</part>
+		<part name="82s123.u66" crc="f4f6ddc5"/>
+	</rom>
+</misterromdescription>

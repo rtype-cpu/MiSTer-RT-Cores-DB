@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Astro Combat (unencrypted)</name>
+	<setname>acombat3</setname>
+	<parent>astrof</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astrofighter</rbf>
+	<year>1979</year>
+	<manufacturer>bootleg (Proel)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr" values="0,1,2"/>
+		<dip bits="4,5" name="Bonus Life" ids="5000,7000,10000,None"/>
+		<dip bits="6" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>24</part></rom>
+	<rom index="0" zip="acombat3.zip|astrof.zip" md5="none">
+		<part repeat="0x1000">FF</part>
+		<part name="l.bin" crc="41227b16"/>
+		<part name="k.bin" crc="99043e95"/>
+		<part name="m.bin" crc="b77b0bdd"/>
+		<part name="n.bin" crc="d23637f2"/>
+		<part name="d.bin" crc="7090c077"/>
+		<part name="c.bin" crc="0101ab24"/>
+		<part name="b.bin" crc="4b847950"/>
+		<part name="a.bin" crc="7eb7969b"/>
+		<part name="j.bin" crc="a7e2b47e"/>
+		<part name="h.bin" crc="261ca943"/>
+		<part name="f.bin" crc="6ce39b64"/>
+		<part name="e.bin" crc="2acae469"/>
+		<part repeat="0x100">00</part>
+		<part name="8f-clr.bin" crc="3bf3ccb0" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

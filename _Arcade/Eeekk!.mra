@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>Eeekk!</name>
+	<setname>eeekk</setname>
+	<parent>eeekk</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1983</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="0E" base="0">
+		<dip bits="0" name="Coinage" ids="1c/1cr,1c/2cr"/>
+		<dip bits="4,6" name="Lives" ids="3,4,5,6" values="0,1,4,5"/>
+		<dip bits="1,5" name="Difficulty" ids="1 (Easy),2,3,4,5,6,7,8 (Hard)" values="0,1,16,17,2,3,18,19"/>
+		<dip bits="3" name="Extra Life Range" ids="20000-90000,100000-170000"/>
+		<dip bits="7" name="Demo Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="eeekk.zip" md5="none">
+		<part name="u10_e12063.u10" crc="edd05de2"/>
+		<part name="u9_e12063.u9" crc="6f57114a"/>
+		<part name="u8_e12063.u8" crc="bcb0ebbd"/>
+		<part name="u7_e12063.u7" crc="a0df8f77"/>
+		<part name="u6_e12063.u6" crc="61953b0a"/>
+		<part name="u5_e12063.u5" crc="4c22c6d9"/>
+		<part name="u4_e12063.u4" crc="3d341208"/>
+		<part name="u11_e12063.u11" crc="417faff0"/>
+		<part repeat="0x800">FF</part>
+		<part name="74s288.u66" crc="f2078c38"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,53 @@
+<misterromdescription>
+	<name>Super Triv (English Questions)</name>
+	<setname>striv</setname>
+	<rbf>joinem</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Nova du Canada</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<!-- Clockwise monitor: Flip Screen (added) = On. Counterclockwise monitor: Off -->
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>none</joystick>
+	<num_buttons>4</num_buttons>
+	<buttons names="Answer 1,Answer 2,Answer 3,Answer 4,Start 1P,Start 2P,Coin,-,Pause" default="A,B,X,Y,Start,R,Select,L"/>
+	<switches default="FD,00">
+		<dip name="Monitor, Wrong Answers or Questions" bits="0,2" ids="Vertical 4 or 6,Vertical 2 or 4,Horizontal 4 or 6,Horizontal 2 or 4,Vertical 5 or 7,Vertical 3 or 5,Horizontal 5 or 7,Horizontal 3 or 5"/>
+		<dip name="Cabinet" bits="3" ids="Cocktail,Upright"/>
+		<dip name="Coinage" bits="4" ids="2 Coins/1 Play,1 Coin/1 Play"/>
+		<dip name="Game Ends After" bits="5" ids="Number of Questions,Number of Wrong Answers"/>
+		<dip name="Show Correct Answer" bits="6" ids="No,Yes"/>
+		<dip name="Service Mode" bits="7" ids="On,Off"/>
+	</switches>
+	<rom index="1"><part>03</part></rom>
+	<rom index="0" zip="striv.zip" md5="none">
+		<part name="s.triv_p1.2f" crc="dcf5da6e"/>
+		<part name="s.triv_p2.3f" crc="921610ba"/>
+		<part name="pr3.5f" crc="c36f0e21"/>
+		<part name="s.triv_cp4.6f" crc="0dc98a97"/>
+		<part repeat="0x5000">00</part>
+		<part name="s.triv_c3.7e" crc="2f4b0570"/>
+		<part name="s.triv_c2.6e" crc="e21bd3ab"/>
+		<part name="s.triv_c1.5e" crc="2c2c7282"/>
+		<part name="s.triv_sound.5a" crc="b7ddf84f"/>
+		<part repeat="0x3000">00</part>
+		<part name="s.triv.5a" crc="8f982a9c"/>
+		<part name="s.triv.4a" crc="8f982a9c"/>
+		<part name="s.triv.2a" crc="7ad4358e"/>
+		<part name="s.triv.1a" crc="8f60229b"/>
+		<part repeat="0x4000">00</part>
+		<part name="s.triv_ts0.u6" crc="796849da"/>
+		<part name="s.triv_ts1.u7" crc="059d4900"/>
+		<part name="s.triv_ts2.u8" crc="184159aa"/>
+		<part name="s.triv_ta0.u9" crc="c4eb7f2e"/>
+		<part name="s.triv_ta1.u10" crc="3d9a136f"/>
+		<part name="s.triv_ta2.u11" crc="8fa557b2"/>
+		<part name="s.triv_te0.u12" crc="3f5d1c4b"/>
+		<part name="s.triv_te1.u13" crc="6ae2bf3a"/>
+		<part name="s.triv_tg0.u14" crc="8fc9c76d"/>
+		<part name="s.triv_tg1.u15" crc="981a2a43"/>
+	</rom>
+</misterromdescription>

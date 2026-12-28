@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Lady Frog</name>
+	<setname>ladyfrog</setname>
+	<mameversion>0276</mameversion>
+	<rbf>ladyfrog</rbf>
+	<year>1990</year>
+	<manufacturer>Mondial Games</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="DA,F5" base="0">
+		<dip bits="0,1" name="Lives" ids="4,2,3,1"/>
+		<dip bits="2" name="Clear Doors on New Life" ids="No,Yes"/>
+		<dip bits="4" name="Free Play" ids="On,Off"/>
+		<dip bits="5" name="Continue" ids="Yes,No"/>
+		<dip bits="6,7" name="Coinage" ids="1 Coin/3 Credits,2 Coins/1 Credit,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="8,9" name="Difficulty" ids="Hardest,Normal,Hard,Easy"/>
+		<dip bits="11" name="Demo Sounds" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="ladyfrog.zip" md5="none">
+		<part name="2.107" crc="fa4466e6"/>
+		<part name="1.115" crc="b0932498"/>
+		<interleave output="16">
+			<part name="6.8" crc="61b3baaa" map="01"/>
+			<part name="3.32" crc="8a27fc0a" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="7.9" crc="88aaff58" map="01"/>
+			<part name="4.33" crc="e1a137d3" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="8.10" crc="8c73baa1" map="01"/>
+			<part name="5.34" crc="7816925f" map="10"/>
+		</interleave>
+	</rom>
+</misterromdescription>

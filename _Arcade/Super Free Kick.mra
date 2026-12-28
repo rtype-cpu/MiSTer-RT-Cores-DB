@@ -1,0 +1,39 @@
+<misterromdescription>
+	<name>Super Free Kick</name>
+	<setname>sfkick</setname>
+	<rbf>superfreekick</rbf>
+	<mameversion>0276</mameversion>
+	<year>1988</year>
+	<manufacturer>Haesung / HJ Corp</manufacturer>
+	<category>Sports / Breakout</category>
+	<region>World</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls>spinner</special_controls>
+	<num_buttons>1</num_buttons>
+	<buttons names="Shoot,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,Start,X,Select,R,L"/>
+	<switches default="ef,97">
+		<dip name="Cabinet" bits="0" ids="Cocktail,Upright"/>
+		<dip name="Stage Select" bits="1" ids="On,Off"/>
+		<dip name="Freeze" bits="2" ids="On,Off"/>
+		<dip name="Test Mode" bits="3" ids="On,Off"/>
+		<dip name="Continue" bits="4" ids="Yes,No"/>
+		<dip name="Coinage" bits="5,7" ids="3 Coins/2 Credits,3 Coins/1 Credit,2 Coins/3 Credits,2 Coins/1 Credit,1 Coin/5 Credits,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip name="Demo Sounds" bits="9" ids="Off,On"/>
+		<dip name="Lives" bits="10,11" ids="5,3,2,1"/>
+		<dip name="Bonus Life" bits="12,13" ids="Every 50000,20000 and 50000,Every 20000,None"/>
+		<dip name="Difficulty" bits="14,15" ids="Hardest,Hard,Normal,Easy"/>
+	</switches>
+	<rom index="0" zip="sfkick.zip" md5="none">
+		<part name="sfkick2.a7" crc="1dcaec5e"/>
+		<part name="sfkick3.c7" crc="639d3cf2"/>
+		<part name="sfkick4.d7" crc="ee1b344e"/>
+		<part name="sfkick5.h7" crc="8e8bd9cf"/>
+		<part name="sfkick6.j7" crc="7a91ac4b"/>
+		<part name="sfkick7.l7" crc="8cd94c63"/>
+		<part name="sfkick1.c5" crc="2f5e3b7a"/>
+	</rom>
+</misterromdescription>

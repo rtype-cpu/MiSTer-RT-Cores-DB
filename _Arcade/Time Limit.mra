@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Time Limit</name>
+	<setname>timelimt</setname>
+	<parent>timelimt</parent>
+	<mameversion>0289</mameversion>
+	<rbf>timelimit</rbf>
+	<year>1983</year>
+	<manufacturer>Chuo</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,,L"></buttons>
+
+	<switches default="01" base="0">
+		<dip bits="0,2" name="Coinage" ids="2C 1C,1C 1C,1C 2C,1C 3C,1C 4C,1C 5C,1C 6C,1C 7C"/>
+		<dip bits="4" name="Lives" ids="3,5"/>
+		<dip bits="5" name="Unknown" ids="Off,On"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Table"/>
+		<dip bits="7" name="Invincibility (cheat)" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="timelimt.zip" md5="none">
+		<part name="t8" crc="006767ca"/>
+		<part name="t7" crc="cbe7cd86"/>
+		<part name="t6" crc="f5f17e39"/>
+		<part name="t9" crc="2d72ab45"/>
+		<part name="tl5" crc="5b782e4a"/>
+		<part name="tl4" crc="a32883a9"/>
+		<part repeat="0x6000">00</part>
+		<part name="tl11" crc="46676307"/>
+		<part name="tl10" crc="2336908a"/>
+		<part name="tl13" crc="072e4053"/>
+		<part name="tl12" crc="ce960389"/>
+		<part name="tl1" crc="c4007caf"/>
+		<part name="tl2" crc="4693b849"/>
+		<part name="tl3" crc="01a9fd95"/>
+		<part name="clr.35" crc="9c9e6073"/>
+		<part name="clr.48" crc="a0bcac59"/>
+		<part name="clr.57" crc="3a9f5394"/>
+	</rom>
+</misterromdescription>

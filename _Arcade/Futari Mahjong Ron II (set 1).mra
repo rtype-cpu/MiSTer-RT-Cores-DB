@@ -1,0 +1,43 @@
+<misterromdescription>
+	<!-- Listed as not working in MAME: 0.289 plays it with imperfect sound and wrong colors. The voice ROM
+	     comes from set 2: the one of set 1 is half a dump. -->
+	<name>Futari Mahjong Ron II (set 1)</name>
+	<setname>ron2</setname>
+	<rbf>Ron2</rbf>
+	<mameversion>0289</mameversion>
+	<year>1981</year>
+	<manufacturer>Sanritsu</manufacturer>
+	<category>Mahjong</category>
+	<region>Japan</region>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls>mahjong panel</special_controls>
+	<num_buttons>6</num_buttons>
+	<buttons names="Press Tile,Pon,Chi,Kan,Reach,Ron,Start 1P,Coin,Start 2P,Open Reach,Nine Tiles,Pause" default="A,B,X,Y,L,R,Start,Select"/>
+	<switches default="BF">
+		<dip name="2 Players" bits="0" ids="Take Turns,Against Each Other"/>
+		<dip name="Your Time, 1 Player" bits="1,2" ids="50 s,70 s,90 s,110 s"/>
+		<dip name="Your Time, 2 Players" bits="3,4" ids="120 s,150 s,180 s,210 s"/>
+		<dip name="Loser of a Drawn Win Pays" bits="5" ids="Own Share,All"/>
+		<dip name="2 Players Cost" bits="6" ids="2 Credits,1 Credit"/>
+		<dip name="Coinage" bits="7" ids="1 Coin/2 Credits,1 Coin/1 Credit"/>
+	</switches>
+	<rom index="0" zip="ron2.zip|ron2a.zip" md5="none">
+		<part name="r0__1.9h" crc="82a55ad4"/>
+		<part name="r0__2.9k" crc="6b654f8b"/>
+		<part name="r0__3.9l" crc="6a8c1ef0"/>
+		<part name="r0__4.9n" crc="86340522"/>
+		<part name="r0__5.8h" crc="3a28ad40"/>
+		<part name="r0_mu.4a" crc="3491d8d5"/>
+		<part name="rn_v0.4c" crc="6d6ba272"/>
+		<part name="r0__b.4k" crc="8a61cdde"/>
+		<part name="r0_a1.4n" crc="2d6276f4"/>
+		<part name="r0_a2.4l" crc="2fe4a54f"/>
+		<part name="82s123_5.1n" crc="869784fa"/>
+		<part name="82s129_3.2n" crc="018ab2a0"/>
+		<part name="82s129_4.2m" crc="f3c05d59"/>
+	</rom>
+</misterromdescription>

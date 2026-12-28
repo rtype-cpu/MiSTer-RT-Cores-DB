@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Beam Invader</name>
+	<setname>beaminv</setname>
+	<mameversion>0276</mameversion>
+	<rbf>BeamInvader</rbf>
+	<year>1979</year>
+	<manufacturer>Teknon Kogyo</manufacturer>
+	<category>Shooter</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="04" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Bonus Life" ids="1000,2000,3000,4000"/>
+		<dip bits="5,6" name="Faster Bombs At" ids="49 Enemies,39 Enemies,29 Enemies,Never"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="beaminv.zip" md5="none">
+		<part name="0a" crc="17503086"/>
+		<part name="1a" crc="aa9e1666"/>
+		<part name="2a" crc="ebaa2fc8"/>
+		<part name="3a" crc="4f62c2e6"/>
+		<part name="4a" crc="3eebf757"/>
+		<part name="5a" crc="ec08bc1f"/>
+		<part repeat="26624">00</part>
+	</rom>
+</misterromdescription>

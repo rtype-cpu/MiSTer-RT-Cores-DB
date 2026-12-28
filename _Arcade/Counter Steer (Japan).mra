@@ -1,0 +1,53 @@
+<misterromdescription>
+	<name>Counter Steer (Japan)</name>
+	<setname>cntsteer</setname>
+	<!-- This game is marked "not working" in MAME. What the core had to guess is in its README. -->
+	<mameversion>0289</mameversion>
+	<rbf>cntsteer</rbf>
+	<year>1985</year>
+	<manufacturer>Data East Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>1</players>
+	<joystick>2-way, analog</joystick>
+	<special_controls>handlebar with throttle</special_controls>
+	<num_buttons>3</num_buttons>
+	<buttons names="Full Throttle,Half Throttle,Jump,Start,Coin,Coin 2,Service,Pause" default="A,B,X,Start,Select,R,Y,L"></buttons>
+
+	<switches default="FF" base="0">
+		<dip bits="0,1" name="Coin A" ids="2 Coins/1 Credit,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="2,3" name="Coin B" ids="2 Coins/1 Credit,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="4" name="Service Mode" ids="On,Off"/>
+		<dip bits="5" name="Next Course" ids="In Order,Player Chooses"/>
+		<dip bits="6" name="Race Time" ids="Shorter,Longer"/>
+		<dip bits="7" name="Rivals" ids="More,Fewer"/>
+	</switches>
+
+	<rom index="0" zip="cntsteer.zip" md5="none">
+		<part name="by02" crc="b6fdd7fd"/>
+		<part name="by01" crc="932423a5"/>
+		<part name="by12" crc="278e7fed"/>
+		<part name="by11" crc="00624e34"/>
+		<part name="by10" crc="9227a9ce"/>
+		<part name="by00" crc="740e4896"/>
+		<part name="by09" crc="273eddae"/>
+		<part name="by07" crc="8321e332"/>
+		<part name="by08" crc="a24bcfef"/>
+		<part name="by05" crc="592481a7"/>
+		<part name="by06" crc="9366e9d5"/>
+		<part name="by03" crc="d9537d33"/>
+		<part name="by04" crc="4f4e9d6f"/>
+		<part name="by13" crc="d38e94fd"/>
+		<part name="by15" crc="b0c9de83"/>
+		<part name="by17" crc="8aff285f"/>
+		<part name="by19" crc="7eff6d02"/>
+		<part name="by14" crc="4db6c146"/>
+		<part name="by16" crc="adede1e6"/>
+		<part name="by18" crc="1e9ce047"/>
+		<part name="by20" crc="e2198c9e"/>
+		<part name="by23.j6" crc="08dfd511"/>
+		<part name="by22.j5" crc="8676ad80"/>
+		<part name="by21.j4" crc="10e2cab4"/>
+	</rom>
+</misterromdescription>

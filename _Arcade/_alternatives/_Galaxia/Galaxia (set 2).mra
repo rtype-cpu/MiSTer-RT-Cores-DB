@@ -1,0 +1,44 @@
+<misterromdescription>
+	<name>Galaxia (set 2)</name>
+	<setname>galaxiaa</setname>
+	<parent>galaxia</parent>
+	<mameversion>0289</mameversion>
+	<rbf>zaccariagalaxia</rbf>
+	<year>1979</year>
+	<manufacturer>Zaccaria / Zelco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin A,Coin B,Pause" default="A,Start,R,Select,,L"></buttons>
+
+	<switches default="04,10" base="0">
+		<dip bits="0,1" name="Coin A" ids="1 Coin 1 Credit,1 Coin 2 Credits,1 Coin 3 Credits,1 Coin 5 Credits"/>
+		<dip bits="2" name="Coin B" ids="2 Coins 1 Credit,1 Coin 1 Credit"/>
+		<dip bits="3" name="Lives" ids="3,5"/>
+		<dip bits="4,5" name="Difficulty" ids="Easy,Medium,Medium 2,Hard"/>
+		<dip bits="8" name="High Score" ids="Normal,Random"/>
+		<dip bits="9,10" name="Random High Score" ids="Low,Medium,Medium-High,High"/>
+		<dip bits="11,12" name="Bonus Life" ids="None,2500,3500,5500"/>
+		<dip bits="13" name="Switch 2N:2 (unknown)" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="galaxiaa.zip|galaxia.zip" md5="none">
+		<part name="galaxia.8h" crc="f3b4ffde"/>
+		<part name="galaxia.10h" crc="6d07fdd4"/>
+		<part name="galaxia.11h" crc="1520eb3d"/>
+		<part name="galaxia.13h" crc="1d22219b"/>
+		<part name="galaxia.8i" crc="45b88599"/>
+		<part repeat="0xC00">00</part>
+		<part name="galaxia.10i" crc="c0baa654"/>
+		<part name="galaxia.11i" crc="4456808a"/>
+		<part name="galaxia.13i" crc="cf653b9a"/>
+		<part name="galaxia.11l" crc="50c6a645"/>
+		<part name="galaxia.13l" crc="3a9c38c7"/>
+		<part repeat="0xC00">00</part>
+		<part name="galaxia.3d" crc="1dc30185"/>
+		<part name="galaxia.1d" crc="2dd50aab"/>
+		<part name="prom.11o" crc="ae816417"/>
+	</rom>
+</misterromdescription>

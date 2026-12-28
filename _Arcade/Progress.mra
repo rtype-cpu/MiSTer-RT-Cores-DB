@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Progress</name>
+	<setname>progress</setname>
+	<parent>progress</parent>
+	<mameversion>0289</mameversion>
+	<rbf>timelimit</rbf>
+	<year>1984</year>
+	<manufacturer>Chuo</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,R,Select,,L"></buttons>
+
+	<switches default="01" base="0">
+		<dip bits="0,2" name="Coinage" ids="2C 1C,1C 1C,1C 2C,1C 3C,1C 4C,1C 5C,1C 6C,1C 7C"/>
+		<dip bits="4" name="Lives" ids="3,5"/>
+		<dip bits="5" name="Bonus Life" ids="20000 100000,50000 200000"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Table"/>
+		<dip bits="7" name="Invincibility (cheat)" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="progress.zip" md5="none">
+		<part name="pg8.bin" crc="e8779658"/>
+		<part name="pg7.bin" crc="5dcf6b6f"/>
+		<part name="pg6.bin" crc="f21d2a08"/>
+		<part name="pg9.bin" crc="052ab4ac"/>
+		<part name="pg4.bin" crc="b1cc2fe8"/>
+		<part repeat="0x7000">00</part>
+		<part name="pg11.bin" crc="bd8462e4"/>
+		<part name="pg10.bin" crc="c4bbf0b8"/>
+		<part name="pg13.bin" crc="25ec45be"/>
+		<part name="pg12.bin" crc="c837c5f5"/>
+		<part name="pg1.bin" crc="155c8f7f"/>
+		<part name="pg2.bin" crc="a6ca4dfc"/>
+		<part name="pg3.bin" crc="2b21c2fb"/>
+		<part name="35.bin" crc="8c5ca730"/>
+		<part name="48.bin" crc="12dd62cd"/>
+		<part name="57.bin" crc="18455a79"/>
+	</rom>
+</misterromdescription>

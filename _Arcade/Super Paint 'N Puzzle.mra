@@ -1,0 +1,35 @@
+<misterromdescription>
+	<name>Super Paint 'N Puzzle</name>
+	<region>USA</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>pntnpuzls</setname>
+	<parent>pntnpuzl</parent>
+	<rbf>SuperPaintNPuzzle</rbf>
+	<mameversion>0289</mameversion>
+	<year>1994</year>
+	<manufacturer>Century Vending / Green Concepts International</manufacturer>
+	<category>Puzzle</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>1</players>
+	<joystick>8-way</joystick>
+	<special_controls>touch screen</special_controls>
+	<num_buttons>3</num_buttons>
+	<remark>MAME marks this set as NOT WORKING. The wiring of the timers is worked out from the program; see the README of the core.</remark>
+	<buttons names="Touch,Previous Color,Next Color,Coin 1,Coin 2,Service Switch,Pause,White,Yellow,Green,Blue,Red,Pink,Light Blue,Light Green,Brown,Tan" default="A,X,B,Select,L,R,Start"/>
+	<rom index="0" zip="pntnpuzls.zip|pntnpuzl.zip" md5="4c3204b22479ac635249dd6921baaa31">
+		<interleave output="16">
+			<part name="u8.u8" crc="269c2aed" map="01"/>
+			<part name="u7.u7" crc="39ca5f74" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="pnp_1.1d_font_even.u6" crc="c6af5a61" map="01"/>
+			<part name="pnp_1.1d_font_odd.u5" crc="6c0aa161" map="10"/>
+		</interleave>
+	</rom>
+	<nvram index="4" size="96"/>
+</misterromdescription>

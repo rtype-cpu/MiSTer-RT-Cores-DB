@@ -1,0 +1,48 @@
+<misterromdescription>
+	<name>Mighty Guy</name>
+	<setname>mightguy</setname>
+	<mameversion>0276</mameversion>
+	<rbf>mightyguy</rbf>
+	<year>1986</year>
+	<manufacturer>Nichibutsu</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Pause,Coin 2,Service Coin,Test" default="A,B,Start,R,Select,L"></buttons>
+
+	<switches default="E7,FF" base="0">
+		<dip bits="0,1" name="Lives" ids="6,5,4,3"/>
+		<dip bits="2" name="Bonus Life" ids="500k only,Every 200k"/>
+		<dip bits="3" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="4" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="5" name="Flip Screen" ids="On,Off"/>
+		<dip bits="6" name="Service Mode" ids="On,Off"/>
+		<dip bits="8,9" name="Coin A" ids="Free Play,2 Coins/1 Credit,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="10,11" name="Coin B" ids="3 Coins/1 Credit,2 Coins/3 Credits,1 Coin/6 Credits,1 Coin/3 Credits"/>
+		<dip bits="12,13" name="Difficulty" ids="Invincibility,Hard,Normal,Easy"/>
+		<dip bits="14,15" name="Starting Area" ids="4,3,2,1"/>
+	</switches>
+
+	<rom index="0" zip="mightguy.zip" md5="none">
+		<part name="1.2b" crc="bc8e4557"/>
+		<part name="2.4b" crc="fb73d684"/>
+		<part name="3.5b" crc="b14b6ab8"/>
+		<part name="11.15b" crc="576183ea"/>
+		<part name="10.ic2" crc="1a5d2bb1"/>
+		<part name="7.8g" crc="e79ea66f"/>
+		<part name="9.8e" crc="b9f64c6f"/>
+		<part name="4.15c" crc="84d29e76"/>
+		<part name="5.16c" crc="f7bb8d82"/>
+		<part name="10.15g" crc="17874300"/>
+		<part name="6.3g" crc="6ff88615"/>
+		<part name="8.3e" crc="29f6eb44"/>
+		<part name="clr.13d" crc="c4cf0bdd"/>
+		<part name="clr.14d" crc="5b3b8a9b"/>
+		<part name="clr.15d" crc="6c072a64"/>
+		<part name="clr.19d" crc="19b66ac6"/>
+		<part name="2e" crc="d9c45126"/>
+	</rom>
+</misterromdescription>

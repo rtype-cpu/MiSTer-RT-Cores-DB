@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Space Stranger</name>
+	<setname>sstrangr</setname>
+	<rbf>RotaryFighter</rbf>
+	<mameversion>0276</mameversion>
+	<year>1978</year>
+	<manufacturer>Yachiyo</manufacturer>
+	<category>Shooter</category>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<rotation>vertical (ccw)</rotation>
+	<region>Japan</region>
+	<switches default="19" base="0" page_id="1" page_name="Switches">
+		<dip name="Extra Play" bits="0,1" ids="Never,3000,4000,5000"/>
+		<dip name="Lives" bits="2" ids="3,4"/>
+		<dip name="Bonus Life" bits="3" ids="2000,1000"/>
+		<dip name="Switch 5 (Must Be Off)" bits="4" ids="On,Off"/>
+		<dip name="Service Mode" bits="5" ids="Off,On"/>
+		<dip name="Cabinet" bits="7" ids="Upright,Cocktail"/>
+	</switches>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="sstrangr.zip" md5="none">
+		<part name="hss-01.58" crc="feec7600"/>
+		<part name="hss-02.59" crc="7281ff0b"/>
+		<part name="hss-03.60" crc="a09ec572"/>
+		<part name="hss-04.61" crc="ec411aca"/>
+		<part name="hss-05.62" crc="7b1b81dd"/>
+		<part name="hss-06.63" crc="de383625"/>
+		<part name="hss-07.64" crc="2e41d0f0"/>
+		<part name="hss-08.65" crc="bd14d0b0"/>
+	</rom>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service Coin,Pause" default="A,Start,Select,R,X,L"/>
+</misterromdescription>

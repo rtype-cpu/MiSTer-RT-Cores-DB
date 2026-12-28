@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Pacom Invader (set 2)</name>
+	<setname>pacominva</setname>
+	<mameversion>0276</mameversion>
+	<rbf>BeamInvader</rbf>
+	<year>1979</year>
+	<manufacturer>Pacom Corporation</manufacturer>
+	<category>Shooter</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="04" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Bonus Life" ids="1000,1500,2000,2500"/>
+		<dip bits="5,6" name="Faster Bombs At" ids="44 Enemies,39 Enemies,34 Enemies,29 Enemies"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="pacominva.zip|beaminv.zip" md5="none">
+		<part name="rom_0" crc="67e100dd"/>
+		<part name="rom_1" crc="442bbe98"/>
+		<part name="rom_2" crc="5d5d2f68"/>
+		<part name="rom_3" crc="527906b8"/>
+		<part name="rom_4" crc="920bb3f0"/>
+		<part name="5.bin" crc="72972e81"/>
+		<part repeat="26624">00</part>
+	</rom>
+</misterromdescription>

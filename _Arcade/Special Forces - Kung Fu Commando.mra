@@ -1,0 +1,34 @@
+<misterromdescription>
+	<name>Special Forces - Kung Fu Commando</name>
+	<setname>spclforc</setname>
+	<mameversion>0276</mameversion>
+	<rbf>specialforces</rbf>
+	<year>1985</year>
+	<manufacturer>Senko Industries (Magic Electronics Inc. license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause,Test" default="A,B,Start,R,Select,X,Y,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0,1" name="Difficulty (unknown in MAME)" ids="1,2,3,4"/>
+		<dip bits="2" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="3,4" name="Bonus Life" ids="40000,50000,60000,70000"/>
+		<dip bits="5,7" name="Coinage" ids="1C 1C,2C 1C,1C 2C,3C 1C,1C 3C,4C 1C,1C 4C,5C 1C"/>
+	</switches>
+
+	<rom index="0" zip="spclforc.zip" md5="none">
+		<part name="27128.8f" crc="1e9b8d26"/>
+		<part name="2716.3n" crc="68c28bcb"/>
+		<part name="2716.3p" crc="dfb18c81"/>
+		<part name="2732.7c" crc="c1ea2b17"/>
+		<part name="2732.7d" crc="fe5501f0"/>
+		<part name="2732.7e" crc="f6a113bd"/>
+		<part name="2732.7f" crc="42857a7a"/>
+		<part name="82s126.2e" crc="b3751a25"/>
+		<part name="82s126.2f" crc="1026d438"/>
+		<part name="82s126.2n" crc="9735998d"/>
+	</rom>
+</misterromdescription>

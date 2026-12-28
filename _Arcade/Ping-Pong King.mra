@@ -1,0 +1,58 @@
+<misterromdescription>
+	<name>Ping-Pong King</name>
+	<setname>ppking</setname>
+	<rbf>PingPongKing</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Taito America Corporation</manufacturer>
+	<category>Sports</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="0F,0F,00" base="0">
+		<dip bits="0,1" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+		<dip bits="2" name="Unused" ids="On,Off"/>
+		<dip bits="3" name="Second Cabinet" ids="Yes (not made),No"/>
+		<dip bits="4" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="8,9" name="Coin A" ids="1C 5C,1C 4C,1C 2C,1C 1C"/>
+		<dip bits="10,11" name="Coin B" ids="5C 1C,4C 1C,3C 1C,2C 1C"/>
+		<dip bits="12" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="16" name="Free Play" ids="Off,On"/>
+		<dip bits="17" name="Round" ids="Normal,Free (go on after a loss)"/>
+		<dip bits="18" name="Clear Saved Memory" ids="Off,On"/>
+		<dip bits="20" name="Flip Screen" ids="Off,On"/>
+		<dip bits="23" name="Test Mode" ids="Off,On"/>
+	</switches>
+
+	<rom index="0" zip="ppking.zip" md5="none">
+		<!-- main processor -->
+		<part name="q1_1.a1" crc="b74b2718"/>
+		<part name="q1_2.b1" crc="1b1e4cd4"/>
+		<part name="q0_3.c1" crc="6a7acf8e"/>
+		<part name="q0_4.d1" crc="b83eb6d5"/>
+		<part name="q0_5.e1" crc="4d2007e2"/>
+		<!-- second processor -->
+		<part name="q0_17.6f" crc="f7fe0d24"/>
+		<part name="q0_16.6e" crc="b1e32588"/>
+		<!-- speech -->
+		<part name="q0_19.5n" crc="4bcf896d"/>
+		<part name="q0_18.5m" crc="89ba64f8"/>
+		<!-- text -->
+		<part name="q0_15.1r" crc="fbd33219"/>
+		<!-- background -->
+		<part name="q0_12.1j" crc="b1a44482"/>
+		<part name="q0_13.1k" crc="468f35e6"/>
+		<part name="q0_14.1m" crc="eed04a7f"/>
+		<!-- sprites -->
+		<part name="q0_6.k1" crc="bb3d666c"/>
+		<part name="q0_7.l1" crc="16a2550e"/>
+		<part name="q0_8.m1" crc="41235b22"/>
+		<part name="q0_9.p1" crc="74cc94b2"/>
+		<part name="q0_10.r1" crc="af438cc6"/>
+	</rom>
+	<nvram index="4" size="1024"/>
+</misterromdescription>

@@ -1,0 +1,44 @@
+<misterromdescription>
+	<name>Run Deep</name>
+	<setname>rundeep</setname>
+	<rbf>TheDeep</rbf>
+	<mameversion>0289</mameversion>
+	<year>1988</year>
+	<manufacturer>Cream Co., Ltd.</manufacturer>
+	<category>Shooter / Gallery</category>
+	<rotation>vertical (ccw)</rotation>
+	<players>2</players>
+	<joystick>8-way</joystick>
+	<resolution>15kHz</resolution>
+	<buttons names="Drop Left,Drop Right,Start 1P,Start 2P,Coin 1,Pause,Coin 2,Service" default="A,B,Start,R,Select,L,X,Y" count="2"/>
+	<switches default="BF,FF">
+		<dip bits="7" name="Flip Screen" ids="On,Off"/>
+		<dip bits="6" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="15" name="Test Mode" ids="On,Off"/>
+		<dip bits="8,9" name="Difficulty" ids="Hardest,Harder,Easy,Normal"/>
+		<dip bits="10,11" name="Lives" ids="6,5,4,3"/>
+		<dip bits="12,13" name="Bonus Life" ids="50k,80k 100k,60k 80k,50k 70k"/>
+		<dip bits="0,1" name="Coin A" ids="1C/4P,1C/3P,1C/2P,1C/1P"/>
+		<dip bits="2,3" name="Coin B" ids="4C/1P,3C/1P,2C/1P,1C/1P"/>
+		<dip bits="5" name="Start Stage" ids="4,1"/>
+		<dip bits="4" name="Invulnerability" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="rundeep.zip|thedeep.zip" md5="none">
+		<part crc="c9c9e194" name="3"/>
+		<part crc="c4e848c4" name="dp-12.rom"/>
+		<part crc="931f4e67" name="9"/>
+		<part crc="5d29e4b9" name="11"/>
+		<part crc="0b886dad" name="dp-14"/>
+		<part crc="f305c8d5" name="fi-2"/>
+		<part crc="f61a9686" name="fi-3"/>
+		<part repeat="0xC00">00</part>
+		<part crc="c5624f6b" name="dp-08.rom"/>
+		<part crc="c76768c1" name="dp-07.rom"/>
+		<part crc="98adea78" name="dp-06.rom"/>
+		<part crc="76ea7dd1" name="dp-05.rom"/>
+		<part crc="6bf5d819" name="dp-03.rom"/>
+		<part crc="e56be2fe" name="dp-01.rom"/>
+		<part crc="4db02c3c" name="dp-04.rom"/>
+		<part crc="1add423b" name="dp-02.rom"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,41 @@
+<misterromdescription>
+	<!-- MAME marks this game as not working -->
+	<name>Vega</name>
+	<setname>vega</setname>
+	<rbf>Vega</rbf>
+	<mameversion>0276</mameversion>
+	<year>1982</year>
+	<manufacturer>Olympia</manufacturer>
+	<category>Shooter</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>1</players>
+	<joystick>8-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start,Coin 1,Coin 2,Tilt,Pause" default="A,Start,Select,X,Y,L"/>
+	<switches default="E9" base="0" page_id="1" page_name="Switches">
+		<dip name="Coin 1" bits="0,2" ids="2 Coins 1 Credit,1 Coin 1 Credit,1 Coin 2 Credits,1 Coin 3 Credits,1 Coin 4 Credits,1 Coin 5 Credits,1 Coin 6 Credits,1 Coin 7 Credits"/>
+		<dip name="Coin 2" bits="3,4" ids="2 Coins 1 Credit,1 Coin 1 Credit,1 Coin 2 Credits,1 Coin 3 Credits"/>
+		<dip name="Extra Play at" bits="6" ids="4000,3000"/>
+		<dip name="Bomb Speed" bits="7" ids="High,Normal"/>
+	</switches>
+	<rom index="0" zip="vega.zip" md5="none">
+		<part name="rom10a.bin" crc="fca9a570"/>
+		<part name="rom9.bin" crc="191c73cd"/>
+		<part name="rom8.bin" crc="ccb8598c"/>
+		<part name="rom7.bin" crc="1de564cd"/>
+		<part name="rom2.bin" crc="718da952"/>
+		<part name="rom3.bin" crc="37944311"/>
+		<part name="rom4.bin" crc="09453d7a"/>
+		<part name="rom5.bin" crc="be3df449"/>
+		<part name="rom6.bin" crc="dc46527c"/>
+		<part name="rom11.bin" crc="d1896f77"/>
+		<part name="rom12.bin" crc="f5f1df2f"/>
+		<part name="rom1.bin" crc="a0c0e0af"/>
+		<part name="r8.bin" crc="40c9caad"/>
+		<part name="r9.bin" crc="db0bcea5"/>
+		<part name="r10.bin" crc="ca5a3627"/>
+		<part name="r11.bin" crc="d8aab14a"/>
+	</rom>
+</misterromdescription>

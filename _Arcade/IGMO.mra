@@ -1,0 +1,35 @@
+<misterromdescription>
+	<name>IGMO</name>
+	<setname>igmo</setname>
+	<parent>igmo</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1984</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Fire,Move,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0" name="Coinage" ids="1c/1cr,1c/2cr"/>
+		<dip bits="4,6" name="Lives" ids="3,4,5,6" values="0,1,4,5"/>
+		<dip bits="1,5" name="Bonus Life" ids="20000,40000,60000,80000" values="0,1,16,17"/>
+		<dip bits="2,7" name="Difficulty" ids="1 (Easy),2,3,4,5,6,7,8 (Hard)" values="0,1,2,3,32,33,34,35"/>
+	</switches>
+
+	<rom index="1"><part>C0</part></rom>
+	<rom index="0" zip="igmo.zip" md5="none">
+		<part name="u10_igmo_i05134.u10" crc="a9f691a4"/>
+		<part name="u9_igmo_i05134.u9" crc="3c133c97"/>
+		<part name="u8_igmo_i05134.u8" crc="5692f8d8"/>
+		<part name="u7_igmo_i05134.u7" crc="630ae2ed"/>
+		<part name="u6_igmo_i05134.u6" crc="d3f20e1d"/>
+		<part name="u5_igmo_i05134.u5" crc="e26bb391"/>
+		<part name="u4_igmo_i05134.u4" crc="762a4417"/>
+		<part name="u11_igmo_i05134.u11" crc="8c675837"/>
+		<part repeat="0x800">FF</part>
+		<part name="82s123.u66" crc="1ba03ffe"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>El Fin Del Tiempo</name>
+	<setname>efdt</setname>
+	<rbf>elfindeltiempo</rbf>
+	<mameversion>0276</mameversion>
+	<year>1981</year>
+	<manufacturer>Niemer</manufacturer>
+	<category>Shooter</category>
+	<region>Spain</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Fire,Laser,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,X,Select,R,L"/>
+	<switches default="00">
+		<dip name="Coin 1" bits="0,1" ids="1 Coin/1 Play,1 Coin/2 Plays,2 Coins/1 Play,2 Coins/3 Plays"/>
+		<dip name="Coin 2" bits="2,3" ids="1 Coin/1 Play,1 Coin/2 Plays,1 Coin/3 Plays,2 Coins/3 Plays"/>
+		<dip name="Lives" bits="4,5" ids="3,4,5,6"/>
+	</switches>
+	<rom index="0" zip="efdt.zip" md5="none">
+		<part name="22805.b10" crc="7e27df91"/>
+		<part name="22806.b9" crc="00cad810"/>
+		<part name="22807.b8" crc="8e51af2b"/>
+		<part name="22808.b7" crc="932bd16d"/>
+		<part name="22801.a10" crc="ea646049"/>
+		<part name="22802.a9" crc="74457952"/>
+		<part name="1811.d8" crc="0ff5d0c2"/>
+		<part name="1812.d7" crc="48e5a4ac"/>
+		<part name="12820.j5" crc="70126c8d"/>
+		<part name="12821.j4" crc="b7ef75a6"/>
+		<part name="12822.j3" crc="f4d28a60"/>
+		<part name="12817.j8" crc="856a2537"/>
+		<part name="12818.j7" crc="e0a61419"/>
+		<part name="12819.j6" crc="2987b5b6"/>
+		<part name="12814.j11" crc="6c06f746"/>
+		<part name="12815.j10" crc="abe7a7b6"/>
+		<part name="12816.j9" crc="69664044"/>
+		<part name="12813.h10" crc="ea03c5a8"/>
+		<part name="ft1-tbp28l22n.bin" crc="04d7b68c"/>
+	</rom>
+</misterromdescription>

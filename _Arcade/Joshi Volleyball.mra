@@ -1,0 +1,55 @@
+<misterromdescription>
+	<name>Joshi Volleyball</name>
+	<!-- Marked as not working in MAME, and still marked so in 0.289 -->
+	<region>Japan</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>josvolly</setname>
+	<parent>josvolly</parent>
+	<rbf>JoshiVolleyball</rbf>
+	<mameversion>0289</mameversion>
+	<year>1983</year>
+	<manufacturer>Allumer / Taito</manufacturer>
+	<category>Sports - Volleyball</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2</players>
+	<joystick>8-way</joystick>
+	<special_controls></special_controls>
+	<num_buttons>2</num_buttons>
+	<buttons names="Serve / Receive,Attack,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,R,Select,L,X"/>
+	<switches default="FF,FF" base="16">
+		<dip name="Difficulty" bits="2,3" ids="Hardest,Hard,Medium,Easy"/>
+		<dip name="Harder Every" bits="4,5" ids="60 s,90 s,120 s,150 s"/>
+		<dip name="Test Mode" bits="6" ids="On,Off"/>
+		<dip name="Demo Sounds" bits="8" ids="On,Off"/>
+		<dip name="Cabinet" bits="9" ids="Cocktail,Upright"/>
+		<dip name="Coin 1" bits="10,11" ids="5C / 1C,2C / 1C,4C / 1C,1C / 1C"/>
+		<dip name="Coin 2" bits="12,13" ids="1C / 5C,1C / 2C,1C / 4C,1C / 1C"/>
+	</switches>
+	<rom index="0" zip="josvolly.zip" md5="05fddedc752f972fe101f77e5a3828a8">
+		<part name="aa2-1.2c" crc="27f740a5"/>
+		<part name="aa1-2.2d" crc="3e02e3e1"/>
+		<part name="aa0-3.2e" crc="72843ffe"/>
+		<part name="aa1-4.2f" crc="22c1466e"/>
+		<part name="aa3-12.2h" crc="3796bbf6"/>
+		<part name="aa3-12.2h" crc="3796bbf6"/>
+		<part name="aa0-13.2j" crc="58cc89ac"/>
+		<part name="aa0-14.4j" crc="436fe91f"/>
+		<part name="aa0-6.9e" crc="c2c2401a"/>
+		<part name="aa0-7.9f" crc="da836231"/>
+		<part name="aa0-8.9h" crc="a0426d57"/>
+		<part name="aa0-10.9n" crc="207c4f42"/>
+		<part name="aa1-11.9p" crc="c130464a"/>
+		<part name="aa1-11.9p" crc="c130464a"/>
+		<part name="aa003.bin" crc="68b399d9"/>
+		<part name="aa008.bin" crc="68b399d9"/>
+		<part name="a1.10k" crc="09f7b56a"/>
+		<part name="a2.9k" crc="852eceac"/>
+		<part name="a3.9j" crc="1312718b"/>
+		<part name="a4.8c" crc="1dcec967"/>
+	</rom>
+</misterromdescription>

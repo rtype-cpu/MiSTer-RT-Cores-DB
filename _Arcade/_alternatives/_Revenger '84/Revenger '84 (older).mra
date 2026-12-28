@@ -1,0 +1,32 @@
+<misterromdescription>
+	<name>Revenger '84 (older)</name>
+	<setname>revenger</setname>
+	<!-- The only known ROM dump is damaged, so this game does not run properly. -->
+	<parent>revngr84</parent>
+	<mameversion>0289</mameversion>
+	<rbf>epostristar</rbf>
+	<year>1984</year>
+	<manufacturer>Epos Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Test,Pause" default="A,B,Start,R,Select,,L"></buttons>
+
+	<switches default="FE" base="0">
+		<dip bits="0" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="1" name="Free Play" ids="On,Off"/>
+		<dip bits="6" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="7" name="Flip Screen" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="revenger.zip|revngr84.zip" md5="none">
+		<part name="r06124.u1" crc="fad1a2a5"/>
+		<part name="r06124.u2" crc="a8e0ee7b"/>
+		<part name="r06124.u3" crc="cca414a5"/>
+		<part name="r06124.u4" crc="0b81c303"/>
+	</rom>
+	<rom index="4" zip="revenger.zip|revngr84.zip" md5="none"><part name="revngr84.nv" crc="a4417770"/></rom>
+	<nvram index="4" size="4096"/>
+</misterromdescription>

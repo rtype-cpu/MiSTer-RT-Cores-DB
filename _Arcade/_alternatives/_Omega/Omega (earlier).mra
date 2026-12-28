@@ -1,0 +1,50 @@
+<misterromdescription>
+	<name>Omega (earlier)</name>
+	<setname>omegaa</setname>
+	<parent>omega</parent>
+	<mameversion>0289</mameversion>
+	<rbf>gigas</rbf>
+	<year>1986</year>
+	<manufacturer>Nihon System</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>spinner</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="3F,FF,FF" base="0">
+		<dip bits="0" name="Lives" ids="5,3"/>
+		<dip bits="1,2" name="Bonus Life" ids="Only 20000 Points,30000 &amp; 80000 Every 80000 Points,20000 &amp; 60000 Points,20000 &amp; 60000 Every 60000 Points"/>
+		<dip bits="3,4" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+		<dip bits="5" name="Allow Continue" ids="No,Yes"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="7" name="Flip Screen" ids="Off,On"/>
+		<dip bits="8,11" name="Coin A" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,1c/25cr,2c/1cr,3c/2cr,1c/2cr,1c/50cr,2c/3cr,3c/4cr,1c/3cr,1c/10cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="12,15" name="Coin B" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,1c/25cr,2c/1cr,3c/2cr,1c/2cr,1c/50cr,2c/3cr,3c/4cr,1c/3cr,1c/10cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="16" name="Hopper Status?" ids="On,Off"/>
+		<dip bits="17" name="Invulnerability" ids="On,Off"/>
+		<dip bits="22,23" name="Prize Version" ids="On Setting 3,On Setting 2,On Setting 1,Off"/>
+	</switches>
+
+	<rom index="1"><part>24</part></rom>
+	<rom index="0" zip="omegaa.zip|omega.zip" md5="none">
+		<part name="7.m10" crc="6e7d77e1"/>
+		<part name="8.n10" crc="9bb61910"/>
+		<part repeat="0x14000">00</part>
+		<part name="4.f10" crc="bf780a8e"/>
+		<part name="5.h10" crc="b491647f"/>
+		<part name="6.j10" crc="65beba5b"/>
+		<part name="3.d10" crc="c678b202"/>
+		<part name="1.a10" crc="e0aeada9"/>
+		<part name="2.c10" crc="dbc0a47f"/>
+		<part repeat="0x8000">00</part>
+		<part name="omega.key" crc="0a63943f"/>
+		<part name="tbp24s10n.3f" crc="75ec7472"/>
+		<part name="tbp24s10n.4f" crc="5113a114"/>
+		<part name="tbp24s10n.3g" crc="b6b5d4a0"/>
+		<part name="tbp24s10n.4g" crc="931bc299"/>
+		<part name="tbp24s10n.3e" crc="899e089d"/>
+		<part name="tbp24s10n.4e" crc="28321dd8"/>
+	</rom>
+</misterromdescription>

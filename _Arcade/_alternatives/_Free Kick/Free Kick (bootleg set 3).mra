@@ -1,0 +1,49 @@
+<misterromdescription>
+	<name>Free Kick (bootleg set 3)</name>
+	<setname>freekickb3</setname>
+	<parent>freekick</parent>
+	<mameversion>0289</mameversion>
+	<rbf>gigas</rbf>
+	<year>1987</year>
+	<manufacturer>bootleg</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>spinner</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="BF,FF,FE" base="0">
+		<dip bits="0" name="Lives" ids="5,3"/>
+		<dip bits="1,2" name="Bonus Life" ids="ONLY 20000 Points,3-4-5-6-7-80000 Points,20000 &amp; 60000 Points,2-3-4-5-60000 Points"/>
+		<dip bits="3,4" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+		<dip bits="5" name="Allow Continue" ids="No,Yes"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="7" name="Flip Screen" ids="On,Off"/>
+		<dip bits="8,11" name="Coin A" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="12,15" name="Coin B" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,1c/25cr,2c/1cr,3c/2cr,1c/2cr,1c/50cr,2c/3cr,3c/4cr,1c/3cr,1c/10cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="16" name="Manufacturer" ids="Nihon System,Sega/Nihon System"/>
+		<dip bits="23" name="Coin Slots" ids="1,2"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="freekickb3.zip|freekick.zip" md5="none">
+		<part name="1" crc="214e1868"/>
+		<part name="2" crc="734cdfc7"/>
+		<part repeat="0x10000">00</part>
+		<part name="12.1h" crc="fb82e486"/>
+		<part name="13.1j" crc="3ad78ee2"/>
+		<part name="14.1l" crc="0185695f"/>
+		<part name="15.1m" crc="0fa7c13c"/>
+		<part name="16.1p" crc="2b996e89"/>
+		<part name="17.1r" crc="e7894def"/>
+		<part name="11.1e" crc="a6030ba9"/>
+		<part repeat="0x2000">00</part>
+		<part name="24s10n.8j" crc="53a6bc21"/>
+		<part name="24s10n.7j" crc="38dd97d8"/>
+		<part name="24s10n.8k" crc="18e66087"/>
+		<part name="24s10n.7k" crc="bc21797a"/>
+		<part name="24s10n.8h" crc="8aac5fd0"/>
+		<part name="24s10n.7h" crc="a507f941"/>
+	</rom>
+</misterromdescription>

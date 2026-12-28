@@ -1,0 +1,48 @@
+<misterromdescription>
+	<name>Perfect Billiard (MC-8123, 317-5008)</name>
+	<setname>pbillrdsa</setname>
+	<parent>pbillrd</parent>
+	<mameversion>0289</mameversion>
+	<rbf>gigas</rbf>
+	<year>1987</year>
+	<manufacturer>Nihon System (Sega license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>horizontal</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="1F,FF,00" base="0">
+		<dip bits="0" name="Balls" ids="5,3"/>
+		<dip bits="1,2" name="Bonus Ball" ids="Only 20000 Points,20000 &amp; 60000 Points,30000 &amp; 80000 Points,10000 30000 &amp; 50000 Points"/>
+		<dip bits="4" name="Allow Continue" ids="No,Yes"/>
+		<dip bits="5" name="Shot" ids="2,3"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="7" name="Flip Screen" ids="Off,On"/>
+		<dip bits="8,11" name="Coin A" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="12,15" name="Coin B" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+	</switches>
+
+	<rom index="1"><part>85</part></rom>
+	<rom index="0" zip="pbillrdsa.zip|pbillrd.zip" md5="none">
+		<part name="20" crc="da020258"/>
+		<part name="17" crc="9bb3d467"/>
+		<part name="19" crc="2335e6dd"/>
+		<part repeat="0x10000">00</part>
+		<part name="pb.4" crc="2f4d4dd3"/>
+		<part name="pb.5" crc="9dfccbd3"/>
+		<part name="pb.6" crc="b5c3f6f6"/>
+		<part name="1" crc="c8ed651e"/>
+		<part name="3" crc="5282fc86"/>
+		<part name="2" crc="e9f73f5b"/>
+		<part repeat="0x8000">00</part>
+		<part name="317-5008.key" crc="9223f06d"/>
+		<part name="82s129.3a" crc="44802169"/>
+		<part name="82s129.4d" crc="69ca07cc"/>
+		<part name="82s129.4a" crc="145f950a"/>
+		<part name="82s129.3d" crc="43d24e17"/>
+		<part name="82s129.3b" crc="7fdc872c"/>
+		<part name="82s129.3c" crc="cc1657e5"/>
+	</rom>
+</misterromdescription>

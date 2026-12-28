@@ -1,0 +1,52 @@
+<misterromdescription>
+	<name>Perfect Billiard (bootleg)</name>
+	<setname>pbillrdbl</setname>
+	<parent>pbillrd</parent>
+	<mameversion>0289</mameversion>
+	<rbf>gigas</rbf>
+	<year>1987</year>
+	<manufacturer>bootleg</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>horizontal</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="1F,FF,00" base="0">
+		<dip bits="0" name="Balls" ids="5,3"/>
+		<dip bits="1,2" name="Bonus Ball" ids="Only 20000 Points,20000 &amp; 60000 Points,30000 &amp; 80000 Points,10000 30000 &amp; 50000 Points"/>
+		<dip bits="4" name="Allow Continue" ids="No,Yes"/>
+		<dip bits="5" name="Shot" ids="2,3"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="7" name="Flip Screen" ids="Off,On"/>
+		<dip bits="8,11" name="Coin A" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="12,15" name="Coin B" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+	</switches>
+
+	<rom index="1"><part>E9</part></rom>
+	<rom index="0" zip="pbillrdbl.zip|pbillrd.zip" md5="none">
+		<part name="7-27128.8n" crc="f9ef8bcd" offset="0x4000" length="0x4000"/>
+		<part name="8-27256.8r" crc="63e85ec6" offset="0x8000" length="0x8000"/>
+		<part name="9-27256.10n" crc="7ae4866f" offset="0x4000" length="0x4000"/>
+		<part name="7-27128.8n" crc="f9ef8bcd" offset="0x0" length="0x4000"/>
+		<part name="8-27256.8r" crc="63e85ec6" offset="0x0" length="0x8000"/>
+		<part name="9-27256.10n" crc="7ae4866f" offset="0x0" length="0x4000"/>
+		<part name="4-2764-128.3j" crc="23b864ac"/>
+		<part name="5-2764-128.3h" crc="3dbfb790"/>
+		<part name="6-2764-128.3f" crc="b80032a9"/>
+		<part name="1-27125-64.3r" crc="3296b9d9"/>
+		<part name="1-27125-64.3r" crc="3296b9d9"/>
+		<part name="3-27128-64.3m" crc="3dca8e4b"/>
+		<part name="3-27128-64.3m" crc="3dca8e4b"/>
+		<part name="2-27128-64.3n" crc="ee76b079"/>
+		<part name="2-27128-64.3n" crc="ee76b079"/>
+		<part repeat="0xA000">00</part>
+		<part name="dm74s287n.3a" crc="44802169"/>
+		<part name="dm74s287n.4d" crc="69ca07cc"/>
+		<part name="dm74s287n.4a" crc="145f950a"/>
+		<part name="dm74s287n.3d" crc="43d24e17"/>
+		<part name="dm74s287n.3b" crc="7fdc872c"/>
+		<part name="dm74s287n.3c" crc="cc1657e5"/>
+	</rom>
+</misterromdescription>

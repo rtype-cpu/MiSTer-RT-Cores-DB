@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>Astro Fighter (Taito)</name>
+	<setname>astroft</setname>
+	<parent>astrof</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astrofighter</rbf>
+	<year>1979</year>
+	<manufacturer>Data East (Taito license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,L,X"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="Coinage" ids="1c/1cr,1c/2cr,2c/1cr" values="0,1,2"/>
+		<dip bits="4,5" name="Bonus Life" ids="5000,7000,10000,None"/>
+		<dip bits="6" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="8" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="astroft.zip|astrof.zip" md5="none">
+		<part repeat="0x1000">FF</part>
+		<part name="as_19.bin" crc="fa9e5607"/>
+		<part name="as_18.bin" crc="1c104d3d"/>
+		<part name="as_17.bin" crc="20dc4d50"/>
+		<part name="as_16.bin" crc="4b488aa5"/>
+		<part name="as_15.bin" crc="47fbe257"/>
+		<part name="as_14.bin" crc="91476301"/>
+		<part repeat="0x100">00</part>
+		<part name="74s288.bin" crc="61329fd1" offset="0x0" length="0x20"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,31 @@
+<misterromdescription>
+	<name>Rotary Fighter</name>
+	<setname>rotaryf</setname>
+	<rbf>RotaryFighter</rbf>
+	<mameversion>0276</mameversion>
+	<year>1979</year>
+	<manufacturer>Kasco</manufacturer>
+	<category>Shooter</category>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<rotation>vertical (ccw)</rotation>
+	<region>Japan</region>
+	<switches default="03" base="0" page_id="1" page_name="Switches">
+		<dip name="Lives" bits="0,1" ids="3,4,5,6"/>
+		<dip name="Bonus Life" bits="2" ids="1500,1000"/>
+		<dip name="Coinage" bits="3" ids="1 Coin 1 Credit,1 Coin 2 Credits"/>
+		<dip name="High Score Reward" bits="4" ids="Prize Output,Credit"/>
+		<dip name="Reward Score" bits="5,6" ids="4000,3000,2000,None"/>
+		<dip name="Cabinet" bits="7" ids="Upright,Cocktail"/>
+	</switches>
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="rotaryf.zip" md5="none">
+		<part name="krf-1.bin" crc="f7b2d3e6"/>
+		<part name="krf-2.bin" crc="be9f047a"/>
+		<part name="krf-3.bin" crc="c7629eb6"/>
+		<part name="krf-4.bin" crc="b4703093"/>
+		<part name="krf-5.bin" crc="ae233f07"/>
+		<part name="krf-6.bin" crc="e28b3713"/>
+	</rom>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,-,Pause" default="A,Start,Select,R,L"/>
+</misterromdescription>

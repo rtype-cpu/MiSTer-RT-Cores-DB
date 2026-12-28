@@ -1,0 +1,37 @@
+<misterromdescription>
+	<name>Strike Bowling</name>
+	<setname>sbowling</setname>
+	<mameversion>0289</mameversion>
+	<rbf>strikebowling</rbf>
+	<year>1982</year>
+	<manufacturer>Taito</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>trackball</joystick>
+	<buttons names="Button,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="00,01" base="0">
+		<dip bits="0,3" name="Coin A" ids="1 Coin/1 Credit,1 Coin/2 Credits,1 Coin/3 Credits,1 Coin/4 Credits,1 Coin/5 Credits,1 Coin/6 Credits,1 Coin/7 Credits,1 Coin/8 Credits,2 Coins/1 Credit,3 Coins/1 Credit,4 Coins/1 Credit,5 Coins/1 Credit,6 Coins/1 Credit,7 Coins/1 Credit,8 Coins/1 Credit,9 Coins/1 Credit"/>
+		<dip bits="4,7" name="Coin B" ids="1 Coin/1 Credit,1 Coin/2 Credits,1 Coin/3 Credits,1 Coin/4 Credits,1 Coin/5 Credits,1 Coin/6 Credits,1 Coin/7 Credits,1 Coin/8 Credits,2 Coins/1 Credit,3 Coins/1 Credit,4 Coins/1 Credit,5 Coins/1 Credit,6 Coins/1 Credit,7 Coins/1 Credit,8 Coins/1 Credit,9 Coins/1 Credit"/>
+		<dip bits="8" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="9" name="Coin Slots" ids="1,2"/>
+		<dip bits="10" name="Year Display" ids="On,Off"/>
+		<dip bits="11,12" name="Replay" ids="None,200/220/300,220/240/300,240/260/300"/>
+		<dip bits="13" name="Pin Rows" ids="Normal,Closer"/>
+		<dip bits="14" name="Ball Control Check" ids="Off,On"/>
+		<dip bits="15" name="Video Test" ids="Off,On"/>
+	</switches>
+
+	<rom index="0" zip="sbowling.zip" md5="none">
+		<part name="kb01.6h" crc="dd5d411a"/>
+		<part name="kb02.5h" crc="75d3c45f"/>
+		<part name="kb03.3h" crc="955fbfb8"/>
+		<part name="kb04.10k" crc="1c27adc1"/>
+		<part name="kb05.9k" crc="4b4d9569"/>
+		<part name="kb06.7k" crc="d89ba78b"/>
+		<part name="kb07.6k" crc="9fb5db1a"/>
+		<part name="kb08.7m" crc="e949e441"/>
+		<part name="kb09.6m" crc="e29191a6"/>
+	</rom>
+</misterromdescription>

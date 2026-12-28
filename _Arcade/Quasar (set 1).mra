@@ -1,0 +1,56 @@
+<misterromdescription>
+	<name>Quasar (set 1)</name>
+	<setname>quasar</setname>
+	<parent>quasar</parent>
+	<mameversion>0289</mameversion>
+	<rbf>quasar</rbf>
+	<year>1980</year>
+	<manufacturer>Zaccaria / Zelco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Fire,Forward,Start 1P,Start 2P,Coin A,Coin B,Pause,Service,Tilt" default="A,B,Start,R,Select,,L,,"></buttons>
+
+	<switches default="94,C4,0B" base="0">
+		<dip bits="0,1" name="Coin B" ids="1 Coin 1 Credit,1 Coin 2 Credits,1 Coin 3 Credits,1 Coin 5 Credits"/>
+		<dip bits="2,3" name="Coin A" ids="2 Coins 1 Credit,1 Coin 1 Credit,1 Coin 2 Credits,1 Coin 3 Credits"/>
+		<dip bits="4,5" name="Lives" ids="3,4,5,6"/>
+		<dip bits="6" name="Free Play" ids="Off,On"/>
+		<dip bits="7" name="Collision Detection" ids="Off,On"/>
+		<dip bits="8" name="High Score" ids="Normal,Random"/>
+		<dip bits="9,10" name="Random High Score" ids="High,Low,Medium,Medium-High"/>
+		<dip bits="11,12" name="Difficulty" ids="Easy,Medium,Difficult,Very Difficult"/>
+		<dip bits="13,14" name="Bonus Life" ids="None,5500,7500,9500"/>
+		<dip bits="15" name="Rocket At Edge" ids="Wrap,Stop"/>
+		<dip bits="16" name="Sound Test" ids="On,Off"/>
+		<dip bits="23" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="0" zip="quasar.zip" md5="none">
+		<part name="7b_01.bin" crc="20a7feaf" length="0x400"/>
+		<part name="6b_02.bin" crc="c14af4a1" length="0x400"/>
+		<part name="5b_03.bin" crc="3f051d8b" length="0x400"/>
+		<part name="3b_04.bin" crc="e14d04ed" length="0x400"/>
+		<part name="2b_05.bin" crc="f2113222" length="0x400"/>
+		<part repeat="0xC00">00</part>
+		<part name="7c_06.bin" crc="f7f1267d"/>
+		<part name="6c_07.bin" crc="772004eb"/>
+		<part name="5c_08.bin" crc="7a87b6f3"/>
+		<part name="3c_09.bin" crc="ef87c2cb"/>
+		<part name="2c_10.bin" crc="be6c4f84"/>
+		<part repeat="0xC00">00</part>
+		<part name="7b_01.bin" crc="20a7feaf" offset="0x400" length="0x400"/>
+		<part name="6b_02.bin" crc="c14af4a1" offset="0x400" length="0x400"/>
+		<part name="5b_03.bin" crc="3f051d8b" offset="0x400" length="0x400"/>
+		<part name="3b_04.bin" crc="e14d04ed" offset="0x400" length="0x400"/>
+		<part name="2b_05.bin" crc="f2113222" offset="0x400" length="0x400"/>
+		<part repeat="0xC00">00</part>
+		<part name="6g.bin" crc="deb2f4a9"/>
+		<part name="7g.bin" crc="76222f30"/>
+		<part name="9g.bin" crc="fd0a36e9"/>
+		<part name="12m_q.bin" crc="1ab8633d"/>
+		<part repeat="0x600">00</part>
+		<part name="quasar.snd" crc="9e489768"/>
+	</rom>
+</misterromdescription>

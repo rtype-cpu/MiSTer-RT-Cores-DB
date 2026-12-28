@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Space Force</name>
+	<setname>spcforce</setname>
+	<parent>spcforce</parent>
+	<mameversion>0289</mameversion>
+	<rbf>spaceforce</rbf>
+	<year>1980</year>
+	<manufacturer>Venture Line</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,Start,R,Select,X,,L"></buttons>
+
+	<switches default="AA" base="0">
+		<dip bits="0,1" name="Coin A" ids="2C 1C,1C 1C,1C 2C,Free Play" values="0,2,1,3"/>
+		<dip bits="2" name="Coin B" ids="1C 3C,1C 6C"/>
+		<dip bits="3,4" name="Lives" ids="2,3,4,5"/>
+		<dip bits="5" name="Bonus Life" ids="Off,On"/>
+		<dip bits="6" name="Unknown" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Table,Upright"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="spcforce.zip" md5="87d74fd1f3d1c380d393e602a81d55b6">
+		<part name="m1v4f.1a" crc="7da0d1ed"/>
+		<part name="m2v4f.1c" crc="25605bff"/>
+		<part name="m3v5f.2a" crc="6f879366"/>
+		<part name="m4v5f.2c" crc="7fbfabfa"/>
+		<part repeat="0x800">00</part>
+		<part name="m6v4f.3c" crc="12128e9e"/>
+		<part name="m7v4f.4a" crc="978ad452"/>
+		<part name="m8v4f.4c" crc="f805c3cd"/>
+		<part name="vm5.k10" crc="8820913c"/>
+		<part repeat="0x800">00</part>
+		<part name="rm1v2.6s" crc="8e3490d7"/>
+		<part name="rm2v1.7s" crc="fbbfa05a"/>
+		<part name="gm1v2.6p" crc="4f574920"/>
+		<part name="gm2v1.7p" crc="0cd89ce2"/>
+		<part name="bm1v2.6m" crc="130869ce"/>
+		<part name="bm2v1.7m" crc="472f0a9b"/>
+	</rom>
+</misterromdescription>

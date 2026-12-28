@@ -1,0 +1,29 @@
+<misterromdescription>
+	<name>Dai 3 Wakusei</name>
+	<setname>dai3wksi</setname>
+	<parent>dai3wksi</parent>
+	<mameversion>0289</mameversion>
+	<rbf>dai3wakusei</rbf>
+	<year>1979</year>
+	<manufacturer>Sun Electronics</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Test,Pause" default="A,Start,R,Select,,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0" name="Switch 1 (cyan becomes white)" ids="Off,On"/>
+		<dip bits="1" name="Switch 2 (cyan becomes white)" ids="Off,On"/>
+		<dip bits="4" name="Switch 7 (unknown)" ids="Off,On"/>
+		<dip bits="5" name="Switch 8 (unknown)" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00 00 00</part></rom>
+	<rom index="0" zip="dai3wksi.zip" md5="none">
+		<part name="tvg_13.6" crc="8e8b40b1"/>
+		<part name="tvg_14.7" crc="d48cbabe"/>
+		<part name="tvg_15.8" crc="cf44bd60"/>
+		<part name="tvg_16.9" crc="ae723f56"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,72 @@
+<misterromdescription>
+  <name>Rock'n Tread (Japan)</name>
+  <setname>rockn</setname>
+  <rbf>RocknTread</rbf>
+  <mameversion>0289</mameversion>
+  <year>1999</year>
+  <manufacturer>Jaleco</manufacturer>
+  <category>Music</category>
+  <rotation>vertical (ccw)</rotation>
+  <region>Japan</region>
+  <players>1</players>
+  <resolution>15kHz</resolution>
+  <buttons names="Button 1,Button 2,Start,Coin,Service,Test,Pause,Coin 2" default="A,B,Start,Select,X,Y,L,-"/>
+  <switches default="FF,FF" base="0">
+    <dip name="Switch 1-1" bits="0" ids="On,Off"/>
+    <dip name="Switch 1-2" bits="1" ids="On,Off"/>
+    <dip name="Switch 1-3" bits="2" ids="On,Off"/>
+    <dip name="Switch 1-4" bits="3" ids="On,Off"/>
+    <dip name="Switch 1-5" bits="4" ids="On,Off"/>
+    <dip name="Switch 1-6" bits="5" ids="On,Off"/>
+    <dip name="Switch 1-7" bits="6" ids="On,Off"/>
+    <dip name="Switch 1-8" bits="7" ids="On,Off"/>
+    <dip name="Switch 2-1" bits="8" ids="On,Off"/>
+    <dip name="Switch 2-2" bits="9" ids="On,Off"/>
+    <dip name="Switch 2-3" bits="10" ids="On,Off"/>
+    <dip name="Switch 2-4" bits="11" ids="On,Off"/>
+    <dip name="Switch 2-5" bits="12" ids="On,Off"/>
+    <dip name="Switch 2-6" bits="13" ids="On,Off"/>
+    <dip name="Switch 2-7" bits="14" ids="On,Off"/>
+    <dip name="Switch 2-8" bits="15" ids="On,Off"/>
+  </switches>
+  <rom index="1"><part>11 0F</part></rom>
+  <!-- samples, straight to DDR3 -->
+  <rom index="2" zip="rockn.zip" md5="none" address="0x30000000">
+    <part name="sound00" crc="c354f753"/>
+    <part name="sound01" crc="5b42999e"/>
+    <part name="sound02" crc="8306f302"/>
+    <part name="sound03" crc="3fda842c"/>
+    <part name="sound04" crc="86d4f289"/>
+    <part name="sound05" crc="f8dbf47d"/>
+    <part name="sound06" crc="525aff97"/>
+    <part name="sound07" crc="5bd8bb95"/>
+    <part name="sound08" crc="304c1643"/>
+    <part name="sound09" crc="78c22c56"/>
+    <part name="sound10" crc="d5e8d8a5"/>
+    <part name="sound11" crc="569ef4dd"/>
+    <part name="sound12" crc="aae8d59c"/>
+    <part name="sound13" crc="9ec1459b"/>
+    <part name="sound14" crc="b26f9a81"/>
+  </rom>
+  <rom index="0" zip="rockn.zip" md5="none">
+    <!-- program, 1 MB -->
+    <interleave output="16">
+      <part name="rock_n_1_vj-98344_4.bin" crc="caa33f79" map="01"/>
+      <part name="rock_n_1_vj-98344_1.bin" crc="4cf79e58" map="10"/>
+    </interleave>
+    <!-- text tiles, 1 MB -->
+    <part name="rock_n_1_vj-98344_10.bin" crc="918663a8"/>
+    <part name="rock_n_1_vj-98344_10.bin" crc="918663a8"/>
+    <!-- background tiles, 2 MB -->
+    <part name="rock_n_1_vj-98344_13.bin" crc="261b99a0"/>
+    <!-- rotation layer tiles, 2 MB -->
+    <part name="rock_n_1_vj-98344_6.bin" crc="5551717f"/>
+    <part name="rock_n_1_vj-98344_6.bin" crc="5551717f"/>
+    <!-- sprites, 4 MB -->
+    <interleave output="32">
+      <part name="rock_n_1_vj-98344_9.bin" crc="3d12a688" map="0021"/>
+      <part name="rock_n_1_vj-98344_8.bin" crc="fa3f6f9c" map="2100"/>
+    </interleave>
+  </rom>
+  <nvram index="4" size="16384"/>
+</misterromdescription>

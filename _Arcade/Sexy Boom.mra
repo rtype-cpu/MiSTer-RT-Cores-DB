@@ -1,0 +1,45 @@
+<misterromdescription>
+	<name>Sexy Boom</name>
+	<setname>sexyboom</setname>
+	<mameversion>0276</mameversion>
+	<rbf>pzlestar</rbf>
+	<year>1992</year>
+	<manufacturer>Sang Ho Soft</manufacturer>
+	<category>Puzzle (adults only)</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>0</num_buttons>
+	<buttons names="Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="Start,X,Select,R,L"></buttons>
+
+	<switches default="3F,3F" base="0">
+		<dip bits="0,2" name="Difficulty" ids="Hardest,Easy,Easy (2),Easiest,Harder,Easiest (2),Hard,Normal"/>
+		<dip bits="3,4" name="Coinage" ids="1 Coin/2 Credits,3 Coins/1 Credit,2 Coins/1 Credit,1 Coin/1 Credit"/>
+		<dip bits="5" name="Unused SW1:3" ids="On,Off"/>
+		<dip bits="6" name="Display Numbers on Tiles" ids="Off,On"/>
+		<dip bits="8" name="Unknown P1 1" ids="On,Off"/>
+		<dip bits="9" name="Unknown P1 2" ids="On,Off"/>
+		<dip bits="10" name="Unknown P1 3" ids="On,Off"/>
+		<dip bits="11" name="Unknown P2 1" ids="On,Off"/>
+		<dip bits="12" name="Unknown P2 2" ids="On,Off"/>
+		<dip bits="13" name="Unknown P2 3" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="sexyboom.zip" md5="none">
+		<part name="rom1.bin" crc="7827a079"/>
+		<part name="rom2.bin" crc="7028aa61"/>
+		<part name="rom3.bin" crc="340edac9"/>
+		<part name="rom4.bin" crc="25f76d7f"/>
+		<part name="rom5.bin" crc="3a3dda85"/>
+		<part name="rom6.bin" crc="d0428a82"/>
+		<part name="rom7.bin" crc="2d2e4df2"/>
+		<part name="rom8.bin" crc="283ba870"/>
+		<part name="rom9.bin" crc="a78310f4"/>
+		<part name="rom10.bin" crc="b20fabd2"/>
+		<part name="rom11.bin" crc="e4aa16bc"/>
+		<part name="rom12.bin" crc="cd8b6b5d"/>
+	</rom>
+</misterromdescription>

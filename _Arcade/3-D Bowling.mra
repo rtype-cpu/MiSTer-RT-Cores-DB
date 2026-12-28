@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>3-D Bowling</name>
+	<setname>bowl3d</setname>
+	<rbf>3dbowling</rbf>
+	<mameversion>0276</mameversion>
+	<year>1978</year>
+	<manufacturer>Meadows Games</manufacturer>
+	<category>Sports - Bowling</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls></special_controls>
+	<num_buttons>4</num_buttons>
+	<!-- Not working properly in MAME: no sound, half speed. See the README -->
+	<buttons names="Bowl Fast,Bowl Slow,Hook Left,Hook Right,Start,Start 2 Players,Coin,Pause" default="A,B,Y,X,Start,R,Select,L"/>
+	<switches default="00">
+		<dip name="Machine Bowls After" bits="0,1" ids="120 Seconds,3 Seconds,4 Seconds,5 Seconds"/>
+		<dip name="Coins" bits="2" ids="1 for 2 Players,1 for Each Player"/>
+		<dip name="Beer Frame" bits="3" ids="Off,On"/>
+		<dip name="Extended Play" bits="4,5" ids="Off,250,275,300"/>
+		<dip name="Applause in Demo" bits="6" ids="Off,On"/>
+		<dip name="ROM Check at Start" bits="7" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="bowl3d.zip" md5="none">
+		<part name="b3d.h8" crc="be38feeb"/>
+		<part name="b3d.h9" crc="4e8acead"/>
+		<part name="b3d.h10" crc="16677267"/>
+		<part name="b3d.h11" crc="c0f9ac37"/>
+		<part name="b3d.h12" crc="80a149d6"/>
+		<part name="b3d.e15" crc="4414e24f"/>
+		<part name="b3d.a5" crc="4b657f8a"/>
+		<part name="b3d.a13" crc="ca7f33b9"/>
+	</rom>
+</misterromdescription>

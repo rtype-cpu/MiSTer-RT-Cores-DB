@@ -1,0 +1,62 @@
+<misterromdescription>
+	<name>Equites</name>
+	<setname>equites</setname>
+	<parent>equites</parent>
+	<mameversion>0289</mameversion>
+	<rbf>equites</rbf>
+	<year>1984</year>
+	<manufacturer>Alpha Denshi Co.</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,R,Select,Y,L"></buttons>
+
+	<switches default="03" base="0">
+		<dip bits="0" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="1" name="Buttons" ids="2,3"/>
+		<dip bits="2" name="Lives" ids="3,5"/>
+		<dip bits="3" name="Difficulty" ids="Normal,Hard"/>
+		<dip bits="4,5" name="Coinage" ids="A 1c/1cr B 2c/1cr,A 1c/3cr B 1c/6cr,A 1c/2cr B 1c/4cr,A 2c/1cr B 3c/1cr"/>
+	</switches>
+
+	<rom index="1"><part>00 19</part></rom>
+	<rom index="0" zip="equites.zip" md5="none">
+		<!-- program -->
+		<interleave output="16"><part name="ep5" crc="00faa3eb" map="01"/><part name="ep1" crc="6a4fe5f7" map="10"/></interleave>
+		<interleave output="16"><part name="epr-ep6.12b" crc="bbed3dcc" map="01"/><part name="epr-ep2.12d" crc="0c1bc2e7" map="10"/></interleave>
+		<interleave output="16"><part name="epr-ep7.10b" crc="a8f6b8aa" map="01"/><part name="epr-ep3.10d" crc="5f2d059a" map="10"/></interleave>
+		<interleave output="16"><part name="ep8" crc="d7ee48b0" map="01"/><part name="ep4" crc="b636e086" map="10"/></interleave>
+		<!-- sound program -->
+		<part name="ev1.1m" crc="43faaf2e"/>
+		<part name="ev2.1l" crc="09e6702d"/>
+		<part name="ev3.1k" crc="10ff140b"/>
+		<part name="ev4.1h" crc="b7917264"/>
+		<part repeat="0x4000">00</part>
+		<!-- protection chip, characters, colours -->
+		<part name="alpha-8303_44801b42.bin" crc="66adcb37"/>
+		<part name="ep9" crc="0325be11"/>
+		<part name="bprom.3a" crc="2fcdf217"/>
+		<part name="bprom.1a" crc="d7e6cd1f"/>
+		<part name="bprom.2a" crc="e3d106e8"/>
+		<part name="bprom.6b" crc="6294cddf"/>
+		<part repeat="0xC00">00</part>
+		<!-- tiles -->
+		<part name="eb5.7h" crc="cbef7da5"/>
+		<part name="eb6.8h" crc="1e5e5475"/>
+		<part repeat="0x4000">00</part>
+		<part name="eb1.7f" crc="9a236583"/>
+		<part name="eb2.8f" crc="f0fb6355"/>
+		<part name="eb3.10f" crc="dbd0044b"/>
+		<part name="eb4.11f" crc="f8f8e600"/>
+		<!-- sprites -->
+		<part name="es5.5h" crc="d5b82e6a"/>
+		<part name="es6.4h" crc="cb4f5da9"/>
+		<part repeat="0x4000">00</part>
+		<part name="es1.5f" crc="cf81a2cd"/>
+		<part name="es2.4f" crc="ae3111d8"/>
+		<part name="es3.2f" crc="3d44f815"/>
+		<part name="es4.1f" crc="16e6d18a"/>
+	</rom>
+</misterromdescription>

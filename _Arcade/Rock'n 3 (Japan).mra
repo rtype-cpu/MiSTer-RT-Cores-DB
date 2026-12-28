@@ -1,0 +1,77 @@
+<misterromdescription>
+  <name>Rock'n 3 (Japan)</name>
+  <setname>rockn3</setname>
+  <rbf>RocknTread</rbf>
+  <mameversion>0289</mameversion>
+  <year>1999</year>
+  <manufacturer>Jaleco</manufacturer>
+  <category>Music</category>
+  <rotation>vertical (ccw)</rotation>
+  <region>Japan</region>
+  <players>1</players>
+  <resolution>15kHz</resolution>
+  <buttons names="Button 1,Button 2,Start,Coin,Service,Test,Pause,Coin 2" default="A,B,Start,Select,X,Y,L,-"/>
+  <switches default="FF,FF" base="0">
+    <dip name="Switch 1-1" bits="0" ids="On,Off"/>
+    <dip name="Switch 1-2" bits="1" ids="On,Off"/>
+    <dip name="Switch 1-3" bits="2" ids="On,Off"/>
+    <dip name="Switch 1-4" bits="3" ids="On,Off"/>
+    <dip name="Switch 1-5" bits="4" ids="On,Off"/>
+    <dip name="Switch 1-6" bits="5" ids="On,Off"/>
+    <dip name="Switch 1-7" bits="6" ids="On,Off"/>
+    <dip name="Switch 1-8" bits="7" ids="On,Off"/>
+    <dip name="Switch 2-1" bits="8" ids="On,Off"/>
+    <dip name="Switch 2-2" bits="9" ids="On,Off"/>
+    <dip name="Switch 2-3" bits="10" ids="On,Off"/>
+    <dip name="Switch 2-4" bits="11" ids="On,Off"/>
+    <dip name="Switch 2-5" bits="12" ids="On,Off"/>
+    <dip name="Switch 2-6" bits="13" ids="On,Off"/>
+    <dip name="Switch 2-7" bits="14" ids="On,Off"/>
+    <dip name="Switch 2-8" bits="15" ids="On,Off"/>
+  </switches>
+  <rom index="1"><part>40 15</part></rom>
+  <!-- samples, straight to DDR3 -->
+  <rom index="2" zip="rockn3.zip" md5="none" address="0x30000000">
+    <part name="mr99029-01.ic28" crc="e2f69042"/>
+    <part name="mr99029-02.ic1" crc="b328b18f"/>
+    <part name="mr99029-03.ic2" crc="f46438e3"/>
+    <part name="mr99029-04.ic3" crc="b979e887"/>
+    <part name="mr99029-05.ic4" crc="0bb2c212"/>
+    <part name="mr99029-06.ic5" crc="3116e437"/>
+    <part name="mr99029-07.ic6" crc="26b37ef6"/>
+    <part name="mr99029-08.ic7" crc="1dd3f4e3"/>
+    <part name="mr99029-09.ic8" crc="a1b03d67"/>
+    <part name="mr99029-10.ic10" crc="35107aac"/>
+    <part name="mr99029-11.ic11" crc="059ec592"/>
+    <part name="mr99029-12.ic12" crc="84d4badb"/>
+    <part name="mr99029-13.ic13" crc="4527a9b7"/>
+    <part name="mr99029-14.ic14" crc="bfa4b7ce"/>
+    <part name="mr99029-15.ic15" crc="a2ccd2ce"/>
+    <part name="mr99029-16.ic16" crc="95baf678"/>
+    <part name="mr99029-17.ic17" crc="5883c84b"/>
+    <part name="mr99029-18.ic19" crc="f92098ce"/>
+    <part name="mr99029-19.ic20" crc="dbb2c228"/>
+    <part name="mr99029-20.ic21" crc="9efdae1c"/>
+    <part name="mr99029-21.ic22" crc="5f301b83"/>
+  </rom>
+  <rom index="0" zip="rockn3.zip" md5="none">
+    <!-- program, 1 MB -->
+    <interleave output="16">
+      <part name="rock_n_3_vj-98344_4_v1.0" crc="3ecba46e" map="01"/>
+      <part name="rock_n_3_vj-98344_1_v1.0" crc="abc6ab4a" map="10"/>
+    </interleave>
+    <!-- text tiles, 1 MB -->
+    <part name="rock_n_3_vj-98344_10_v1.0" crc="8100039e"/>
+    <part name="rock_n_3_vj-98344_10_v1.0" crc="8100039e"/>
+    <!-- background tiles, 2 MB -->
+    <part name="rock_n_3_vj-98344_13_v1.0" crc="e01bf471"/>
+    <!-- rotation layer tiles, 2 MB -->
+    <part name="rock_n_3_vj-98344_6_v1.0" crc="4e146de5"/>
+    <!-- sprites, 4 MB -->
+    <interleave output="32">
+      <part name="rock_n_3_vj-98344_9_v1.0" crc="8a61fc18" map="0021"/>
+      <part name="rock_n_3_vj-98344_8_v1.0" crc="468bf696" map="2100"/>
+    </interleave>
+  </rom>
+  <nvram index="4" size="16384"/>
+</misterromdescription>

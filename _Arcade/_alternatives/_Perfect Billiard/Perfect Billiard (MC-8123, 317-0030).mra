@@ -1,0 +1,51 @@
+<misterromdescription>
+	<name>Perfect Billiard (MC-8123, 317-0030)</name>
+	<setname>pbillrds</setname>
+	<parent>pbillrd</parent>
+	<mameversion>0289</mameversion>
+	<rbf>gigas</rbf>
+	<year>1987</year>
+	<manufacturer>Nihon System (Sega license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>horizontal</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Coin 2,Pause" default="A,B,Start,R,Select,X,L"></buttons>
+
+	<switches default="1F,FF,00" base="0">
+		<dip bits="0" name="Balls" ids="5,3"/>
+		<dip bits="1,2" name="Bonus Ball" ids="Only 20000 Points,20000 &amp; 60000 Points,30000 &amp; 80000 Points,10000 30000 &amp; 50000 Points"/>
+		<dip bits="4" name="Allow Continue" ids="No,Yes"/>
+		<dip bits="5" name="Shot" ids="2,3"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="7" name="Flip Screen" ids="Off,On"/>
+		<dip bits="8,11" name="Coin A" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+		<dip bits="12,15" name="Coin B" ids="5c/1cr,2c/5cr,3c/5cr,1c/4cr,4c/3cr,2c/1cr,3c/2cr,1c/2cr,4c/5cr,2c/3cr,3c/4cr,1c/3cr,4c/1cr,1c/5cr,3c/1cr,1c/1cr"/>
+	</switches>
+
+	<rom index="1"><part>85</part></rom>
+	<rom index="0" zip="pbillrds.zip|pbillrd.zip" md5="none">
+		<part name="epr-10626.8n" crc="51d725e6"/>
+		<part name="epr-10625.8r" crc="8977c724"/>
+		<part name="epr-10627.10n" crc="2335e6dd"/>
+		<part repeat="0x10000">00</part>
+		<part name="epr-10622.3h" crc="23b864ac"/>
+		<part name="epr-10623.3h" crc="3dbfb790"/>
+		<part name="epr-10624.3g" crc="b80032a9"/>
+		<part name="epr-10619.3r" crc="3296b9d9"/>
+		<part name="epr-10619.3r" crc="3296b9d9"/>
+		<part name="epr-10621.3m" crc="3dca8e4b"/>
+		<part name="epr-10621.3m" crc="3dca8e4b"/>
+		<part name="epr-10620.3n" crc="ee76b079"/>
+		<part name="epr-10620.3n" crc="ee76b079"/>
+		<part repeat="0x8000">00</part>
+		<part name="317-0030.key" crc="9223f06d"/>
+		<part name="pr10628.3a" crc="44802169"/>
+		<part name="pr10633.4d" crc="69ca07cc"/>
+		<part name="pr10632.4a" crc="145f950a"/>
+		<part name="pr10631.3d" crc="43d24e17"/>
+		<part name="pr10629.3b" crc="7fdc872c"/>
+		<part name="pr10630.3c" crc="cc1657e5"/>
+	</rom>
+</misterromdescription>

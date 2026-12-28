@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Parallel Turn</name>
+	<setname>pturn</setname>
+	<parent>pturn</parent>
+	<mameversion>0289</mameversion>
+	<rbf>parallelturn</rbf>
+	<year>1984</year>
+	<manufacturer>Jaleco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Run 1,Jump,Run 2,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,X,Start,R,Select,,,L"></buttons>
+
+	<switches default="09,00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,5,7,Infinite (cheat)"/>
+		<dip bits="2,3" name="Bonus Life" ids="None,20000,50000,100000"/>
+		<dip bits="6" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,10" name="Coin A" ids="1C 1C,1C 2C,1C 3C,1C 6C,2C 1C,2C 3C,3C 1C,6C 1C"/>
+		<dip bits="11,13" name="Coin B" ids="1C 1C,1C 2C,1C 3C,1C 6C,2C 1C,2C 3C,3C 1C,6C 1C"/>
+		<dip bits="14" name="Freeze" ids="Off,On"/>
+		<dip bits="15" name="Language" ids="English,Japanese"/>
+	</switches>
+
+	<rom index="0" zip="pturn.zip" md5="none">
+		<part name="prom4.8d" crc="d3ae0840"/>
+		<part name="prom6.8b" crc="65f09c56"/>
+		<part name="prom5.7d" crc="de48afb4"/>
+		<part name="prom7.7b" crc="bfaeff9f"/>
+		<part name="prom9.5n" crc="8b4d944e"/>
+		<part name="prom1.8k" crc="10aba36d"/>
+		<part name="prom2.7k" crc="b8a4d94e"/>
+		<part name="prom3.6k" crc="9f51185b"/>
+		<part name="prom11.16f" crc="129122c6"/>
+		<part name="prom12.16h" crc="69b09323"/>
+		<part name="prom13.16k" crc="e9f67599"/>
+		<part name="prom_red.3p" crc="505fd8c2"/>
+		<part name="prom_grn.4p" crc="6a00199d"/>
+		<part name="prom_blu.4r" crc="7b4c5788"/>
+		<part repeat="0xD00">00</part>
+		<part name="prom10.16d" crc="a96e3c95"/>
+		<part name="prom14.16l" crc="ffaa0b8a"/>
+		<part name="prom15.16m" crc="41445155"/>
+		<part name="prom16.16p" crc="94814c5d"/>
+	</rom>
+</misterromdescription>

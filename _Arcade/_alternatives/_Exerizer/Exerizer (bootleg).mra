@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Exerizer (bootleg)</name>
+	<setname>exerizerb</setname>
+	<parent>skyfox</parent>
+	<mameversion>0289</mameversion>
+	<rbf>skyfox</rbf>
+	<year>1987</year>
+	<manufacturer>bootleg</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Fire,Button 2,Start 1P,Start 2P,Coin 1,Pause,Coin 2" default="A,B,Start,R,Select,L,X"></buttons>
+
+	<switches default="4F,F1,FA" base="0">
+		<dip bits="16,18" name="Lives" ids="1,2,3,4,5,Infinite" values="0,1,2,3,4,7"/>
+		<dip bits="3,4" name="Bonus Life" ids="20K,30K,40K,50K"/>
+		<dip bits="5" name="Difficulty" ids="Hard,Medium"/>
+		<dip bits="6" name="Flip Screen" ids="On,Off"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="9,11" name="Coinage" ids="5c/1cr,4c/1cr,3c/1cr,2c/1cr,1c/1cr,1c/2cr,1c/3cr,1c/4cr" values="7,5,3,1,0,2,4,6"/>
+		<dip bits="0" name="Unknown 1" ids="On,Off"/>
+		<dip bits="1" name="Unknown 2" ids="On,Off"/>
+		<dip bits="2" name="Unknown 3" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="exerizerb.zip|skyfox.zip" md5="none">
+		<part name="1-a" crc="5df72a5d"/>
+		<part name="skyfox2.bin" crc="e15e0263"/>
+		<part name="skyfox9.bin" crc="0b283bf5"/>
+		<part name="skyfox10.bin" crc="19f58f9c"/>
+		<part name="1-c" crc="450e9381"/>
+		<part name="skyfox4.bin" crc="358053bb"/>
+		<part name="1-e" crc="50a38c60"/>
+		<part name="skyfox6.bin" crc="cc37e15d"/>
+		<part name="1-g" crc="c9bbfe5c"/>
+		<part name="skyfox8.bin" crc="0e3edc49"/>
+		<part name="sfoxrprm.bin" crc="79913c7f"/>
+		<part name="sfoxgprm.bin" crc="fb73d434"/>
+		<part name="sfoxbprm.bin" crc="60d2ab41"/>
+	</rom>
+</misterromdescription>

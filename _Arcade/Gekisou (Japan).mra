@@ -1,0 +1,51 @@
+<misterromdescription>
+	<name>Gekisou (Japan)</name>
+	<setname>gekisou</setname>
+	<parent>gekisou</parent>
+	<mameversion>0289</mameversion>
+	<rbf>equites</rbf>
+	<year>1985</year>
+	<manufacturer>Eastern Corp.</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>3</num_buttons>
+	<buttons names="Button 1,Button 2,Button 3,Start 1P,Start 2P,Coin,Service,Pause" default="A,B,X,Start,R,Select,Y,L"></buttons>
+
+	<rom index="1"><part>02 18</part></rom>
+	<rom index="0" zip="gekisou.zip" md5="none">
+		<!-- program -->
+		<interleave output="16"><part name="2.15d" crc="3c057150" map="01"/><part name="1.15b" crc="945fd546" map="10"/></interleave>
+		<interleave output="16"><part name="4.14d" crc="c7282391" map="01"/><part name="3.14b" crc="7c1cf4d0" map="10"/></interleave>
+		<!-- sound program -->
+		<part name="v1.1l" crc="dc6af437"/>
+		<part name="v2.1h" crc="cb12582e"/>
+		<part name="v3.1e" crc="0ab5e777"/>
+		<!-- protection chip, characters, colours -->
+		<part name="alpha-8505_44801c57.bin" crc="1f5a1405"/>
+		<part name="0.5c" crc="7e8bf4d1"/>
+		<part name="1b.bpr" crc="11a1c0aa"/>
+		<part name="4b.bpr" crc="c7ebe52c"/>
+		<part name="2b.bpr" crc="4f5d4141"/>
+		<part name="2n.bpr" crc="c7333120"/>
+		<part repeat="0xC00">00</part>
+		<!-- tiles -->
+		<part name="7.18r" crc="a1918b6c" offset="0x0" length="0x2000"/>
+		<part name="7.18r" crc="a1918b6c" offset="0x2000" length="0x2000"/>
+		<part repeat="0x4000">00</part>
+		<part name="5.16r" crc="88ef550a" offset="0x0" length="0x2000"/>
+		<part name="6.15r" crc="473e3fbf" offset="0x0" length="0x2000"/>
+		<part name="5.16r" crc="88ef550a" offset="0x2000" length="0x2000"/>
+		<part name="6.15r" crc="473e3fbf" offset="0x2000" length="0x2000"/>
+		<!-- sprites -->
+		<part name="10.9r" crc="11d89c73" offset="0x0" length="0x2000"/>
+		<part name="10.9r" crc="11d89c73" offset="0x2000" length="0x2000"/>
+		<part repeat="0x4000">00</part>
+		<part name="8.8r" crc="2e0c392c" offset="0x0" length="0x2000"/>
+		<part name="9.6r" crc="56a03b08" offset="0x0" length="0x2000"/>
+		<part name="8.8r" crc="2e0c392c" offset="0x2000" length="0x2000"/>
+		<part name="9.6r" crc="56a03b08" offset="0x2000" length="0x2000"/>
+	</rom>
+	<nvram index="4" size="4096"/>
+</misterromdescription>

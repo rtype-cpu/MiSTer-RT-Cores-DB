@@ -1,0 +1,40 @@
+<misterromdescription>
+	<!-- Not working in MAME: the colour PROMs of the board are not dumped, so all colours are a guess, and MAME plays no speech.
+	     Adults only. -->
+	<name>Swinging Singles</name>
+	<setname>ssingles</setname>
+	<rbf>swingingsingles</rbf>
+	<mameversion>0289</mameversion>
+	<year>1983</year>
+	<manufacturer>Yachiyo Denki / Entertainment Enterprises</manufacturer>
+	<category>Maze - Adult</category>
+	<region>USA</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Shoot,Start 1P,Start 2P,Coin,Pause" default="A,Start,X,Select,L"/>
+	<switches default="00,00">
+		<dip name="Coinage" bits="0,1" ids="1 Coin/1 Play,1 Coin/2 Plays,1 Coin/3 Plays,Free Play"/>
+		<dip name="Difficulty" bits="5" ids="Hard,Easy"/>
+		<dip name="Lives" bits="6" ids="3,5"/>
+		<dip name="Cabinet" bits="7" ids="Upright,Cocktail"/>
+	</switches>
+	<rom index="0" zip="ssingles.zip" md5="none">
+		<!-- program, speech, pictures -->
+		<part name="1.bin" crc="43f02215"/>
+		<part name="2.bin" crc="281f27e4"/>
+		<part name="3.bin" crc="14fdcb65"/>
+		<part name="4.bin" crc="acb44685"/>
+		<part name="5.bin" crc="242a8dda"/>
+		<part name="6.bin" crc="85ab8aab"/>
+		<part name="7.bin" crc="57cc112d"/>
+		<part name="8.bin" crc="52de717a"/>
+		<part name="12.bin" crc="e5585a93"/>
+		<part name="11.bin" crc="f7107b29"/>
+		<part name="10.bin" crc="cd3ba260"/>
+		<part name="9.bin" crc="57fac6f9"/>
+	</rom>
+</misterromdescription>

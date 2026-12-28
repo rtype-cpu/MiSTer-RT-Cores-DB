@@ -1,0 +1,39 @@
+<misterromdescription>
+	<name>R2D Tank</name>
+	<setname>r2dtank</setname>
+	<parent>r2dtank</parent>
+	<mameversion>0276</mameversion>
+	<rbf>r2dtank</rbf>
+	<year>1980</year>
+	<manufacturer>Sigma Enterprises</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,Start,R,Select,X,Y,L"></buttons>
+
+	<switches default="2F,00,FF" base="0">
+		<dip bits="4" name="Lives" ids="3,4"/>
+		<dip bits="3" name="Bonus Life" ids="5000,10000"/>
+		<dip bits="20,21" name="Extra Credit" ids="None,10000,20000,30000"/>
+		<dip bits="6,7" name="Coinage" ids="1C 1C,2C 1C,1C 2C,Free Play"/>
+		<dip bits="22,23" name="Enemy Tanks" ids="Up to 1,Up to 2,Up to 3,Up to 4"/>
+		<dip bits="2" name="Unknown A3 (timer)" ids="Short,Long"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="16" name="Flip Screen" ids="On,Off"/>
+		<dip bits="0" name="Flip Player 2 (Cocktail)" ids="Off,On"/>
+		<dip bits="10,12" name="Board V Position (8 lines)" ids="0,1,2,3,-4,-3,-2,-1"/>
+		<dip bits="13,15" name="Board H Position (8 dots)" ids="0,1,2,3,-4,-3,-2,-1"/>
+		<dip bits="1" name="Unknown A2" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="r2dtank.zip" md5="none">
+		<part name="r2d1.1c" crc="20606a0f"/>
+		<part name="r2d2.1a" crc="7561c67f"/>
+		<part name="r2d3.2c" crc="fc53c538"/>
+		<part name="r2d4.2a" crc="56636225"/>
+		<part name="r2d5.7l" crc="c49bed15"/>
+	</rom>
+	<nvram index="4" size="8"/>
+</misterromdescription>

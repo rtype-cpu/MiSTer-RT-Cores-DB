@@ -1,0 +1,50 @@
+<misterromdescription>
+	<name>Marine Date</name>
+	<setname>marinedt</setname>
+	<mameversion>0289</mameversion>
+	<rbf>marinedt</rbf>
+	<year>1981</year>
+	<manufacturer>Taito</manufacturer>
+	<category>Maze</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<special_controls>trackball</special_controls>
+	<num_buttons>1</num_buttons>
+	<buttons names="Ink,Start 1P,Start 2P,Coin 1,Coin 2,Service,Tilt,Pause" default="A,Start,R,Select,L,Y,,X"></buttons>
+
+	<switches default="00,18" base="0">
+		<dip bits="0,3" name="Coin 1" ids="1 Coin/1 Credit,1 Coin/2 Credits,1 Coin/3 Credits,1 Coin/4 Credits,1 Coin/5 Credits,1 Coin/6 Credits,1 Coin/7 Credits,1 Coin/8 Credits,2 Coins/1 Credit,3 Coins/1 Credit,4 Coins/1 Credit,5 Coins/1 Credit,6 Coins/1 Credit,7 Coins/1 Credit,8 Coins/1 Credit,9 Coins/1 Credit"/>
+		<dip bits="4,7" name="Coin 2" ids="1 Coin/1 Credit,1 Coin/2 Credits,1 Coin/3 Credits,1 Coin/4 Credits,1 Coin/5 Credits,1 Coin/6 Credits,1 Coin/7 Credits,1 Coin/8 Credits,2 Coins/1 Credit,3 Coins/1 Credit,4 Coins/1 Credit,5 Coins/1 Credit,6 Coins/1 Credit,7 Coins/1 Credit,8 Coins/1 Credit,9 Coins/1 Credit"/>
+		<dip bits="14,15" name="Lives" ids="3,4,5,6"/>
+		<dip bits="11" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="12" name="Coin Slots" ids="1,2"/>
+		<dip bits="13" name="Year Display" ids="On,Off"/>
+		<dip bits="9" name="No Wall Collisions (cheat)" ids="Off,On"/>
+		<dip bits="10" name="Service Mode" ids="Off,On"/>
+		<dip bits="8" name="Bonus Life" ids="10000,5000"/>
+	</switches>
+
+	<rom index="0" zip="marinedt.zip" md5="none">
+		<part name="mg01.3d" crc="ad09f04d"/>
+		<part name="mg02.4d" crc="555a2b0f"/>
+		<part name="mg03.5d" crc="2abc79b3"/>
+		<part name="mg04.6d" crc="be928364"/>
+		<part name="mg05.7d" crc="44cd114a"/>
+		<part name="mg06.9d" crc="a7e2c69b"/>
+		<part name="mg07.10d" crc="b85d1f9a"/>
+		<part repeat="0x800">FF</part>
+		<part name="mg11.1f" crc="50d66dd7"/>
+		<part name="mg10.3f" crc="b41251e3"/>
+		<part name="mg09.4f" crc="f4c349ca"/>
+		<part repeat="0x800">FF</part>
+		<part name="mg12.6c" crc="7c6486d5"/>
+		<part name="mg13.6h" crc="17817044"/>
+		<part name="mg14.2a" crc="f75f4e3a"/>
+		<part name="mg15.1a" crc="cd3ab489"/>
+		<part name="mg16.4e" crc="92c868bc"/>
+		<part name="mg17.bpr" crc="13261a02"/>
+	</rom>
+</misterromdescription>

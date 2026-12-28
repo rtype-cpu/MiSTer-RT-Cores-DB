@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Warp &amp; Warp</name>
+	<setname>warpwarp</setname>
+	<parent>warpwarp</parent>
+	<mameversion>0289</mameversion>
+	<rbf>warpwarp</rbf>
+	<year>1981</year>
+	<manufacturer>Namco</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,-,-"></buttons>
+
+	<switches default="85,FF" base="0">
+		<dip bits="8" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="0,1" name="Coinage" ids="Free Play,1c/1cr,1c/2cr,2c/1cr"/>
+		<dip bits="2,3" name="Lives" ids="2,3,4,5"/>
+		<dip bits="4,5" name="Bonus Life (2-4 / 5 lives)" ids="8k 30k 30k+ / 30k,10k 40k 40k+ / 40k,15k 60k 60k+ / 60k,None"/>
+		<dip bits="6" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="7" name="Level Selection (cheat)" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>05</part></rom>
+	<rom index="0" zip="warpwarp.zip" md5="none">
+		<part name="ww1_prg1.s10" crc="f5262f38"/>
+		<part name="ww1_prg2.s8" crc="de8355dd"/>
+		<part name="ww1_prg3.s4" crc="bdd1dec5"/>
+		<part repeat="0x1000">FF</part>
+		<part name="ww1_chg1.s12" crc="380994c8"/>
+	</rom>
+</misterromdescription>

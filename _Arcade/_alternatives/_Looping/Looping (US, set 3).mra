@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Looping (US, set 3)</name>
+	<setname>loopingub</setname>
+	<parent>looping</parent>
+	<mameversion>0289</mameversion>
+	<rbf>looping</rbf>
+	<year>1982</year>
+	<manufacturer>Video Games GmbH (Venture Line license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>2-way (vertical)</joystick>
+	<buttons names="Fire,Speed,Start 1P,Start 2P,Coin,Pause,Coin 2" default="A,B,Start,R,Select,L,X"></buttons>
+
+	<switches default="D3" base="0">
+		<dip bits="0" name="Coin B" ids="2c/1cr,1c/1cr"/>
+		<dip bits="1,3" name="Coin A" ids="1c/10cr,1c/1cr,1c/2cr,1c/3cr,1c/4cr,1c/5cr,1c/6cr,1c/7cr"/>
+		<dip bits="5" name="Lives" ids="3,5"/>
+		<dip bits="7" name="Cabinet" ids="Cocktail,Upright"/>
+	</switches>
+
+	<rom index="0" zip="loopingub.zip|looping.zip" md5="none">
+		<part name="lo12-1.2a" crc="711873ed"/>
+		<part name="lo12-2.4a" crc="7427edf2"/>
+		<part name="vli-4-3.5a" crc="f32cae2b"/>
+		<part name="vli-2-4.7a" crc="ebf41af1"/>
+		<part name="lo56-5.8a" crc="b377386d"/>
+		<part name="lo56-6.9a" crc="2b85355f"/>
+		<part name="vli-3-7.10a" crc="bd7a2106"/>
+		<part repeat="0x1000">00</part>
+		<part name="loopc13.bin" crc="ff9ac4ec" offset="0" length="0x800"/>
+		<part name="loopa13.bin" crc="1de29f25"/>
+		<part repeat="0x1000">00</part>
+		<part name="loopa11.bin" crc="61c74c79"/>
+		<part name="cop420-njd_n" crc="d47fecec"/>
+		<part repeat="0x400">00</part>
+		<part name="loopaa8.bin" crc="ef3284ac"/>
+		<part name="loopaa6.bin" crc="c434c14c"/>
+		<part name="loopvp1.bin" crc="6a0c7d87"/>
+	</rom>
+</misterromdescription>

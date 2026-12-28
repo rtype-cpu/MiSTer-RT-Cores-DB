@@ -1,0 +1,45 @@
+<misterromdescription>
+	<name>Mahjong Block Jongbou (Japan)</name>
+	<setname>jongbou</setname>
+	<mameversion>0276</mameversion>
+	<rbf>Jongbou</rbf>
+	<year>1987</year>
+	<manufacturer>SNK</manufacturer>
+	<category>Breakout / Adult</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>none</joystick>
+	<special_controls>dial</special_controls>
+	<num_buttons>1</num_buttons>
+	<buttons names="Shot,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,Start,R,Select,Y,L"></buttons>
+
+	<switches default="40" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Coin 1 / Coin 2" ids="1C 1C / 1C 5C,1C 2C / 1C 3C"/>
+		<dip bits="2" name="Bonus Life" ids="30000 and 60000,Every 30000"/>
+		<dip bits="3" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="4,5" name="Difficulty" ids="Easy,Hard,Normal,Very Hard"/>
+		<dip bits="6" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="7" name="Show Girls" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="jongbou.zip" md5="none">
+		<interleave output="16">
+			<part name="p2.a13" crc="ee59e67a" map="01"/>
+			<part name="p1.a15" crc="1ab6803e" map="10"/>
+		</interleave>
+		<part name="p7.i1" crc="88d74794"/>
+		<part name="p3.i15" crc="8c09cd2a"/>
+		<part name="p6.l15" crc="1facee65"/>
+		<part name="p4.j15" crc="56842cfa"/>
+		<part name="p5.k15" crc="db0ad6bb"/>
+		<part name="r.k2" crc="0563235a"/>
+		<part name="g.k1" crc="81fc51f2"/>
+		<part name="b.k3" crc="6dfeba56"/>
+		<part name="l.l10" crc="51676dac"/>
+		<part name="h.l9" crc="e6e93b0b"/>
+	</rom>
+</misterromdescription>
