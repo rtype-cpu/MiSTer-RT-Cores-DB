@@ -4,128 +4,128 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 
 **These cores are work in progress and may have bugs.** Please report bugs as an [issue on the main page](https://github.com/rtype-cpu/MiSTer-RT-Cores/issues), with the name of the game file and what went wrong.
 
-| Core | Games | Source |
-|---|---|---|
-| RocknTread | Rock'n Tread, Rock'n Tread 2, Rock'n 3, Rock'n 4 (prototype) | [RocknTread](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/RocknTread) |
-| ChickenFarm | Chicken Farm | [ChickenFarm](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChickenFarm) |
-| Gemcrush | Gemcrush | [Gemcrush](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gemcrush) |
-| FiveASide | Five a Side Soccer | [FiveASide](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FiveASide) |
-| GrandCross | Grand Cross, Power Flipper Pinball Shooting | [GrandCross](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GrandCross) |
-| SuperPaintNPuzzle | Super Paint 'N Puzzle | [SuperPaintNPuzzle](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperPaintNPuzzle) |
-| DynamicTrial7 | Dynamic Trial 7 | [DynamicTrial7](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DynamicTrial7) |
-| DiscoBoy | DJ Girl, Disco Boy | [DiscoBoy](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DiscoBoy) |
-| SuperPinballAction | Super Pinball Action | [SuperPinballAction](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperPinballAction) |
-| FailGate | Fail Gate | [FailGate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FailGate) |
-| pzlestar | Puzzle Star, Sexy Boom | [PuzzleStar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/PuzzleStar) |
-| LadyFrog | Lady Frog, Touche Me | [LadyFrog](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/LadyFrog) |
-| GunDealer | Gun Dealer | [GunDealer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GunDealer) |
-| GalaxyGunners | Galaxy Gunners | [GalaxyGunners](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GalaxyGunners) |
-| DiveBomber | Kyuukoukabakugekitai - Dive Bomber Squad | [DiveBomber](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DiveBomber) |
-| Himeshikibu | Android, Himeshikibu | [Himeshikibu](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Himeshikibu) |
-| MetalFreezer | Metal Freezer | [MetalFreezer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MetalFreezer) |
-| TriSports | Tri-Sports | [TriSports](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriSports) |
-| Bandit | Bandit | [Bandit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Bandit) |
-| ChampionshipBowling | Championship Bowling | [ChampionshipBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChampionshipBowling) |
-| OhPaipee | Oh! Paipee | [OhPaipee](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/OhPaipee) |
-| SuperFreeKick | Hec's Spinkick, Super Free Kick | [SuperFreeKick](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperFreeKick) |
-| msjiken | Mahjong Satsujin Jiken, Telephone Mahjong | [MahjongSatsujinJiken](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MahjongSatsujinJiken) |
-| QuizPunch | Quiz Punch, Quiz Punch 2 | [QuizPunch](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/QuizPunch) |
-| RedlineRacer | Redline Racer | [RedlineRacer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/RedlineRacer) |
-| SkyFox | Exerizer, Sky Fox | [SkyFox](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SkyFox) |
-| TheDeep | Run Deep, The Deep | [TheDeep](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TheDeep) |
-| UpYourAlley | Alley Master, Up Your Alley | [UpYourAlley](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/UpYourAlley) |
-| CedarMagnet | A Day In Space, War Mission | [CedarMagnet](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CedarMagnet) |
-| TournamentArkanoid | Tournament Arkanoid | [TournamentArkanoid](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TournamentArkanoid) |
-| Jongbou | Mahjong Block Jongbou, Mahjong Block Jongbou 2 | [Jongbou](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Jongbou) |
-| HotSmash | Vs. Hot Smash | [HotSmash](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/HotSmash) |
-| Hyhoo | Hayaoshi Taisen Quiz Hyhoo, Hayaoshi Taisen Quiz Hyhoo 2 | [Hyhoo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Hyhoo) |
-| HalleysComet | Halley's Comet '87, Halley's Comet | [HalleysComet](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/HalleysComet) |
-| Darwin4078 | Darwin 4078 | [Darwin4078](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Darwin4078) |
-| PanicRoad | Panic Road | [PanicRoad](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/PanicRoad) |
-| predators | The Predators | [ThePredators](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ThePredators) |
-| MightyGuy | Mighty Guy | [MightyGuy](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MightyGuy) |
-| Gigas | Counter Run, Free Kick, Gigas, Gigas Mark II, Oigas, Omega, Perfect Billiard | [Gigas](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gigas) |
-| MerlinsMoneyMaze | Merlin's Money Maze | [MerlinsMoneyMaze](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MerlinsMoneyMaze) |
-| cntsteer | Counter Steer | [CounterSteer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CounterSteer) |
-| Chanbara | Chanbara | [Chanbara](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Chanbara) |
-| PingPongKing | Ping-Pong King | [PingPongKing](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/PingPongKing) |
-| FieldCombat | Field Combat | [FieldCombat](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FieldCombat) |
-| Tryout | Pro Baseball Skill Tryout | [Tryout](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Tryout) |
-| SpecialForces | Special Forces - Kung Fu Commando, Special Forces II | [SpecialForces](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpecialForces) |
-| TankBusters | Tank Busters | [TankBusters](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TankBusters) |
-| SuperWing | Super Wing | [SuperWing](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperWing) |
-| TriviaWhiz | Trivia Whiz, Trivia Whiz Edition 2, Trivia Whiz Edition 3 | [TriviaWhiz](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriviaWhiz) |
-| promutrv | Progressive Music Trivia, Super Trivia Master | [ProgressiveMusicTrivia](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProgressiveMusicTrivia) |
-| Equites | Equites, Bull Fighter, Gekisou, The Koukou Yakyuu | [Equites](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Equites) |
-| Pinbo | Lasso, Pinbo | [Pinbo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Pinbo) |
-| TaxiDriver | Taxi Driver | [TaxiDriver](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TaxiDriver) |
-| ChineseHero | Chinese Hero, Chinese Heroe, Dynamic Ski | [ChineseHero](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChineseHero) |
-| ddayjaleco | D-Day (Jaleco) | [DDay](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DDay) |
-| ParallelTurn | Parallel Turn | [ParallelTurn](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ParallelTurn) |
-| SuperRider | Super Rider | [SuperRider](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperRider) |
-| CosmicChasm | Cosmic Chasm | [CosmicChasm](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CosmicChasm) |
-| StuntAir | Stunt Air | [StuntAir](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StuntAir) |
-| JoyfulRoad | Joyful Road, Munch Mobile | [JoyfulRoad](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JoyfulRoad) |
-| CarJamboree | Car Jamboree | [CarJamboree](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CarJamboree) |
-| TimeLimit | Progress, Time Limit | [TimeLimit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TimeLimit) |
-| Daifugo | Daifugo | [Daifugo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Daifugo) |
-| Popper | Popper | [Popper](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Popper) |
-| JoshiVolleyball | Joshi Volleyball | [JoshiVolleyball](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JoshiVolleyball) |
-| Vampire | Vampire | [Vampire](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Vampire) |
-| FlipperJack | Flipper Jack | [FlipperJack](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FlipperJack) |
-| Jantotsu | 4nin-uchi Mahjong Jantotsu | [Jantotsu](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Jantotsu) |
-| TimeAttacker | Time Attacker | [TimeAttacker](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TimeAttacker) |
-| Joinem | Joinem, Lover Boy, Super Triv, Uncle Poo | [Joinem](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Joinem) |
-| SwingingSingles | Swinging Singles | [SwingingSingles](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SwingingSingles) |
-| Quantum | Quantum | [Quantum](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Quantum) |
-| Wiping | Alone Shettle Crew, Fire Battle, Rug Rats, Wiping | [Wiping](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Wiping) |
-| Vega | Vega | [Vega](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Vega) |
-| Looping | Looping, Sky Bumper | [Looping](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Looping) |
-| catnmouse | Cat and Mouse | [CatAndMouse](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CatAndMouse) |
-| TenSpot | Ten Spot | [TenSpot](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TenSpot) |
-| StrikeBowling | Strike Bowling | [StrikeBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StrikeBowling) |
-| NightMare | Night Mare | [NightMare](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/NightMare) |
-| JollyJogger | Frog & Spiders, Jolly Jogger | [JollyJogger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JollyJogger) |
-| KoiKoi | Koi Koi, Koi Koi Part 2 | [KoiKoi](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/KoiKoi) |
-| EposTristar | Beastie Feastie, Catapult, Eeekk!, IGMO, Megadon, Revenger '84, Super Glob, The Dealer, The Glob | [EposTristar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/EposTristar) |
-| GrandChampion | Grand Champion | [GrandChampion](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GrandChampion) |
-| marinedt | Marine Date | [MarineDate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MarineDate) |
-| TunnelHunt | Tunnel Hunt | [TunnelHunt](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TunnelHunt) |
-| WarpWarp | Gee Bee, Bomb Bee, Cutie Q, SOS, Navarone, Kaitei Takara Sagashi, Warp & Warp | [WarpWarp](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/WarpWarp) |
-| ImolaGP | Imola Grand Prix | [ImolaGP](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ImolaGP) |
-| SuperTank | Super Tank | [SuperTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperTank) |
-| ProGolf | 18 Holes Pro Golf | [ProGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProGolf) |
-| Ron2 | Futari Mahjong Ron II | [Ron2](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Ron2) |
-| Gomoku | Gomoku Narabe Renju | [Gomoku](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gomoku) |
-| BlackHoleEFG | Black Hole | [BlackHoleEFG](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlackHoleEFG) |
-| ElFinDelTiempo | El Fin Del Tiempo | [ElFinDelTiempo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ElFinDelTiempo) |
-| SpaceBugger | Space Bugger | [SpaceBugger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceBugger) |
-| AstroFighter | Asterion, Astro Battle, Astro Combat, Astro Fighter, Astro Fire, Saturn - Space Fighter 3D, Space Fighter Mark II, Star Fighter, Super Star Battle, Tomahawk 777 | [AstroFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroFighter) |
-| FutureFlash | Future Flash, Laser Base | [FutureFlash](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FutureFlash) |
-| Quasar | Quasar | [Quasar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Quasar) |
-| SpaceForce | Meteoroids, Meteors, Space Force | [SpaceForce](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceForce) |
-| MadAlien | Mad Alien | [MadAlien](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MadAlien) |
-| AttackUFO | Attack UFO | [AttackUFO](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AttackUFO) |
-| R2DTank | R2D Tank | [R2DTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/R2DTank) |
-| AlienInvaders | Alien Invaders | [AlienInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AlienInvaders) |
-| SuperSpeedRace | Super Speed Race | [SuperSpeedRace](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperSpeedRace) |
-| VideoPinball | Solar War, Video Pinball | [VideoPinball](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/VideoPinball) |
-| MonkeyMagic | Monkey Magic | [MonkeyMagic](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MonkeyMagic) |
-| SpaceGuerrilla | Space Guerrilla | [SpaceGuerrilla](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceGuerrilla) |
-| BeamInvader | Beam Invader, CTA Invader, Dora-chan, Pacom Invader, World Invader | [BeamInvader](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BeamInvader) |
-| FieldGoal | Field Goal | [FieldGoal](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FieldGoal) |
-| SafariRally | Safari Rally | [SafariRally](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SafariRally) |
-| FastInvaders | Fast Invaders | [FastInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FastInvaders) |
-| zaccariagalaxia | Astro Wars, Galaxia | [Galaxia](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Galaxia) |
-| Dai3Wakusei | Dai 3 Wakusei, Runaway, Warp-1 | [Dai3Wakusei](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Dai3Wakusei) |
-| RotaryFighter | Rotary Fighter, Space Stranger 2, Space Stranger | [RotaryFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/RotaryFighter) |
-| MiniGolf | Mini Golf | [MiniGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiniGolf) |
-| BlockFever | Block Fever | [BlockFever](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockFever) |
-| MiconKit | Micon-Kit Part II, Space Micon Kit | [MiconKit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiconKit) |
-| 3DBowling | 3-D Bowling | [3DBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/3DBowling) |
-| BlockChallenger | G.T. Block Challenger, TV Game 8080 | [BlockChallenger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockChallenger) |
-| Indy800 | Indy 800 | [Indy800](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Indy800) |
-| galgame | Galaxy Game | [GalaxyGame](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GalaxyGame) |
+| Core | Games | Year | Source |
+|---|---|---|---|
+| ChickenFarm | Chicken Farm | 1999 | [ChickenFarm](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChickenFarm) |
+| RocknTread | Rock'n Tread, Rock'n Tread 2, Rock'n 3, Rock'n 4 (prototype) | 1999 | [RocknTread](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/RocknTread) |
+| Gemcrush | Gemcrush | 1996 | [Gemcrush](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gemcrush) |
+| FiveASide | Five a Side Soccer | 1995 | [FiveASide](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FiveASide) |
+| GrandCross | Grand Cross, Power Flipper Pinball Shooting | 1994 | [GrandCross](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GrandCross) |
+| SuperPaintNPuzzle | Super Paint 'N Puzzle | 1994 | [SuperPaintNPuzzle](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperPaintNPuzzle) |
+| DiscoBoy | DJ Girl, Disco Boy | 1993 | [DiscoBoy](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DiscoBoy) |
+| DynamicTrial7 | Dynamic Trial 7 | 1993 | [DynamicTrial7](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DynamicTrial7) |
+| FailGate | Fail Gate | 1991 | [FailGate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FailGate) |
+| pzlestar | Puzzle Star, Sexy Boom | 1991 | [PuzzleStar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/PuzzleStar) |
+| SuperPinballAction | Super Pinball Action | 1991 | [SuperPinballAction](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperPinballAction) |
+| GalaxyGunners | Galaxy Gunners | 1990 | [GalaxyGunners](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GalaxyGunners) |
+| GunDealer | Gun Dealer | 1990 | [GunDealer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GunDealer) |
+| LadyFrog | Lady Frog, Touche Me | 1990 | [LadyFrog](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/LadyFrog) |
+| Bandit | Bandit | 1989 | [Bandit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Bandit) |
+| ChampionshipBowling | Championship Bowling | 1989 | [ChampionshipBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChampionshipBowling) |
+| DiveBomber | Kyuukoukabakugekitai - Dive Bomber Squad | 1989 | [DiveBomber](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DiveBomber) |
+| Himeshikibu | Android, Himeshikibu | 1989 | [Himeshikibu](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Himeshikibu) |
+| MetalFreezer | Metal Freezer | 1989 | [MetalFreezer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MetalFreezer) |
+| OhPaipee | Oh! Paipee | 1989 | [OhPaipee](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/OhPaipee) |
+| TriSports | Tri-Sports | 1989 | [TriSports](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriSports) |
+| msjiken | Mahjong Satsujin Jiken, Telephone Mahjong | 1988 | [MahjongSatsujinJiken](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MahjongSatsujinJiken) |
+| QuizPunch | Quiz Punch, Quiz Punch 2 | 1988 | [QuizPunch](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/QuizPunch) |
+| SuperFreeKick | Hec's Spinkick, Super Free Kick | 1988 | [SuperFreeKick](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperFreeKick) |
+| CedarMagnet | A Day In Space, War Mission | 1987 | [CedarMagnet](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CedarMagnet) |
+| TheDeep | Run Deep, The Deep | 1987 | [TheDeep](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TheDeep) |
+| Hyhoo | Hayaoshi Taisen Quiz Hyhoo, Hayaoshi Taisen Quiz Hyhoo 2 | 1987 | [Hyhoo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Hyhoo) |
+| Jongbou | Mahjong Block Jongbou, Mahjong Block Jongbou 2 | 1987 | [Jongbou](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Jongbou) |
+| RedlineRacer | Redline Racer | 1987 | [RedlineRacer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/RedlineRacer) |
+| SkyFox | Exerizer, Sky Fox | 1987 | [SkyFox](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SkyFox) |
+| TournamentArkanoid | Tournament Arkanoid | 1987 | [TournamentArkanoid](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TournamentArkanoid) |
+| UpYourAlley | Alley Master, Up Your Alley | 1987 | [UpYourAlley](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/UpYourAlley) |
+| HotSmash | Vs. Hot Smash | 1987 | [HotSmash](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/HotSmash) |
+| Darwin4078 | Darwin 4078 | 1986 | [Darwin4078](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Darwin4078) |
+| Gigas | Counter Run, Free Kick, Gigas, Gigas Mark II, Oigas, Omega, Perfect Billiard | 1986 | [Gigas](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gigas) |
+| HalleysComet | Halley's Comet '87, Halley's Comet | 1986 | [HalleysComet](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/HalleysComet) |
+| MerlinsMoneyMaze | Merlin's Money Maze | 1986 | [MerlinsMoneyMaze](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MerlinsMoneyMaze) |
+| MightyGuy | Mighty Guy | 1986 | [MightyGuy](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MightyGuy) |
+| PanicRoad | Panic Road | 1986 | [PanicRoad](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/PanicRoad) |
+| predators | The Predators | 1986 | [ThePredators](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ThePredators) |
+| Chanbara | Chanbara | 1985 | [Chanbara](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Chanbara) |
+| cntsteer | Counter Steer | 1985 | [CounterSteer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CounterSteer) |
+| FieldCombat | Field Combat | 1985 | [FieldCombat](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FieldCombat) |
+| PingPongKing | Ping-Pong King | 1985 | [PingPongKing](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/PingPongKing) |
+| Tryout | Pro Baseball Skill Tryout | 1985 | [Tryout](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Tryout) |
+| promutrv | Progressive Music Trivia, Super Trivia Master | 1985 | [ProgressiveMusicTrivia](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProgressiveMusicTrivia) |
+| SpecialForces | Special Forces - Kung Fu Commando, Special Forces II | 1985 | [SpecialForces](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpecialForces) |
+| SuperWing | Super Wing | 1985 | [SuperWing](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperWing) |
+| TankBusters | Tank Busters | 1985 | [TankBusters](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TankBusters) |
+| TriviaWhiz | Trivia Whiz, Trivia Whiz Edition 2, Trivia Whiz Edition 3 | 1985 | [TriviaWhiz](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriviaWhiz) |
+| ChineseHero | Chinese Hero, Chinese Heroe, Dynamic Ski | 1984 | [ChineseHero](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChineseHero) |
+| ddayjaleco | D-Day (Jaleco) | 1984 | [DDay](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DDay) |
+| Equites | Equites, Bull Fighter, Gekisou, The Koukou Yakyuu | 1984 | [Equites](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Equites) |
+| ParallelTurn | Parallel Turn | 1984 | [ParallelTurn](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ParallelTurn) |
+| Pinbo | Lasso, Pinbo | 1984 | [Pinbo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Pinbo) |
+| TaxiDriver | Taxi Driver | 1984 | [TaxiDriver](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TaxiDriver) |
+| Jantotsu | 4nin-uchi Mahjong Jantotsu | 1983 | [Jantotsu](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Jantotsu) |
+| CarJamboree | Car Jamboree | 1983 | [CarJamboree](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CarJamboree) |
+| CosmicChasm | Cosmic Chasm | 1983 | [CosmicChasm](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CosmicChasm) |
+| Daifugo | Daifugo | 1983 | [Daifugo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Daifugo) |
+| FlipperJack | Flipper Jack | 1983 | [FlipperJack](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FlipperJack) |
+| Joinem | Joinem, Lover Boy, Super Triv, Uncle Poo | 1983 | [Joinem](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Joinem) |
+| JoshiVolleyball | Joshi Volleyball | 1983 | [JoshiVolleyball](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JoshiVolleyball) |
+| JoyfulRoad | Joyful Road, Munch Mobile | 1983 | [JoyfulRoad](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JoyfulRoad) |
+| Popper | Popper | 1983 | [Popper](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Popper) |
+| StuntAir | Stunt Air | 1983 | [StuntAir](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StuntAir) |
+| SuperRider | Super Rider | 1983 | [SuperRider](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperRider) |
+| SwingingSingles | Swinging Singles | 1983 | [SwingingSingles](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SwingingSingles) |
+| TimeAttacker | Time Attacker | 1983 | [TimeAttacker](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TimeAttacker) |
+| TimeLimit | Progress, Time Limit | 1983 | [TimeLimit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TimeLimit) |
+| Vampire | Vampire | 1983 | [Vampire](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Vampire) |
+| catnmouse | Cat and Mouse | 1982 | [CatAndMouse](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CatAndMouse) |
+| JollyJogger | Frog & Spiders, Jolly Jogger | 1982 | [JollyJogger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JollyJogger) |
+| KoiKoi | Koi Koi, Koi Koi Part 2 | 1982 | [KoiKoi](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/KoiKoi) |
+| Looping | Looping, Sky Bumper | 1982 | [Looping](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Looping) |
+| EposTristar | Beastie Feastie, Catapult, Eeekk!, IGMO, Megadon, Revenger '84, Super Glob, The Dealer, The Glob | 1982 | [EposTristar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/EposTristar) |
+| NightMare | Night Mare | 1982 | [NightMare](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/NightMare) |
+| Quantum | Quantum | 1982 | [Quantum](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Quantum) |
+| StrikeBowling | Strike Bowling | 1982 | [StrikeBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StrikeBowling) |
+| TenSpot | Ten Spot | 1982 | [TenSpot](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TenSpot) |
+| Vega | Vega | 1982 | [Vega](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Vega) |
+| Wiping | Alone Shettle Crew, Fire Battle, Rug Rats, Wiping | 1982 | [Wiping](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Wiping) |
+| ProGolf | 18 Holes Pro Golf | 1981 | [ProGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProGolf) |
+| BlackHoleEFG | Black Hole | 1981 | [BlackHoleEFG](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlackHoleEFG) |
+| ElFinDelTiempo | El Fin Del Tiempo | 1981 | [ElFinDelTiempo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ElFinDelTiempo) |
+| Ron2 | Futari Mahjong Ron II | 1981 | [Ron2](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Ron2) |
+| Gomoku | Gomoku Narabe Renju | 1981 | [Gomoku](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gomoku) |
+| GrandChampion | Grand Champion | 1981 | [GrandChampion](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GrandChampion) |
+| ImolaGP | Imola Grand Prix | 1981 | [ImolaGP](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ImolaGP) |
+| marinedt | Marine Date | 1981 | [MarineDate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MarineDate) |
+| SpaceBugger | Space Bugger | 1981 | [SpaceBugger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceBugger) |
+| SuperTank | Super Tank | 1981 | [SuperTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperTank) |
+| TunnelHunt | Tunnel Hunt | 1981 | [TunnelHunt](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TunnelHunt) |
+| WarpWarp | Gee Bee, Bomb Bee, Cutie Q, SOS, Navarone, Kaitei Takara Sagashi, Warp & Warp | 1978 to 1981 | [WarpWarp](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/WarpWarp) |
+| AlienInvaders | Alien Invaders | 1980 | [AlienInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AlienInvaders) |
+| AstroFighter | Asterion, Astro Battle, Astro Combat, Astro Fighter, Astro Fire, Saturn - Space Fighter 3D, Space Fighter Mark II, Star Fighter, Super Star Battle, Tomahawk 777 | 1980 | [AstroFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroFighter) |
+| AttackUFO | Attack UFO | 1980 | [AttackUFO](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AttackUFO) |
+| FutureFlash | Future Flash, Laser Base | 1980 | [FutureFlash](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FutureFlash) |
+| MadAlien | Mad Alien | 1980 | [MadAlien](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MadAlien) |
+| Quasar | Quasar | 1980 | [Quasar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Quasar) |
+| R2DTank | R2D Tank | 1980 | [R2DTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/R2DTank) |
+| SpaceForce | Meteoroids, Meteors, Space Force | 1980 | [SpaceForce](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceForce) |
+| BeamInvader | Beam Invader, CTA Invader, Dora-chan, Pacom Invader, World Invader | 1979 | [BeamInvader](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BeamInvader) |
+| Dai3Wakusei | Dai 3 Wakusei, Runaway, Warp-1 | 1979 | [Dai3Wakusei](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Dai3Wakusei) |
+| FastInvaders | Fast Invaders | 1979 | [FastInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FastInvaders) |
+| FieldGoal | Field Goal | 1979 | [FieldGoal](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FieldGoal) |
+| zaccariagalaxia | Astro Wars, Galaxia | 1979 | [Galaxia](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Galaxia) |
+| MonkeyMagic | Monkey Magic | 1979 | [MonkeyMagic](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MonkeyMagic) |
+| RotaryFighter | Rotary Fighter, Space Stranger 2, Space Stranger | 1979 | [RotaryFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/RotaryFighter) |
+| SafariRally | Safari Rally | 1979 | [SafariRally](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SafariRally) |
+| SpaceGuerrilla | Space Guerrilla | 1979 | [SpaceGuerrilla](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceGuerrilla) |
+| SuperSpeedRace | Super Speed Race | 1979 | [SuperSpeedRace](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperSpeedRace) |
+| VideoPinball | Solar War, Video Pinball | 1979 | [VideoPinball](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/VideoPinball) |
+| 3DBowling | 3-D Bowling | 1978 | [3DBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/3DBowling) |
+| BlockFever | Block Fever | 1978 | [BlockFever](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockFever) |
+| BlockChallenger | G.T. Block Challenger, TV Game 8080 | 1978 | [BlockChallenger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockChallenger) |
+| MiconKit | Micon-Kit Part II, Space Micon Kit | 1978 | [MiconKit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiconKit) |
+| MiniGolf | Mini Golf | 1978 | [MiniGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiniGolf) |
+| Indy800 | Indy 800 | 1975 | [Indy800](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Indy800) |
+| galgame | Galaxy Game | 1971 | [GalaxyGame](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GalaxyGame) |
 
 Known issues are on each core's source page.
 
