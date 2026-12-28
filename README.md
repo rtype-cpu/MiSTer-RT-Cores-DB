@@ -100,6 +100,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | ElFinDelTiempo | El Fin Del Tiempo | [ElFinDelTiempo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ElFinDelTiempo) |
 | SpaceBugger | Space Bugger | [SpaceBugger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceBugger) |
 | AstroFighter | Asterion, Astro Battle, Astro Combat, Astro Fighter, Astro Fire, Saturn - Space Fighter 3D, Space Fighter Mark II, Star Fighter, Super Star Battle, Tomahawk 777 | [AstroFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroFighter) |
+| FutureFlash | Future Flash, Laser Base | [FutureFlash](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FutureFlash) |
 | Quasar | Quasar | [Quasar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Quasar) |
 | SpaceForce | Meteoroids, Meteors, Space Force | [SpaceForce](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceForce) |
 | MadAlien | Mad Alien | [MadAlien](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MadAlien) |

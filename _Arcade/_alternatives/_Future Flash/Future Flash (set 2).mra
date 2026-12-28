@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Future Flash (set 2)</name>
+	<region></region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<year>1980</year>
+	<manufacturer>Hoei</manufacturer>
+	<category>Shooter</category>
+
+	<setname>futflasha</setname>
+	<parent>futflash</parent>
+	<mameversion>0276</mameversion>
+	<rbf>FutureFlash</rbf>
+
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<special_controls>trackball</special_controls>
+	<num_buttons>1</num_buttons>
+
+	<buttons names="Fire,Start 1P,Start 2P,Coin 1,Coin 2,Service Coin,Pause" default="A,Start,B,Select,X,Y,L" count="7"/>
+
+	<switches page_id="1" page_name="Switches" default="F6">
+		<dip bits="0"   name="Cabinet"     ids="Upright,Cocktail"/>
+		<dip bits="1"   name="Difficulty"  ids="Difficult,Easy"/>
+		<dip bits="2"   name="Bonus Life"  ids="30000,10000"/>
+		<dip bits="3"   name="Demo Sounds" ids="On,Off"/>
+		<dip bits="4,5" name="Coin 2"      ids="Free Play,3 Coins/1 Play,2 Coins/1 Play,1 Coin/1 Play"/>
+		<dip bits="6,7" name="Coin 1"      ids="1 Coin/6 Plays,1 Coin/3 Plays,1 Coin/2 Plays,1 Coin/1 Play"/>
+	</switches>
+
+	<rom index="0" zip="futflasha.zip|futflash.zip" md5="826f0e0f71fd1a3b94c9495caddd7e6f">
+		<part name="1.a8" crc="c41fcd92"/>
+		<part name="2.a9" crc="4375ecb4"/>
+		<part name="3.a10" crc="da415ea9"/>
+		<part name="4.a11" crc="16c8fd53"/>
+		<part name="5.a12" crc="6459073e"/>
+		<part name="6.b8" crc="ddf623ee"/>
+		<part name="7.b9" crc="9d2148d7"/>
+		<part name="8.b10" crc="a539dd18"/>
+	</rom>
+</misterromdescription>

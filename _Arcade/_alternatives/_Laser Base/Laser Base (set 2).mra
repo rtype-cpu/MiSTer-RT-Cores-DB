@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Laser Base (set 2)</name>
+	<region></region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<year>1981</year>
+	<manufacturer>Hoei (Amstar license)</manufacturer>
+	<category>Shooter</category>
+
+	<setname>laserbasa</setname>
+	<parent>futflash</parent>
+	<mameversion>0276</mameversion>
+	<rbf>FutureFlash</rbf>
+
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<special_controls>trackball</special_controls>
+	<num_buttons>1</num_buttons>
+
+	<buttons names="Fire,Start 1P,Start 2P,Coin 1,Coin 2,Service Coin,Pause" default="A,Start,B,Select,X,Y,L" count="7"/>
+
+	<switches page_id="1" page_name="Switches" default="F6">
+		<dip bits="0"   name="Cabinet"     ids="Upright,Cocktail"/>
+		<dip bits="1"   name="Difficulty"  ids="Difficult,Easy"/>
+		<dip bits="2"   name="Bonus Life"  ids="30000,10000"/>
+		<dip bits="3"   name="Demo Sounds" ids="On,Off"/>
+		<dip bits="4,5" name="Coin 2"      ids="Free Play,3 Coins/1 Play,2 Coins/1 Play,1 Coin/1 Play"/>
+		<dip bits="6,7" name="Coin 1"      ids="1 Coin/6 Plays,1 Coin/3 Plays,1 Coin/2 Plays,1 Coin/1 Play"/>
+	</switches>
+
+	<rom index="0" zip="laserbasa.zip|futflash.zip" md5="89191e687b81c779bc1dfc7783aade1a">
+		<part name="2732.u1" crc="f3ab00dc"/>
+		<part name="2732.u2" crc="0ba2236c"/>
+		<part name="mb8532.u3" crc="c58a7745"/>
+		<part name="mbm2732.u4" crc="00f9d909"/>
+		<part name="2732.u5" crc="6459073e"/>
+		<part name="2732.u6" crc="a2dc1e7e"/>
+		<part name="2732.u7" crc="9d2148d7"/>
+		<part name="mb8516.u8" crc="623f558f"/>
+	</rom>
+</misterromdescription>
