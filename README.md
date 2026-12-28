@@ -88,6 +88,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | JollyJogger | Frog & Spiders, Jolly Jogger | [JollyJogger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JollyJogger) |
 | KoiKoi | Koi Koi, Koi Koi Part 2 | [KoiKoi](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/KoiKoi) |
 | EposTristar | Beastie Feastie, Catapult, Eeekk!, IGMO, Megadon, Revenger '84, Super Glob, The Dealer, The Glob | [EposTristar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/EposTristar) |
+| GrandChampion | Grand Champion | [GrandChampion](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GrandChampion) |
 | marinedt | Marine Date | [MarineDate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MarineDate) |
 | TunnelHunt | Tunnel Hunt | [TunnelHunt](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TunnelHunt) |
 | WarpWarp | Gee Bee, Bomb Bee, Cutie Q, SOS, Navarone, Kaitei Takara Sagashi, Warp & Warp | [WarpWarp](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/WarpWarp) |

@@ -1,0 +1,52 @@
+<misterromdescription>
+	<name>Grand Champion (set 3)</name>
+	<setname>grchampb</setname>
+	<parent>grchamp</parent>
+	<mameversion>0289</mameversion>
+	<rbf>grandchampion</rbf>
+	<year>1981</year>
+	<manufacturer>Taito</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>1</players>
+	<joystick>wheel, pedal</joystick>
+	<buttons names="Gas,Shift,Coin,Coin B,Service,Pause" default="A,B,Select,R,X,L"></buttons>
+
+	<switches default="00,55" base="0">
+		<dip bits="0,3" name="Coin A" ids="1 Coin/1 Play,1 Coin/2 Plays,1 Coin/3 Plays,1 Coin/4 Plays,1 Coin/5 Plays,1 Coin/6 Plays,1 Coin/7 Plays,1 Coin/8 Plays,2 Coins/1 Play,3 Coins/1 Play,4 Coins/1 Play,5 Coins/1 Play,6 Coins/1 Play,7 Coins/1 Play,8 Coins/1 Play,9 Coins/1 Play"/>
+		<dip bits="4,7" name="Coin B" ids="1 Coin/1 Play,1 Coin/2 Plays,1 Coin/3 Plays,1 Coin/4 Plays,1 Coin/5 Plays,1 Coin/6 Plays,1 Coin/7 Plays,1 Coin/8 Plays,2 Coins/1 Play,3 Coins/1 Play,4 Coins/1 Play,5 Coins/1 Play,6 Coins/1 Play,7 Coins/1 Play,8 Coins/1 Play,9 Coins/1 Play"/>
+		<dip bits="8,9" name="Extra Race" ids="4th,5th,6th,7th"/>
+		<dip bits="10" name="Coin B (leave Off)" ids="On,Off"/>
+		<dip bits="11" name="RAM Test" ids="Off,On"/>
+		<dip bits="12" name="Coin System" ids="1 Way,2 Way"/>
+		<dip bits="13" name="Display 1981" ids="Yes,No"/>
+		<dip bits="14" name="Score on Screen" ids="Off,On"/>
+		<dip bits="15" name="No Crashes (not in manual)" ids="Off,On"/>
+	</switches>
+
+	<rom index="0" zip="grchampb.zip|grchamp.zip" md5="none">
+		<part name="gg01-a" crc="9a815139"/>
+		<part name="gg02-a" crc="e35ac684"/>
+		<part name="gg03" crc="feb0ad96"/>
+		<part name="gg04" crc="afabfe96"/>
+		<part name="gm09" crc="d57bd109"/>
+		<part name="gm10" crc="41ba07f1"/>
+		<part name="gr16" crc="885d708e"/>
+		<part name="gr15" crc="a822430b"/>
+		<part name="gm07" crc="65dcc572"/>
+		<part name="gm08" crc="224d880c"/>
+		<part name="gm02" crc="5911948d"/>
+		<part name="gm01" crc="846f8e89"/>
+		<part name="gr20" crc="88ba2c03"/>
+		<part name="gr19" crc="ff34b444"/>
+		<part name="gr21" crc="2f77a9f3"/>
+		<part name="gr22" crc="31bb5fc7"/>
+		<part name="gr13" crc="d5e19ebd"/>
+		<part name="gr14" crc="d129b8e4"/>
+		<part name="gr10" crc="b1f0a873"/>
+		<part name="gr12" crc="f3bc599e"/>
+		<part name="gr11" crc="54eb3ec9"/>
+		<part name="gr23.bpr" crc="41c6c48d"/>
+		<part name="gr09.bpr" crc="260fb2b9"/>
+	</rom>
+</misterromdescription>
