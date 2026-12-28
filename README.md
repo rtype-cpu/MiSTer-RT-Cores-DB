@@ -146,4 +146,4 @@ The games are in the Arcade menu. ROMs are not included: each `.mra` file names 
 
 ## Licences
 
-The cores are under the GNU General Public License, version 3 or later. Each source folder has the licence and names the parts written by others. The database workflow is from [DB-Template_MiSTer](https://github.com/theypsilon/DB-Template_MiSTer) (MIT, see `LICENSE`).
+The cores are under the GNU General Public License, version 3 or later. Each source folder has the licence and names the parts written by others. The licence texts of those parts, which also belong to the builds here, are in [LICENCES.md](https://github.com/rtype-cpu/MiSTer-RT-Cores/blob/main/LICENCES.md). The database workflow is from [DB-Template_MiSTer](https://github.com/theypsilon/DB-Template_MiSTer) (MIT, see `LICENSE`).
