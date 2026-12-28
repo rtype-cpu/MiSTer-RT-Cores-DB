@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Pinbo (bootleg)</name>
+	<setname>pinbos</setname>
+	<mameversion>0276</mameversion>
+	<rbf>pinbo</rbf>
+	<year>1985</year>
+	<manufacturer>bootleg (Strike)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<special_controls></special_controls>
+	<num_buttons>2</num_buttons>
+	<buttons names="Left Flipper / Launch,Right Flipper,Start 1P,Coin,Start 2P,Coin 2,Pause" default="A,B,Start,Select,R,L,X"></buttons>
+
+	<switches default="01,0A" base="0">
+		<dip bits="0" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="1,3" name="Coin 1" ids="1 Coin/1 Credit,2 Coins/1 Credit,1 Coin/3 Credits,1 Coin/1 Credit,1 Coin/2 Credits,1 Coin/1 Credit,1 Coin/6 Credits,1 Coin/1 Credit"/>
+		<dip bits="4,5" name="Lives" ids="1,2,3,99 (Cheat)"/>
+		<dip bits="6" name="Coin 2" ids="1 Coin/1 Credit,2 Coins/1 Credit"/>
+		<dip bits="8" name="Bonus Life" ids="500000 and 1000000,None"/>
+		<dip bits="9" name="Controls" ids="Reversed,Normal"/>
+		<dip bits="11" name="Demo Sounds" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="pinbos.zip|pinboa.zip|pinbo.zip" md5="none">
+		<part name="b4.bin" crc="d9452d4f"/>
+		<part name="b5.bin" crc="f80b204c"/>
+		<part name="b6.bin" crc="ae967d83"/>
+		<part name="b7.bin" crc="7a584b4e"/>
+		<part name="b8.bin" crc="32d1df14"/>
+		<part repeat="0x6000">00</part>
+		<part name="rom6.a1" crc="74fe8e98"/>
+		<part name="rom8.c1" crc="5a800fe7"/>
+		<part name="rom7.d1" crc="327a3c21"/>
+		<part name="red.l10" crc="e6c9ba52"/>
+		<part name="green.k10" crc="1bf2d335"/>
+		<part name="blue.n10" crc="e41250ad"/>
+	</rom>
+</misterromdescription>

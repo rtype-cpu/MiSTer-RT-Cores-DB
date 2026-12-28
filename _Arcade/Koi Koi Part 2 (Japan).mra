@@ -1,0 +1,41 @@
+<misterromdescription>
+	<name>Koi Koi Part 2 (Japan)</name>
+	<region>Japan</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>koikoip2</setname>
+	<parent>koikoi</parent>
+	<rbf>KoiKoi</rbf>
+	<mameversion>0289</mameversion>
+	<year>1982</year>
+	<manufacturer>Kiwako</manufacturer>
+	<category>Hanafuda</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (simultaneous)</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls>hanafuda panel</special_controls>
+	<num_buttons>4</num_buttons>
+	<buttons names="Play Card,Draw,Yes (Suru),No (Shinai),-,-,-,Start 1P,Coin,Start 2P,-,-,-,-,-,-,-,Pause" default="A,B,X,Y,Start,Select,R,L"/>
+	<switches default="05">
+		<dip name="Time, 1 Player" bits="0,1" ids="50,70,90,110"/>
+		<dip name="Time, 2 Players" bits="2,3" ids="120,150,180,210"/>
+		<dip name="Coinage" bits="4" ids="1 Coin/1 Credit,1 Coin/2 Credits"/>
+		<dip name="Unused" bits="5" ids="Off,On"/>
+		<dip name="Flip Screen" bits="6" ids="Off,On"/>
+		<dip name="Service Mode" bits="7" ids="Off,On"/>
+	</switches>
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="koikoip2.zip|koikoi.zip" md5="8d8c461376a737e17b670b73169c189a">
+		<part name="ic56" crc="bdc68f9d"/>
+		<part name="ic55" crc="fe09248a"/>
+		<part name="ic54" crc="925fc57c"/>
+		<part name="ic33" crc="9e4d563b"/>
+		<part name="ic26" crc="79cb1e93"/>
+		<part name="ic18" crc="c209362d"/>
+		<part name="prom.ic23" crc="f1d169a6"/>
+	</rom>
+</misterromdescription>

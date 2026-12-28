@@ -1,0 +1,44 @@
+<misterromdescription>
+	<name>18 Holes Pro Golf (set 2)</name>
+	<setname>progolfa</setname>
+	<parent>progolf</parent>
+	<mameversion>0289</mameversion>
+	<rbf>progolf</rbf>
+	<year>1981</year>
+	<manufacturer>Data East Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Shot,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,Start,R,Select,Y,L,X"></buttons>
+
+	<switches default="10,00" base="0">
+		<dip bits="2,3" name="Coin A" ids="1c/1cr,1c/2cr,1c/3cr or 6cr,2c/1cr"/>
+		<dip bits="0,1" name="Coin B" ids="1c/1cr,1c/2cr,1c/3cr or 6cr,2c/1cr"/>
+		<dip bits="14" name="Third Coinage" ids="1c/3cr,1c/6cr"/>
+		<dip bits="13" name="Coins 1c/3cr and 1c/8cr" ids="Off,On"/>
+		<dip bits="4" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="8" name="Lives" ids="1,2"/>
+		<dip bits="9,10" name="Bonus Life" ids="10000,30000,50000,None"/>
+		<dip bits="11" name="Difficulty" ids="Easy,Hard"/>
+		<dip bits="12" name="Display Strength and Position" ids="Yes,No"/>
+		<dip bits="7" name="Service Mode" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="progolfa.zip|progolf.zip" md5="none">
+		<part name="g4-m.a3" crc="015a08d9"/>
+		<part name="g3-m.a4" crc="c1339da5"/>
+		<part name="g2-m.a6" crc="fafec36e"/>
+		<part name="g1-m.8a" crc="749032eb"/>
+		<part name="g0-m.a9" crc="a03c533f"/>
+		<part name="g6-m.1b" crc="0c6fadf5"/>
+		<part name="g7-m.7a" crc="16b42975"/>
+		<part name="g8-m.9a" crc="cf3f35da"/>
+		<part name="g9-m.10a" crc="7712e248"/>
+		<part name="gcm.a14" crc="8259e7db"/>
+		<part name="gbm.k4" crc="1ea3319f"/>
+		<part name="gam.k11" crc="b9665de3"/>
+	</rom>
+</misterromdescription>

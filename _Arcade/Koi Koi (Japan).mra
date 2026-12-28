@@ -1,0 +1,40 @@
+<misterromdescription>
+	<name>Koi Koi (Japan)</name>
+	<region>Japan</region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version></version>
+	<alternative></alternative>
+	<setname>koikoi</setname>
+	<parent>koikoi</parent>
+	<rbf>KoiKoi</rbf>
+	<mameversion>0289</mameversion>
+	<year>1982</year>
+	<manufacturer>Chubukiko / Best Data System</manufacturer>
+	<category>Hanafuda</category>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>1</players>
+	<joystick>4-way</joystick>
+	<special_controls>hanafuda panel</special_controls>
+	<num_buttons>5</num_buttons>
+	<buttons names="Play Card,Draw,Koi,Take Score,Double Up,Small,Big,Start / Deal,Coin 1,Bet,Coin 2,Coin 3,Change Side,Credit Out,Books,Key Test,Memory Test,Pause" default="A,B,X,Y,L,-,-,Start,Select,R"/>
+	<switches default="10">
+		<dip name="Credits per Coin" bits="0,2" ids="1,2,3,4,5,6,8,10"/>
+		<dip name="Flip Screen" bits="3" ids="Off,On"/>
+		<dip name="Payout Rate" bits="4,6" ids="Free,90,80,70,60,50,40,30"/>
+		<dip name="Difficulty" bits="7" ids="Normal,Hard"/>
+	</switches>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="koikoi.zip" md5="b75b7bbc8528e33a64a4ed1bf838a9e6">
+		<part name="ic56" crc="52cad277"/>
+		<part name="ic55" crc="d171dd19"/>
+		<part name="ic54" crc="b2b90632"/>
+		<part name="ka.ic33" crc="181fb265"/>
+		<part name="kb.ic26" crc="6b416ee1"/>
+		<part name="kc.ic18" crc="016d9b11"/>
+		<part name="prom.ic23" crc="de68cb19"/>
+	</rom>
+	<nvram index="4" size="1024"/>
+</misterromdescription>

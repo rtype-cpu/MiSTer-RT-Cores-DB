@@ -57,6 +57,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | TriviaWhiz | Trivia Whiz, Trivia Whiz Edition 2, Trivia Whiz Edition 3 | [TriviaWhiz](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriviaWhiz) |
 | promutrv | Progressive Music Trivia, Super Trivia Master | [ProgressiveMusicTrivia](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProgressiveMusicTrivia) |
 | Equites | Equites, Bull Fighter, Gekisou, The Koukou Yakyuu | [Equites](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Equites) |
+| Pinbo | Lasso, Pinbo | [Pinbo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Pinbo) |
 | TaxiDriver | Taxi Driver | [TaxiDriver](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TaxiDriver) |
 | ChineseHero | Chinese Hero, Chinese Heroe, Dynamic Ski | [ChineseHero](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChineseHero) |
 | ddayjaleco | D-Day (Jaleco) | [DDay](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DDay) |
@@ -85,12 +86,14 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | StrikeBowling | Strike Bowling | [StrikeBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StrikeBowling) |
 | NightMare | Night Mare | [NightMare](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/NightMare) |
 | JollyJogger | Frog & Spiders, Jolly Jogger | [JollyJogger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JollyJogger) |
+| KoiKoi | Koi Koi, Koi Koi Part 2 | [KoiKoi](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/KoiKoi) |
 | EposTristar | Beastie Feastie, Catapult, Eeekk!, IGMO, Megadon, Revenger '84, Super Glob, The Dealer, The Glob | [EposTristar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/EposTristar) |
 | marinedt | Marine Date | [MarineDate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MarineDate) |
 | TunnelHunt | Tunnel Hunt | [TunnelHunt](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TunnelHunt) |
 | WarpWarp | Gee Bee, Bomb Bee, Cutie Q, SOS, Navarone, Kaitei Takara Sagashi, Warp & Warp | [WarpWarp](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/WarpWarp) |
 | ImolaGP | Imola Grand Prix | [ImolaGP](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ImolaGP) |
 | SuperTank | Super Tank | [SuperTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperTank) |
+| ProGolf | 18 Holes Pro Golf | [ProGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProGolf) |
 | Ron2 | Futari Mahjong Ron II | [Ron2](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Ron2) |
 | Gomoku | Gomoku Narabe Renju | [Gomoku](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gomoku) |
 | BlackHoleEFG | Black Hole | [BlackHoleEFG](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlackHoleEFG) |
@@ -108,6 +111,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | MonkeyMagic | Monkey Magic | [MonkeyMagic](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MonkeyMagic) |
 | SpaceGuerrilla | Space Guerrilla | [SpaceGuerrilla](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceGuerrilla) |
 | BeamInvader | Beam Invader, CTA Invader, Dora-chan, Pacom Invader, World Invader | [BeamInvader](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BeamInvader) |
+| FieldGoal | Field Goal | [FieldGoal](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FieldGoal) |
 | SafariRally | Safari Rally | [SafariRally](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SafariRally) |
 | FastInvaders | Fast Invaders | [FastInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FastInvaders) |
 | zaccariagalaxia | Astro Wars, Galaxia | [Galaxia](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Galaxia) |

@@ -1,0 +1,39 @@
+<misterromdescription>
+	<name>Field Goal (Set 2)</name>
+	<setname>fgoala</setname>
+	<rbf>fieldgoal</rbf>
+	<mameversion>0276</mameversion>
+	<year>1979</year>
+	<manufacturer>Taito</manufacturer>
+	<category>Breakout / Sports</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<special_controls>paddle, spinner</special_controls>
+	<num_buttons>0</num_buttons>
+	<buttons names="Start 1P,Start 2P,Coin,Tilt,Pause" default="Start,X,Select,Y,L"/>
+	<switches default="5D,31">
+		<dip name="Extra Credit Score" bits="0,2" ids="9000,17000,28000,39000,50000,65000,79000,93000"/>
+		<dip name="Options" bits="3,4" ids="Clear All Helmets,No Extra Ball,No Extra Credit,Default"/>
+		<dip name="Balls" bits="5" ids="3,5"/>
+		<dip name="Show Coin Setting" bits="6" ids="Off,On"/>
+		<dip name="Unknown" bits="8" ids="On,Off"/>
+		<dip name="Language" bits="12" ids="Japanese,English"/>
+		<dip name="Coinage" bits="13" ids="1 Coin 2 Plays,1 Coin 1 Play"/>
+		<dip name="Cabinet" bits="14" ids="Upright,Table"/>
+	</switches>
+	<rom index="0" zip="fgoala.zip|fgoal.zip" md5="none">
+		<part name="mf04.m28" crc="acba21bc"/>
+		<part name="mf03.m31" crc="4ce7462d"/>
+		<part name="mf02.m38" crc="5cd889b9"/>
+		<part name="mf01.m46" crc="9b9f5faa"/>
+		<part name="mf05.m22" crc="58082b8b"/>
+		<part name="tf05.m11" crc="925b78ab"/>
+		<part name="tf06.m4" crc="3d2f007b"/>
+		<part name="tf07.m12" crc="0b1d01c4"/>
+		<part name="tf08.m5" crc="5cbc7dfd"/>
+		<part name="tf09.m13" crc="b0fc4b80"/>
+		<part name="tf10.m6" crc="7b30b15d"/>
+	</rom>
+</misterromdescription>
