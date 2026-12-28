@@ -14,6 +14,21 @@ jobs:
 
     steps:
     - name: Build Custom Database for MiSTer Downloader
-      run: set -o pipefail && curl --fail --location https://raw.githubusercontent.com/theypsilon/Downloader_DB-Template_MiSTer/main/.github/build_db.py | python3 -
+      # GitHub's file server sometimes answers 503 for a moment, so a failed build is tried again.
+      # Every try starts in an empty folder. If all tries fail, the run fails.
+      run: |
+        script="$RUNNER_TEMP/build_db.py"
+        for pause in 30 60 120 0; do
+          find "$GITHUB_WORKSPACE" -mindepth 1 -delete
+          if curl --fail --location --output "$script" https://raw.githubusercontent.com/theypsilon/Downloader_DB-Template_MiSTer/main/.github/build_db.py && python3 "$script"; then
+            exit 0
+          fi
+          if [ "$pause" -gt 0 ]; then
+            echo "The build failed, next try in $pause seconds."
+            sleep "$pause"
+          fi
+        done
+        echo "::error::The build failed 4 times."
+        exit 1
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
