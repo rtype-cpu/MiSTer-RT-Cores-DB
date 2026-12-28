@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>TV Game 8080</name>
+	<setname>tvgm8080</setname>
+	<rbf>BlockChallenger</rbf>
+	<mameversion>0276</mameversion>
+	<year>1978</year>
+	<manufacturer>bootleg?</manufacturer>
+	<category>Ball and Paddle</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<num_buttons>1</num_buttons>
+	<region>Japan</region>
+	<!-- MAME 0.276 marks this game as not working. The real sounds are unknown. -->
+	<switches default="FD,FE" base="0" page_id="1" page_name="Switches">
+		<dip name="Balls" bits="0,1" ids="3,5,7,9"/>
+		<dip name="Replay Score Gives" bits="2" ids="Counter Pulse,Credit"/>
+		<dip name="Coinage" bits="3" ids="1C 2P,1C 1P"/>
+		<dip name="Replay Score" bits="4,5" ids="700,600,500,400"/>
+		<dip name="Second Replay Score" bits="6,7" ids="1919,1440,960,Off"/>
+		<dip name="Obstacles" bits="8" ids="On,Off"/>
+		<dip name="Barriers" bits="9" ids="Always,With Obstacles"/>
+		<dip name="Oil" bits="10" ids="Always,With Obstacles"/>
+		<dip name="Ball Speed" bits="11" ids="Normal,Fast"/>
+		<dip name="Cabinet" bits="14" ids="Cocktail,Upright"/>
+	</switches>
+	<rom index="0" zip="tvgm8080.zip|blockch.zip" md5="none">
+		<part name="1" crc="1665afec"/>
+		<part name="2" crc="86314a5e"/>
+		<part name="3" crc="7c8d1319"/>
+		<part name="4" crc="bf3423a8"/>
+	</rom>
+	<buttons names="Serve,Start 1P,Start 2P,Coin,Pause" default="A,Start,X,Select,L"/>
+</misterromdescription>

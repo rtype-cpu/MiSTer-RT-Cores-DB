@@ -93,6 +93,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | SuperTank | Super Tank | [SuperTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperTank) |
 | Ron2 | Futari Mahjong Ron II | [Ron2](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Ron2) |
 | Gomoku | Gomoku Narabe Renju | [Gomoku](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gomoku) |
+| BlackHoleEFG | Black Hole | [BlackHoleEFG](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlackHoleEFG) |
 | ElFinDelTiempo | El Fin Del Tiempo | [ElFinDelTiempo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ElFinDelTiempo) |
 | SpaceBugger | Space Bugger | [SpaceBugger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceBugger) |
 | AstroFighter | Asterion, Astro Battle, Astro Combat, Astro Fighter, Astro Fire, Saturn - Space Fighter 3D, Space Fighter Mark II, Star Fighter, Super Star Battle, Tomahawk 777 | [AstroFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroFighter) |
@@ -114,7 +115,9 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | RotaryFighter | Rotary Fighter, Space Stranger 2, Space Stranger | [RotaryFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/RotaryFighter) |
 | MiniGolf | Mini Golf | [MiniGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiniGolf) |
 | BlockFever | Block Fever | [BlockFever](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockFever) |
+| MiconKit | Micon-Kit Part II, Space Micon Kit | [MiconKit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiconKit) |
 | 3DBowling | 3-D Bowling | [3DBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/3DBowling) |
+| BlockChallenger | G.T. Block Challenger, TV Game 8080 | [BlockChallenger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockChallenger) |
 | Indy800 | Indy 800 | [Indy800](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Indy800) |
 | galgame | Galaxy Game | [GalaxyGame](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GalaxyGame) |
 

@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Black Hole (EFG Sanremo)</name>
+	<setname>blackhol</setname>
+	<rbf>BlackHoleEFG</rbf>
+	<mameversion>0276</mameversion>
+	<year>1981</year>
+	<manufacturer>EFG Sanremo</manufacturer>
+	<category>Platform</category>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<rotation>vertical (ccw)</rotation>
+	<region>Italy</region>
+	<!-- MAME 0.276 marks this game as not working. This core has no sound. -->
+	<switches default="52" base="0" page_id="1" page_name="Switches">
+		<dip name="Lives" bits="0,1" ids="1,2,3,4"/>
+		<dip name="Oxygen" bits="2" ids="Slow,Fast"/>
+		<dip name="Bonus Life at 5000" bits="3" ids="Off,On"/>
+		<dip name="Coin 1 / Coin 2" bits="4,6" ids="1C 1P / 1C 2P,2C 1P* / 1C 1P,1C 1P / 1C 6P,2C 1P* / 1C 3P,1C 2P / 1C 2P,1C 1P / 1C 1P,1C 2P / 1C 6P,1C 1P / 1C 3P"/>
+		<dip name="Not used" bits="7" ids="Off,On"/>
+	</switches>
+	<rom index="0" zip="blackhol.zip" md5="none">
+		<part name="1.1" crc="2a3d9d68"/>
+		<part name="2.2" crc="8c680f5b"/>
+		<part name="3.3" crc="57d9f35e"/>
+		<part name="4.4" crc="0c9a1ec7"/>
+		<part name="5.5" crc="b4bfe5ce"/>
+		<part name="6.6" crc="14c185ea"/>
+		<part name="9" crc="bc38b467"/>
+		<part name="10" crc="3374c6b2"/>
+		<part name="11" crc="354fd3d2"/>
+	</rom>
+	<buttons names="Dig,Fill,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,X,Select,R,L"/>
+</misterromdescription>

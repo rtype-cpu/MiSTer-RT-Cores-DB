@@ -1,0 +1,28 @@
+<misterromdescription>
+	<name>Micon-Kit Part II</name>
+	<setname>micon2</setname>
+	<rbf>MiconKit</rbf>
+	<mameversion>0276</mameversion>
+	<year>1978</year>
+	<manufacturer>SNK</manufacturer>
+	<category>Ball &amp; Paddle</category>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<rotation>vertical (cw)</rotation>
+	<region>Japan</region>
+	<switches default="D4" base="0" page_id="1" page_name="Switches">
+		<dip name="Replay" bits="4,5" ids="None,400,500,600"/>
+		<dip name="Coinage" bits="6" ids="1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip name="Lives" bits="7" ids="3,5"/>
+		<dip name="2P Start" bits="2" ids="At 2 credits (Cocktail),Start 2P button"/>
+	</switches>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="micon2.zip" md5="none">
+		<part name="ufo_no_0" crc="3eb5a299"/>
+		<part name="ufo_no_1" crc="e796338e"/>
+		<part name="ufo_no_2" crc="bf246cd7"/>
+		<part name="ufo_no_3" crc="0e93b4f0"/>
+		<part repeat="4096">FF</part>
+	</rom>
+	<buttons names="Serve,Start 1P,Start 2P,Coin,Pause" default="A,Start,X,Select,L"/>
+</misterromdescription>

@@ -1,0 +1,29 @@
+<misterromdescription>
+	<name>Space Micon Kit</name>
+	<setname>smiconk</setname>
+	<rbf>MiconKit</rbf>
+	<mameversion>0276</mameversion>
+	<year>1978</year>
+	<manufacturer>SNK</manufacturer>
+	<category>Ball &amp; Paddle</category>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<rotation>vertical (cw)</rotation>
+	<region>Japan</region>
+	<switches default="D4" base="0" page_id="1" page_name="Switches">
+		<dip name="Replay" bits="4,5" ids="None,800,1200,1600"/>
+		<dip name="Coinage" bits="6" ids="1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip name="Lives" bits="7" ids="3,5"/>
+		<dip name="2P Start" bits="2" ids="At 2 credits (Cocktail),Start 2P button"/>
+	</switches>
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="smiconk.zip" md5="none">
+		<part name="1.1a" crc="927dfbb8"/>
+		<part name="2.1b" crc="1d0f1474"/>
+		<part name="3.1c" crc="b89cb388"/>
+		<part name="4.1d" crc="a5897e6e"/>
+		<part name="5.1e" crc="98db7810"/>
+		<part repeat="3072">FF</part>
+	</rom>
+	<buttons names="Serve,Start 1P,Start 2P,Coin,Pause" default="A,Start,X,Select,L"/>
+</misterromdescription>

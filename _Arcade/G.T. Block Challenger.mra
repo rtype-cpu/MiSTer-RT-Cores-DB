@@ -1,0 +1,37 @@
+<misterromdescription>
+	<name>G.T. Block Challenger</name>
+	<setname>blockch</setname>
+	<rbf>BlockChallenger</rbf>
+	<mameversion>0276</mameversion>
+	<year>1978</year>
+	<manufacturer>Sun Electronics / Gifu Tokki</manufacturer>
+	<category>Ball and Paddle</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>paddle</joystick>
+	<num_buttons>1</num_buttons>
+	<region>Japan</region>
+	<!-- MAME 0.276 marks this game as not working. The real sounds are unknown. -->
+	<switches default="FD,FE" base="0" page_id="1" page_name="Switches">
+		<dip name="Balls" bits="0,1" ids="3,5,7,9"/>
+		<dip name="Replay Score Gives" bits="2" ids="Counter Pulse,Credit"/>
+		<dip name="Coinage" bits="3" ids="1C 2P,1C 1P"/>
+		<dip name="Replay Score" bits="4,5" ids="699,599,499,399"/>
+		<dip name="Second Replay Score" bits="6,7" ids="1919,1440,960,Off"/>
+		<dip name="Obstacles" bits="8" ids="On,Off"/>
+		<dip name="Barriers" bits="9" ids="Always,With Obstacles"/>
+		<dip name="Oil" bits="10" ids="Never,With Obstacles"/>
+		<dip name="Ball Speed" bits="11,12" ids="Fast,Fastest,Slow,Normal"/>
+		<dip name="Paddles" bits="13" ids="2,1"/>
+		<dip name="Cabinet" bits="14" ids="Cocktail,Upright"/>
+	</switches>
+	<rom index="0" zip="blockch.zip" md5="none">
+		<part name="1.62" crc="94edc2dc"/>
+		<part name="2.61" crc="e29d4d60"/>
+		<part name="3.60" crc="9b15f0fc"/>
+		<part name="4.59" crc="edf84910"/>
+	</rom>
+	<buttons names="Serve,Start 1P,Start 2P,Coin,Pause" default="A,Start,X,Select,L"/>
+</misterromdescription>
