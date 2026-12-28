@@ -1,6 +1,6 @@
 # MiSTer-RT-Cores-DB
 
-The download files of our new arcade cores for MiSTer FPGA, as a database for Downloader and update_all. Screenshots, controls, known issues and the source are in [MiSTer-RT-Cores](https://github.com/rtype-cpu/MiSTer-RT-Cores).
+The download files of our new arcade cores for MiSTer FPGA, as a database for Downloader and update_all. The focus is on vertical games, made for a monitor that stands upright (TATE). Screenshots, controls, known issues and the source are in [MiSTer-RT-Cores](https://github.com/rtype-cpu/MiSTer-RT-Cores).
 
 **These cores are work in progress and may have bugs.** Please report bugs as an [issue on the main page](https://github.com/rtype-cpu/MiSTer-RT-Cores/issues), with the name of the game file and what went wrong.
 
