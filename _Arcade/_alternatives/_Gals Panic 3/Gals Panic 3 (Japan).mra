@@ -1,0 +1,45 @@
+<misterromdescription>
+	<name>Gals Panic 3 (Japan)</name>
+	<setname>galpani3j</setname>
+	<parent>galpani3</parent>
+	<mameversion>0276</mameversion>
+	<rbf>galspanic3</rbf>
+	<year>1995</year>
+	<manufacturer>Kaneko</manufacturer>
+	<category>Puzzle / Adult</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Button 1,Start 1P,Start 2P,Coin 1,Pause,Coin 2,Service Coin,Test,Tilt" default="A,Start,R,Select,L,X,-,-,-"></buttons>
+
+	<switches default="FF" base="0">
+		<dip bits="0" name="Test Mode" ids="On,Off"/>
+		<dip bits="1" name="Flip Screen" ids="On,Off"/>
+		<dip bits="2" name="Demo Sounds" ids="Off,On"/>
+	</switches>
+
+	<rom index="0" zip="galpani3j.zip|galpani3.zip" md5="none">
+		<interleave output="16">
+			<part name="g3p0j1.71" crc="52893326" map="01"/>
+			<part name="g3p1j1.102" crc="05f935b4" map="10"/>
+		</interleave>
+		<part name="g3d0x0.134" crc="4ace10f9"/>
+		<part repeat="0xE0000">00</part>
+		<part name="gp310100.40" crc="6a0b1d12"/>
+		<part name="gp310000.41" crc="641062ef"/>
+		<interleave output="16">
+			<part name="g3g0j0.101" crc="fbb1e0dc" map="01"/>
+			<part name="g3g1j0.100" crc="18edb5f0" map="10"/>
+		</interleave>
+		<part repeat="0x80000">00</part>
+		<part name="gp320000.1" crc="a0112827"/>
+		<part name="gp340000.123" crc="a58a26b1"/>
+		<part name="gp340100.122" crc="746fe4a8"/>
+		<part name="gp340200.121" crc="e9bc15c8"/>
+		<part name="gp340300.120" crc="59062eef"/>
+	</rom>
+	<nvram index="4" size="128"/>
+</misterromdescription>

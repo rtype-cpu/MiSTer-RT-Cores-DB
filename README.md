@@ -10,6 +10,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | RocknTread | Rock'n Tread, Rock'n Tread 2, Rock'n 3, Rock'n 4 (prototype) | 1999 | [RocknTread](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/RocknTread) |
 | Gemcrush | Gemcrush | 1996 | [Gemcrush](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gemcrush) |
 | FiveASide | Five a Side Soccer | 1995 | [FiveASide](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FiveASide) |
+| GalsPanic3 | Gals Panic 3 | 1995 | [GalsPanic3](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GalsPanic3) |
 | GrandCross | Grand Cross, Power Flipper Pinball Shooting | 1994 | [GrandCross](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GrandCross) |
 | SuperPaintNPuzzle | Super Paint 'N Puzzle | 1994 | [SuperPaintNPuzzle](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperPaintNPuzzle) |
 | DiscoBoy | DJ Girl, Disco Boy | 1993 | [DiscoBoy](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DiscoBoy) |
