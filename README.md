@@ -160,7 +160,7 @@ The games are in the Arcade menu. ROMs are not included: each `.mra` file names 
 
 ## Second list: games with known issues
 
-These 18 games can be played but are incomplete, so they are not in the main list. To get them too, add a second file, [downloader_rt-cores_issues.ini](https://github.com/rtype-cpu/MiSTer-RT-Cores/blob/main/downloader_rt-cores_issues.ini), next to the first one, or these lines to `downloader.ini`:
+These 18 games can be played but are incomplete, so they are not in the main list. To get them too, add a second file, [downloader_rt-cores-issues.ini](https://github.com/rtype-cpu/MiSTer-RT-Cores/blob/main/downloader_rt-cores-issues.ini), next to the first one, or these lines to `downloader.ini`:
 
 ```ini
 [rtype-cpu/MiSTer-RT-Cores-DB-Issues]
@@ -169,15 +169,15 @@ db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores-DB/db/issue
 
 | Game | What is missing |
 |---|---|
-| 3-D Bowling | Silent unless you switch on our invented sounds. |
+| 3-D Bowling | Silent unless you switch on the invented sounds. |
 | Alien Invaders | Silent unless you switch on the tone that MAME made up. |
 | Beam Invader | No sound at all: nobody has documented the sound circuit. |
 | Black Hole (EFG Sanremo) | No sound at all: nobody has documented the sound circuit. |
 | CTA Invader | No sound at all: nobody has documented the sound circuit. |
 | Dora-chan (Japan) | No sound at all: nobody has documented the sound circuit. |
-| G.T. Block Challenger | Silent unless you switch on our invented beeps. |
+| G.T. Block Challenger | Silent unless you switch on the invented beeps. |
 | Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype) | Never finished by its maker: the plane is missing from level 4 on, and bosses can't hurt you. |
-| Marine Date | Silent unless you switch on our invented tune, and the octopus may die by mistake, as in MAME. |
+| Marine Date | Silent unless you switch on the invented tune, and the octopus may die by mistake, as in MAME. |
 | Mini Golf (Atari, prototype) | Only the hole-in-one fanfare plays. Other sounds are invented and off by default. |
 | Pacom Invader (set 1) | No sound at all: nobody has documented the sound circuit. |
 | Pacom Invader (set 2) | No sound at all: nobody has documented the sound circuit. |
@@ -185,7 +185,7 @@ db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores-DB/db/issue
 | Space Fighter Mark II (set 1) | No sound at all: nobody has documented the sound circuit. |
 | Space Fighter Mark II (set 2) | No sound at all: nobody has documented the sound circuit. |
 | Strike Bowling | Music plays, but the ball, the gutter and the pins are silent. |
-| TV Game 8080 | Silent unless you switch on our invented beeps. |
+| TV Game 8080 | Silent unless you switch on the invented beeps. |
 | World Invader | No sound at all: nobody has documented the sound circuit. |
 
 Deleting the file later stops the updates but leaves the games on the card.
