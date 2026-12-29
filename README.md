@@ -22,7 +22,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | LadyFrog | Lady Frog, Touche Me | 1990 | [LadyFrog](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/LadyFrog) |
 | Bandit | Bandit | 1989 | [Bandit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Bandit) |
 | ChampionshipBowling | Championship Bowling | 1989 | [ChampionshipBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChampionshipBowling) |
-| DiveBomber | Kyuukoukabakugekitai - Dive Bomber Squad | 1989 | [DiveBomber](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DiveBomber) |
+| DiveBomber | Kyuukoukabakugekitai - Dive Bomber Squad (second list) | 1989 | [DiveBomber](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DiveBomber) |
 | Himeshikibu | Android, Himeshikibu | 1989 | [Himeshikibu](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Himeshikibu) |
 | MetalFreezer | Metal Freezer | 1989 | [MetalFreezer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MetalFreezer) |
 | OhPaipee | Oh! Paipee | 1989 | [OhPaipee](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/OhPaipee) |
@@ -89,16 +89,16 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | JollyJogger | Frog & Spiders, Jolly Jogger | 1982 | [JollyJogger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JollyJogger) |
 | KoiKoi | Koi Koi, Koi Koi Part 2 | 1982 | [KoiKoi](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/KoiKoi) |
 | Looping | Looping, Sky Bumper | 1982 | [Looping](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Looping) |
-| EposTristar | Beastie Feastie, Catapult, Eeekk!, IGMO, Megadon, Revenger '84, Super Glob, The Dealer, The Glob | 1982 | [EposTristar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/EposTristar) |
+| EposTristar | Beastie Feastie, Eeekk!, IGMO, Megadon, Revenger '84, Super Glob, The Dealer, The Glob | 1982 | [EposTristar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/EposTristar) |
 | NightMare | Night Mare | 1982 | [NightMare](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/NightMare) |
 | Quantum | Quantum | 1982 | [Quantum](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Quantum) |
 | SkyArmy | Sky Army | 1982 | [SkyArmy](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SkyArmy) |
-| StrikeBowling | Strike Bowling | 1982 | [StrikeBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StrikeBowling) |
+| StrikeBowling | Strike Bowling (second list) | 1982 | [StrikeBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StrikeBowling) |
 | TenSpot | Ten Spot | 1982 | [TenSpot](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TenSpot) |
 | Vega | Vega | 1982 | [Vega](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Vega) |
 | Wiping | Alone Shettle Crew, Fire Battle, Rug Rats, Wiping | 1982 | [Wiping](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Wiping) |
 | ProGolf | 18 Holes Pro Golf | 1981 | [ProGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProGolf) |
-| BlackHoleEFG | Black Hole | 1981 | [BlackHoleEFG](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlackHoleEFG) |
+| BlackHoleEFG | Black Hole (second list) | 1981 | [BlackHoleEFG](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlackHoleEFG) |
 | CocoLoco | Coco Doble, Coco Loco | 1981 | [CocoLoco](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CocoLoco) |
 | ElFinDelTiempo | El Fin Del Tiempo | 1981 | [ElFinDelTiempo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ElFinDelTiempo) |
 | Ron2 | Futari Mahjong Ron II | 1981 | [Ron2](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Ron2) |
@@ -106,14 +106,14 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | GrandChampion | Grand Champion | 1981 | [GrandChampion](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GrandChampion) |
 | TheHand | Got-Ya, The Hand | 1981 | [TheHand](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TheHand) |
 | ImolaGP | Imola Grand Prix | 1981 | [ImolaGP](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ImolaGP) |
-| marinedt | Marine Date | 1981 | [MarineDate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MarineDate) |
+| marinedt | Marine Date (second list) | 1981 | [MarineDate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MarineDate) |
 | Route16 | Route 16, Speak & Rescue, Route X, Space Echo, Speak & Help, Stratovox | 1980 and 1981 | [Route16](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Route16) |
 | SpaceBugger | Space Bugger | 1981 | [SpaceBugger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceBugger) |
 | SuperTank | Super Tank | 1981 | [SuperTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperTank) |
 | TunnelHunt | Tunnel Hunt | 1981 | [TunnelHunt](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TunnelHunt) |
 | WarpWarp | Gee Bee, Bomb Bee, Cutie Q, SOS, Navarone, Kaitei Takara Sagashi, Warp & Warp | 1978 to 1981 | [WarpWarp](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/WarpWarp) |
-| AlienInvaders | Alien Invaders | 1980 | [AlienInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AlienInvaders) |
-| AstroFighter | Asterion, Astro Battle, Astro Combat, Astro Fighter, Astro Fire, Saturn - Space Fighter 3D, Space Fighter Mark II, Star Fighter, Super Star Battle, Tomahawk 777 | 1980 | [AstroFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroFighter) |
+| AlienInvaders | Alien Invaders (second list) | 1980 | [AlienInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AlienInvaders) |
+| AstroFighter | Asterion, Astro Battle, Astro Combat, Astro Fighter, Astro Fire, Saturn - Space Fighter 3D (second list), Space Fighter Mark II (second list), Star Fighter, Super Star Battle, Tomahawk 777 | 1980 | [AstroFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroFighter) |
 | AstroInvader | Astro Invader, Beta Force, Kamikaze, Kosmo Killer, Space Intruder, Space King 2 | 1979 and 1980 | [AstroInvader](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroInvader) |
 | AttackUFO | Attack UFO | 1980 | [AttackUFO](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AttackUFO) |
 | FutureFlash | Future Flash, Laser Base | 1980 | [FutureFlash](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FutureFlash) |
@@ -122,7 +122,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | R2DTank | R2D Tank | 1980 | [R2DTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/R2DTank) |
 | SpaceCyclone | Space Cyclone | 1980 | [SpaceCyclone](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceCyclone) |
 | SpaceForce | Meteoroids, Meteors, Space Force | 1980 | [SpaceForce](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceForce) |
-| BeamInvader | Beam Invader, CTA Invader, Dora-chan, Pacom Invader, World Invader | 1979 | [BeamInvader](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BeamInvader) |
+| BeamInvader | Beam Invader, CTA Invader, Dora-chan, Pacom Invader, World Invader (all in the second list) | 1979 | [BeamInvader](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BeamInvader) |
 | Dai3Wakusei | Dai 3 Wakusei, Runaway, Warp-1 | 1979 | [Dai3Wakusei](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Dai3Wakusei) |
 | FastInvaders | Fast Invaders | 1979 | [FastInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FastInvaders) |
 | FieldGoal | Field Goal | 1979 | [FieldGoal](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FieldGoal) |
@@ -133,11 +133,11 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | SpaceGuerrilla | Space Guerrilla | 1979 | [SpaceGuerrilla](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceGuerrilla) |
 | SuperSpeedRace | Super Speed Race | 1979 | [SuperSpeedRace](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperSpeedRace) |
 | VideoPinball | Solar War, Video Pinball | 1979 | [VideoPinball](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/VideoPinball) |
-| 3DBowling | 3-D Bowling | 1978 | [3DBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/3DBowling) |
+| 3DBowling | 3-D Bowling (second list) | 1978 | [3DBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/3DBowling) |
 | BlockFever | Block Fever | 1978 | [BlockFever](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockFever) |
-| BlockChallenger | G.T. Block Challenger, TV Game 8080 | 1978 | [BlockChallenger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockChallenger) |
+| BlockChallenger | G.T. Block Challenger, TV Game 8080 (both in the second list) | 1978 | [BlockChallenger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlockChallenger) |
 | MiconKit | Micon-Kit Part II, Space Micon Kit | 1978 | [MiconKit](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiconKit) |
-| MiniGolf | Mini Golf | 1978 | [MiniGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiniGolf) |
+| MiniGolf | Mini Golf (second list) | 1978 | [MiniGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MiniGolf) |
 | Indy800 | Indy 800 | 1975 | [Indy800](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Indy800) |
 | galgame | Galaxy Game | 1971 | [GalaxyGame](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GalaxyGame) |
 
@@ -157,6 +157,40 @@ db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores-DB/db/db.js
 ```
 
 The games are in the Arcade menu. ROMs are not included: each `.mra` file names the MAME zip it needs, which goes in `games/mame`.
+
+## Second list: games with known issues
+
+These 18 games can be played but are incomplete, so they are not in the main list. To get them too, add a second file, [downloader_rt-cores_issues.ini](https://github.com/rtype-cpu/MiSTer-RT-Cores/blob/main/downloader_rt-cores_issues.ini), next to the first one, or these lines to `downloader.ini`:
+
+```ini
+[rtype-cpu/MiSTer-RT-Cores-DB-Issues]
+db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores-DB/db/issues.json.zip
+```
+
+| Game | What is missing |
+|---|---|
+| 3-D Bowling | Silent unless you switch on our invented sounds. |
+| Alien Invaders | Silent unless you switch on the tone that MAME made up. |
+| Beam Invader | No sound at all: nobody has documented the sound circuit. |
+| Black Hole (EFG Sanremo) | No sound at all: nobody has documented the sound circuit. |
+| CTA Invader | No sound at all: nobody has documented the sound circuit. |
+| Dora-chan (Japan) | No sound at all: nobody has documented the sound circuit. |
+| G.T. Block Challenger | Silent unless you switch on our invented beeps. |
+| Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype) | Never finished by its maker: the plane is missing from level 4 on, and bosses can't hurt you. |
+| Marine Date | Silent unless you switch on our invented tune, and the octopus may die by mistake, as in MAME. |
+| Mini Golf (Atari, prototype) | Only the hole-in-one fanfare plays. Other sounds are invented and off by default. |
+| Pacom Invader (set 1) | No sound at all: nobody has documented the sound circuit. |
+| Pacom Invader (set 2) | No sound at all: nobody has documented the sound circuit. |
+| Saturn - Space Fighter 3D | No sound at all: nobody has documented the sound circuit. |
+| Space Fighter Mark II (set 1) | No sound at all: nobody has documented the sound circuit. |
+| Space Fighter Mark II (set 2) | No sound at all: nobody has documented the sound circuit. |
+| Strike Bowling | Music plays, but the ball, the gutter and the pins are silent. |
+| TV Game 8080 | Silent unless you switch on our invented beeps. |
+| World Invader | No sound at all: nobody has documented the sound circuit. |
+
+Deleting the file later stops the updates but leaves the games on the card.
+
+Four game files are in neither list, because the game doesn't run or can't be played through: Catapult, Revenger '84 (older), Dynamic Trial 7 (alternate) and Looping (US, set 4).
 
 ## Licences
 

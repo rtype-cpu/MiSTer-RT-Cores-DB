@@ -1,0 +1,23 @@
+mra,list,reason
+Catapult.mra,broken,Does not run: the only known ROM dump is damaged.
+Dynamic Trial 7 (alternate).mra,broken,Coins give no credit. The version with the coin patch stays.
+"Looping (US, set 4).mra",broken,Restarts itself about every 5 minutes of play. The other four versions stay.
+Revenger '84 (older).mra,broken,Does not run: the ROM dump is damaged. The newer version works and stays.
+3-D Bowling.mra,issues,Silent unless you switch on our invented sounds.
+Alien Invaders.mra,issues,Silent unless you switch on the tone that MAME made up.
+Beam Invader.mra,issues,No sound at all: nobody has documented the sound circuit.
+Black Hole (EFG Sanremo).mra,issues,No sound at all: nobody has documented the sound circuit.
+CTA Invader.mra,issues,No sound at all: nobody has documented the sound circuit.
+Dora-chan (Japan).mra,issues,No sound at all: nobody has documented the sound circuit.
+G.T. Block Challenger.mra,issues,Silent unless you switch on our invented beeps.
+"Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype).mra",issues,"Never finished by its maker: the plane is missing from level 4 on, and bosses can't hurt you."
+Marine Date.mra,issues,"Silent unless you switch on our invented tune, and the octopus may die by mistake, as in MAME."
+"Mini Golf (Atari, prototype).mra",issues,Only the hole-in-one fanfare plays. Other sounds are invented and off by default.
+Pacom Invader (set 1).mra,issues,No sound at all: nobody has documented the sound circuit.
+Pacom Invader (set 2).mra,issues,No sound at all: nobody has documented the sound circuit.
+Saturn - Space Fighter 3D.mra,issues,No sound at all: nobody has documented the sound circuit.
+Space Fighter Mark II (set 1).mra,issues,No sound at all: nobody has documented the sound circuit.
+Space Fighter Mark II (set 2).mra,issues,No sound at all: nobody has documented the sound circuit.
+Strike Bowling.mra,issues,"Music plays, but the ball, the gutter and the pins are silent."
+TV Game 8080.mra,issues,Silent unless you switch on our invented beeps.
+World Invader.mra,issues,No sound at all: nobody has documented the sound circuit.

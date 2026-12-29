@@ -16,11 +16,13 @@ jobs:
     - name: Build Custom Database for MiSTer Downloader
       # GitHub's file server sometimes answers 503 for a moment, so a failed build is tried again.
       # Every try starts in an empty folder. If all tries fail, the run fails.
+      # build_lists.py splits the result into the main list and the list of games with known issues.
       run: |
         script="$RUNNER_TEMP/build_db.py"
+        lists="$RUNNER_TEMP/build_lists.py"
         for pause in 30 60 120 0; do
           find "$GITHUB_WORKSPACE" -mindepth 1 -delete
-          if curl --fail --location --output "$script" https://raw.githubusercontent.com/theypsilon/Downloader_DB-Template_MiSTer/main/.github/build_db.py && python3 "$script"; then
+          if curl --fail --location --output "$script" https://raw.githubusercontent.com/theypsilon/Downloader_DB-Template_MiSTer/main/.github/build_db.py && curl --fail --location --output "$lists" "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/.github/build_lists.py" && python3 "$lists" "$script"; then
             exit 0
           fi
           if [ "$pause" -gt 0 ]; then
