@@ -1,0 +1,35 @@
+<misterromdescription>
+	<name>Sky Army</name>
+	<setname>skyarmy</setname>
+	<mameversion>0276</mameversion>
+	<rbf>skyarmy</rbf>
+	<year>1982</year>
+	<manufacturer>Shoei</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Fire,Bomb,Start 1P,Start 2P,Coin,Pause" default="A,B,Start,R,Select,L"></buttons>
+
+	<switches default="81" base="0">
+		<dip bits="0,1" name="Lives" ids="2,3,4,Infinite"/>
+		<dip bits="2,3" name="Bonus Life" ids="10000,20000,30000,40000"/>
+		<dip bits="4,5" name="Coinage" ids="1 Coin/1 Credit,1 Coin/2 Credits,2 Coins/1 Credit,3 Coins/1 Credit"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Cocktail,Upright"/>
+	</switches>
+
+	<rom index="0" zip="skyarmy.zip" md5="none">
+		<part name="a1h.bin" crc="46507488"/>
+		<part name="a2h.bin" crc="0417653e"/>
+		<part name="a3h.bin" crc="95485e56"/>
+		<part name="j4.bin" crc="843783df"/>
+		<part name="13b.bin" crc="3b0e0f7c"/>
+		<part name="15b.bin" crc="5ccfd782"/>
+		<part name="8b.bin" crc="6ac6bd98"/>
+		<part name="10b.bin" crc="cada7682"/>
+		<part name="a6.bin" crc="c721220b"/>
+	</rom>
+</misterromdescription>

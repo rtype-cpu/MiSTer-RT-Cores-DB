@@ -1,0 +1,51 @@
+<misterromdescription>
+	<name>Submarine (Sigma)</name>
+	<setname>sub</setname>
+	<mameversion>0276</mameversion>
+	<rbf>submarine</rbf>
+	<year>1985</year>
+	<manufacturer>Sigma Enterprises Inc.</manufacturer>
+	<category>Shooter</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Torpedo,Bomb,Start 1P,Start 2P,Coin,Coin 2,Pause" default="A,B,Start,R,Select,L,X"></buttons>
+
+	<switches default="1F,FC" base="0">
+		<dip bits="4,7" name="Coinage" ids="Free Play,1c/1cr,2c/1cr,1c/2cr,3c/1cr,2c/3cr,4c/5cr,1c/3cr,1c/5cr,1c/6cr,1c/3cr (2),1c/5cr (2),1c/6cr (2),1c/1cr (2),1c/2cr (2),1c/4cr"/>
+		<dip bits="8,9" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="First Extra Sub" ids="20000,30000,40000,50000"/>
+		<dip bits="0,1" name="Next Extra Sub" ids="+40000,+50000,+60000,+70000"/>
+		<dip bits="12" name="Flip Screen" ids="On,Off"/>
+		<dip bits="13" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="14" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="10" name="Unused 2-3" ids="On,Off"/>
+		<dip bits="11" name="Unused 2-4" ids="On,Off"/>
+		<dip bits="15" name="Unused 2-8" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="sub.zip" md5="none">
+		<part name="temp 1 pos b6 27128.bin" crc="6875b31d"/>
+		<part name="temp 2 pos c6 27128.bin" crc="bc7f8f43"/>
+		<part name="temp 3 pos d6 2764.bin" crc="3546c226"/>
+		<part name="m sound pos f14 2764.bin" crc="61536a97"/>
+		<part name="vram 1 pos f12 27128  version3.bin" crc="8d176ba0"/>
+		<part name="vram 2 pos f14 27128  version3.bin" crc="0677cf3a"/>
+		<part name="vram 3 pos f15 27128  version3.bin" crc="9a4cd1a0"/>
+		<part name="obj 1 pos h1 27128  version3.bin" crc="63173e65"/>
+		<part name="obj 2 pos h3 27128  version3.bin" crc="3898d1a8"/>
+		<part name="obj 3 pos h4 27128  version3.bin" crc="304e2145"/>
+		<part name="prom pos a11 n82s129" crc="339afa95"/>
+		<part name="prom pos a10 n82s129" crc="3c834094"/>
+		<part name="prom pos a9 n82s129" crc="8df9cefe"/>
+		<part name="prom pos e5 n82s131" crc="0024b5dd"/>
+		<part name="prom pos c7 n82s129" crc="9072d259"/>
+		<part name="prom pos c7 n82s129" crc="9072d259"/>
+		<part name="prom pos e4 n82s131" crc="307aa2cf"/>
+		<part name="prom pos c8 n82s129" crc="351e1ef8"/>
+		<part name="prom pos c8 n82s129" crc="351e1ef8"/>
+	</rom>
+</misterromdescription>

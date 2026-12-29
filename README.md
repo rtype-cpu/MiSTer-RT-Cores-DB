@@ -55,6 +55,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | Tryout | Pro Baseball Skill Tryout | 1985 | [Tryout](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Tryout) |
 | promutrv | Progressive Music Trivia, Super Trivia Master | 1985 | [ProgressiveMusicTrivia](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProgressiveMusicTrivia) |
 | SpecialForces | Special Forces - Kung Fu Commando, Special Forces II | 1985 | [SpecialForces](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpecialForces) |
+| Submarine | Submarine | 1985 | [Submarine](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Submarine) |
 | SuperWing | Super Wing | 1985 | [SuperWing](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperWing) |
 | TankBusters | Tank Busters | 1985 | [TankBusters](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TankBusters) |
 | TriviaWhiz | Trivia Whiz, Trivia Whiz Edition 2, Trivia Whiz Edition 3 | 1985 | [TriviaWhiz](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriviaWhiz) |
@@ -90,6 +91,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | EposTristar | Beastie Feastie, Catapult, Eeekk!, IGMO, Megadon, Revenger '84, Super Glob, The Dealer, The Glob | 1982 | [EposTristar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/EposTristar) |
 | NightMare | Night Mare | 1982 | [NightMare](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/NightMare) |
 | Quantum | Quantum | 1982 | [Quantum](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Quantum) |
+| SkyArmy | Sky Army | 1982 | [SkyArmy](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SkyArmy) |
 | StrikeBowling | Strike Bowling | 1982 | [StrikeBowling](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StrikeBowling) |
 | TenSpot | Ten Spot | 1982 | [TenSpot](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TenSpot) |
 | Vega | Vega | 1982 | [Vega](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Vega) |
