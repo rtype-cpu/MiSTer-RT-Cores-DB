@@ -1,0 +1,59 @@
+<misterromdescription>
+	<name>Go Go Mr. Yamaguchi</name>
+	<setname>yamagchi</setname>
+	<parent>yamagchi</parent>
+	<mameversion>0289</mameversion>
+	<rbf>samurainihonichi</rbf>
+	<year>1985</year>
+	<manufacturer>Kaneko / Taito</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 2,Button 1,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,B,Start,R,Select,,L,"></buttons>
+
+	<switches default="00,FC" base="0">
+		<dip bits="0,2" name="Coin A" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="3,5" name="Coin B" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="6" name="Freeze" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,9" name="Lives" ids="3,5,7,254"/>
+		<dip bits="10,11" name="Bonus Life" ids="None,30000,50000,70000"/>
+		<dip bits="12" name="Language" ids="Japanese,English"/>
+		<dip bits="13" name="Unknown 2" ids="Off,On"/>
+		<dip bits="14" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="15" name="Unknown 3" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="yamagchi.zip" md5="none">
+		<part name="a38-01.3s" crc="1a6c8498"/>
+		<part name="a38-02.3t" crc="fa66b396"/>
+		<part name="a38-03.3v" crc="6a4239cf"/>
+		<part name="a38-14.4e" crc="5a758992"/>
+		<part repeat="0x2000">00</part>
+		<part name="a38-13.4j" crc="a26445bb"/>
+		<part repeat="0x2000">00</part>
+		<part name="mb7114e.2k" crc="e7648110"/>
+		<part name="mb7114e.2l" crc="7b874ee6"/>
+		<part name="mb7114e.2m" crc="938d0fce"/>
+		<part repeat="0xBD00">00</part>
+		<part name="a38-04.10a" crc="6bc69d4d"/>
+		<part name="a38-04.10a" crc="6bc69d4d"/>
+		<part name="a38-05.10b" crc="047fb315"/>
+		<part name="a38-05.10b" crc="047fb315"/>
+		<part name="a38-06.10d" crc="a636afb2"/>
+		<part name="a38-06.10d" crc="a636afb2"/>
+		<part repeat="0x4000">00</part>
+		<part name="a38-07.12h" crc="a3a521b6"/>
+		<part name="a38-08.12j" crc="553afc66"/>
+		<part name="a38-09.12l" crc="574156ae"/>
+		<part repeat="0x4000">00</part>
+		<part name="a38-10.11n" crc="51ab4671"/>
+		<part repeat="0x1000">00</part>
+		<part name="a38-11.11p" crc="27890169"/>
+		<part repeat="0x1000">00</part>
+		<part name="a38-12.11r" crc="c98d5cf2"/>
+		<part repeat="0x1000">00</part>
+	</rom>
+</misterromdescription>

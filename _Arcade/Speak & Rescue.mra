@@ -1,0 +1,40 @@
+<misterromdescription>
+	<name>Speak &amp; Rescue</name>
+	<setname>speakres</setname>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1980</year>
+	<manufacturer>Sun Electronics</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="20" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="2,3" name="2 Attackers At Wave" ids="2,3,4,5"/>
+		<dip bits="4" name="Bonus Life" ids="5000,8000"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Voices" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>03</part></rom>
+	<rom index="0" zip="speakres.zip" md5="none">
+		<part name="speakres.1" crc="6026e4ea"/>
+		<part name="speakres.2" crc="93f0d4da"/>
+		<part name="speakres.3" crc="a3874304"/>
+		<part name="speakres.4" crc="f484be3a"/>
+		<part name="speakres.5" crc="61b12a67"/>
+		<part name="speakres.6" crc="220e0ab2"/>
+		<part repeat="0x1000">FF</part>
+		<part name="speakres.7" crc="d417be13"/>
+		<part name="speakres.8" crc="52485d60"/>
+		<part repeat="0x1000">FF</part>
+		<part name="im5623.f12" crc="08793ef7"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

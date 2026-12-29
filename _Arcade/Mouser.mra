@@ -1,0 +1,37 @@
+<misterromdescription>
+	<name>Mouser</name>
+	<setname>mouser</setname>
+	<rbf>mouser</rbf>
+	<mameversion>0276</mameversion>
+	<year>1983</year>
+	<manufacturer>UPL</manufacturer>
+	<category>Platform</category>
+	<region>Japan</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Jump,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,Start,X,Select,R,L"/>
+	<switches default="80,00">
+		<dip name="Lives" bits="0,1" ids="3,4,5,6"/>
+		<dip name="Bonus Life" bits="2,3" ids="20000,40000,60000,80000"/>
+		<dip name="Coinage" bits="4,6" ids="1 Coin/1 Play,2 Coins/1 Play,1 Coin/2 Plays,3 Coins/1 Play,1 Coin/3 Plays,4 Coins/1 Play,1 Coin/4 Plays,5 Coins/1 Play"/>
+		<dip name="Cabinet" bits="7" ids="Cocktail,Upright"/>
+		<dip name="Difficulty" bits="8" ids="Normal,Hard"/>
+	</switches>
+	<rom index="0" zip="mouser.zip" md5="none">
+		<part name="m0.5e" crc="b56e00bc"/>
+		<part name="m1.5f" crc="ae375d49"/>
+		<part name="m2.5j" crc="ef5817e4"/>
+		<part name="m5.3v" crc="50705eec"/>
+		<part repeat="0x1000">00</part>
+		<part name="m3.11h" crc="aca2834e"/>
+		<part name="m4.11k" crc="943ab2e2"/>
+		<part name="tbp24s10n.4b" crc="dd233851"/>
+		<part name="tbp24s10n.4c" crc="60aaa686"/>
+		<part name="tbp18s030n.5v" crc="7f8930b2"/>
+		<part name="tbp18s030n.5u" crc="0086feed"/>
+	</rom>
+</misterromdescription>

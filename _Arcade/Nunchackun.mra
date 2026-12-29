@@ -1,0 +1,58 @@
+<misterromdescription>
+	<name>Nunchackun</name>
+	<setname>nunchaku</setname>
+	<parent>ladymstr</parent>
+	<mameversion>0289</mameversion>
+	<rbf>samurainihonichi</rbf>
+	<year>1985</year>
+	<manufacturer>Kaneko / Taito</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,B,Start,R,Select,,L,"></buttons>
+
+	<switches default="00,FC" base="0">
+		<dip bits="0,2" name="Coin A" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="3,5" name="Coin B" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="6" name="Freeze" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,9" name="Lives" ids="3,5,7,255"/>
+		<dip bits="10,11" name="Bonus Life" ids="None,50000,70000,90000"/>
+		<dip bits="12,13" name="Difficulty?" ids="0,1,2,3"/>
+		<dip bits="14" name="Unknown 3" ids="Off,On"/>
+		<dip bits="15" name="Unknown 4" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="nunchaku.zip|ladymstr.zip" md5="none">
+		<part name="nunchack.p1" crc="4385aca6"/>
+		<part name="nunchack.p2" crc="f9beb72c"/>
+		<part name="nunchack.p3" crc="cde5d674"/>
+		<part name="nunchack.m3" crc="9036c945"/>
+		<part name="nunchack.m4" crc="e7206724"/>
+		<part name="nunchack.m1" crc="b53d73f6"/>
+		<part name="nunchack.m2" crc="f37d7c49"/>
+		<part name="nunchack.016" crc="a7b077d4"/>
+		<part name="nunchack.017" crc="1c04c087"/>
+		<part name="nunchack.018" crc="f5ce3c45"/>
+		<part repeat="0xBD00">00</part>
+		<part name="nunchack.b1" crc="48c88fea"/>
+		<part name="nunchack.b1" crc="48c88fea"/>
+		<part name="nunchack.b2" crc="eec818e4"/>
+		<part name="nunchack.b2" crc="eec818e4"/>
+		<part name="nunchack.b3" crc="5f16473f"/>
+		<part name="nunchack.b3" crc="5f16473f"/>
+		<part repeat="0x4000">00</part>
+		<part name="nunchack.c1" crc="797cbc8a"/>
+		<part name="nunchack.c2" crc="701a0cc3"/>
+		<part name="nunchack.c3" crc="ffb841fc"/>
+		<part repeat="0x4000">00</part>
+		<part name="nunchack.v1" crc="358a3714"/>
+		<part repeat="0x1000">00</part>
+		<part name="nunchack.v2" crc="54c18d8e"/>
+		<part repeat="0x1000">00</part>
+		<part name="nunchack.v3" crc="f7ac203a"/>
+		<part repeat="0x1000">00</part>
+	</rom>
+</misterromdescription>

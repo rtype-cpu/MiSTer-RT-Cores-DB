@@ -1,0 +1,55 @@
+<misterromdescription>
+	<name>The 26th Z (Japan, location test)</name>
+	<setname>the26thz</setname>
+	<parent>alphaxz</parent>
+	<mameversion>0289</mameversion>
+	<rbf>samurainihonichi</rbf>
+	<year>1986</year>
+	<manufacturer>Ed Co. (Taito license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,B,Start,R,Select,,L,"></buttons>
+
+	<switches default="00,9C" base="0">
+		<dip bits="0,2" name="Coin A" ids="1C/1C,2C/1C,3C/1C,4C/1C,5C/1C,1C/2C,1C/3C,2C/3C"/>
+		<dip bits="3,5" name="Coin B" ids="1C/1C,2C/1C,3C/1C,4C/1C,5C/1C,1C/2C,1C/3C,2C/3C"/>
+		<dip bits="6" name="Freeze" ids="Off,On"/>
+		<dip bits="7" name="Continues" ids="Off,On"/>
+		<dip bits="8,9" name="Lives" ids="3,4,5,6"/>
+		<dip bits="10,11" name="Bonus Life" ids="100K/300K/500K,200K/500K/800K,300K/700K/1.1M,500K/1M/1.5M"/>
+		<dip bits="12,13" name="Difficulty" ids="Easy,Normal,Hard,Very Hard"/>
+		<dip bits="14" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="15" name="Flip Screen" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>05</part></rom>
+	<rom index="0" zip="the26thz.zip|alphaxz.zip" md5="none">
+		<part name="a72_01.3r" crc="2be77520"/>
+		<part name="a72_02.3t" crc="ef2646f2"/>
+		<part name="a72_03.3v" crc="d83b7758"/>
+		<part name="a72_16.4n" crc="5734db5a"/>
+		<part name="a72_15.4j" crc="fba51cf7"/>
+		<part name="a72_17.2k" crc="cd16d0f1"/>
+		<part name="a72_18.2l" crc="22e8b22c"/>
+		<part name="a72_19.2m" crc="b7d6fdb5"/>
+		<part repeat="0x3D00">00</part>
+		<part name="a72_14.4e" crc="d078373e"/>
+		<part name="a72_13.4d" crc="11980449"/>
+		<part name="a72_04.10a" crc="23da4e3d"/>
+		<part name="a72_05.10b" crc="8746ff69"/>
+		<part name="a72_06.10d" crc="6e494964"/>
+		<part repeat="0x4000">00</part>
+		<part name="a72_07.12h" crc="5f9cc65e"/>
+		<part name="a72_08.12j" crc="23e3a6ba"/>
+		<part name="a72_09.12k" crc="7096fa71"/>
+		<part repeat="0x4000">00</part>
+		<part name="a72_10.11n" crc="a23e4829"/>
+		<part repeat="0x1000">00</part>
+		<part name="a72_11.11q" crc="9717229f"/>
+		<part repeat="0x1000">00</part>
+		<part name="a72_12.11r" crc="7a602979"/>
+		<part repeat="0x1000">00</part>
+	</rom>
+</misterromdescription>

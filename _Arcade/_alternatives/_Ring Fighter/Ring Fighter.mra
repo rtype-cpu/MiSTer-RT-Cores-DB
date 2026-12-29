@@ -1,0 +1,48 @@
+<misterromdescription>
+	<name>Ring Fighter</name>
+	<setname>ringfgta</setname>
+	<parent>vsgongf</parent>
+	<mameversion>0289</mameversion>
+	<rbf>samurainihonichi</rbf>
+	<year>1984</year>
+	<manufacturer>Kaneko (Taito license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,B,Start,R,Select,,L,"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,2" name="Coin A" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="3,5" name="Coin B" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="6" name="Freeze" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,9" name="Lives" ids="3,5,7,255"/>
+	</switches>
+
+	<rom index="1"><part>0A</part></rom>
+	<rom index="0" zip="ringfgta.zip|vsgongf.zip" md5="none">
+		<part name="rft_04.5a" crc="6b9b3f3d"/>
+		<part name="rft_03.5c" crc="1821974b"/>
+		<part repeat="0x8000">00</part>
+		<part name="rft_01.5n" crc="785b9000"/>
+		<part name="rft_02.5l" crc="76dbfde9"/>
+		<part repeat="0x4000">00</part>
+		<part name="rft-11.6s" crc="578bfbea"/>
+		<part name="rft-12.6r" crc="3ec00739"/>
+		<part name="rft-13.6p" crc="0e4fd17a"/>
+		<part repeat="0x1BD00">00</part>
+		<part name="rft_08.15j" crc="80d67d28"/>
+		<part repeat="0x2000">00</part>
+		<part name="rft_09.15h" crc="ea8f0656"/>
+		<part repeat="0x2000">00</part>
+		<part name="rft_10.15f" crc="833ca89f"/>
+		<part repeat="0x6000">00</part>
+		<part name="rft_05.6f" crc="a7b732fd"/>
+		<part repeat="0x1000">00</part>
+		<part name="rft_06.7f" crc="ff2721f7"/>
+		<part repeat="0x1000">00</part>
+		<part name="rft_07.8f" crc="ec1d7ba4"/>
+		<part repeat="0x1000">00</part>
+	</rom>
+</misterromdescription>

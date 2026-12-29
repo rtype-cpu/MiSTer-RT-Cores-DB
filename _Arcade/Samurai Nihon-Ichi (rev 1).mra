@@ -1,0 +1,58 @@
+<misterromdescription>
+	<name>Samurai Nihon-Ichi (rev 1)</name>
+	<setname>tsamurai</setname>
+	<parent>tsamurai</parent>
+	<mameversion>0289</mameversion>
+	<rbf>samurainihonichi</rbf>
+	<year>1985</year>
+	<manufacturer>Kaneko / Taito</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,B,Start,R,Select,,L,"></buttons>
+
+	<switches default="00,FC" base="0">
+		<dip bits="0,2" name="Coin A" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="3,5" name="Coin B" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="6" name="Freeze" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,9" name="Lives" ids="3,5,7,254"/>
+		<dip bits="10,11" name="Bonus Life" ids="None,30000,50000,70000"/>
+		<dip bits="12,13" name="Difficulty?" ids="0,1,2,3"/>
+		<dip bits="14" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="15" name="Unknown 3" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="tsamurai.zip" md5="none">
+		<part name="a35-01-1.3r" crc="d09c8609"/>
+		<part name="a35-02-1.3t" crc="d0f2221c"/>
+		<part name="a35.03-1.3v" crc="eee8b0c9"/>
+		<part name="a35-14.4e" crc="220e9c04"/>
+		<part name="a35-15.4c" crc="1e0d1e33"/>
+		<part name="a35-13.4j" crc="73feb0e2"/>
+		<part repeat="0x2000">00</part>
+		<part name="a35-16.2j" crc="72d8b332"/>
+		<part name="a35-17.2l" crc="9bf1829e"/>
+		<part name="a35-18.2m" crc="918e4732"/>
+		<part repeat="0xBD00">00</part>
+		<part name="a35-04.10a" crc="b97ce9b1"/>
+		<part name="a35-04.10a" crc="b97ce9b1"/>
+		<part name="a35-05.10b" crc="55a17b08"/>
+		<part name="a35-05.10b" crc="55a17b08"/>
+		<part name="a35-06.10d" crc="f5ee6f8f"/>
+		<part name="a35-06.10d" crc="f5ee6f8f"/>
+		<part repeat="0x4000">00</part>
+		<part name="a35-07.12h" crc="38fc349f"/>
+		<part name="a35-08.12j" crc="a07d6dc3"/>
+		<part name="a35-09.12k" crc="c0784a0e"/>
+		<part repeat="0x4000">00</part>
+		<part name="a35-10.11n" crc="0b5a0c45"/>
+		<part repeat="0x1000">00</part>
+		<part name="a35-11.11q" crc="93346d75"/>
+		<part repeat="0x1000">00</part>
+		<part name="a35-12.11r" crc="f4c69d8a"/>
+		<part repeat="0x1000">00</part>
+	</rom>
+</misterromdescription>

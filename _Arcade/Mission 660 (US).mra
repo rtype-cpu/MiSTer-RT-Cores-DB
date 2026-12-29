@@ -1,0 +1,51 @@
+<misterromdescription>
+	<name>Mission 660 (US)</name>
+	<setname>m660</setname>
+	<parent>m660</parent>
+	<mameversion>0289</mameversion>
+	<rbf>samurainihonichi</rbf>
+	<year>1986</year>
+	<manufacturer>Wood Place (Taito America license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,B,Start,R,Select,,L,"></buttons>
+
+	<switches default="00,9C" base="0">
+		<dip bits="0,2" name="Coin A" ids="1C/1C,2C/1C,3C/1C,4C/1C,5C/1C,1C/2C,1C/3C,2C/3C"/>
+		<dip bits="3,5" name="Coin B" ids="1C/1C,2C/1C,3C/1C,4C/1C,5C/1C,1C/2C,1C/3C,2C/3C"/>
+		<dip bits="6" name="Freeze" ids="Off,On"/>
+		<dip bits="7" name="Continues" ids="Off,On"/>
+		<dip bits="8,9" name="Lives" ids="3,4,5,6"/>
+		<dip bits="10,11" name="Bonus Life" ids="100K/300K/500K,200K/500K/800K,300K/700K/1.1M,500K/1M/1.5M"/>
+		<dip bits="12,13" name="Difficulty" ids="Easy,Normal,Hard,Very Hard"/>
+		<dip bits="14" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="15" name="Flip Screen" ids="On,Off"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="m660.zip" md5="none">
+		<part name="660l.bin" crc="57c0d1cc"/>
+		<part name="660m.bin" crc="628c6686"/>
+		<part name="660n.bin" crc="1b418a97"/>
+		<part name="14.4n" crc="5734db5a"/>
+		<part name="13.4j" crc="fba51cf7"/>
+		<part name="4r.bpr" crc="cd16d0f1"/>
+		<part name="4p.bpr" crc="22e8b22c"/>
+		<part name="5r.bpr" crc="b7d6fdb5"/>
+		<part repeat="0x3D00">00</part>
+		<part name="660x.bin" crc="b82f0cfa"/>
+		<part name="4.7k" crc="e24e431a"/>
+		<part name="5.6k" crc="b2c93d46"/>
+		<part name="6.5k" crc="763c5983"/>
+		<part repeat="0x4000">00</part>
+		<part name="7.15e" crc="990c0cee"/>
+		<part name="8.15d" crc="d9aa7834"/>
+		<part name="9.15b" crc="27b26905"/>
+		<part repeat="0x4000">00</part>
+		<part name="660u.bin" crc="030af716"/>
+		<part name="660v.bin" crc="51a6e160"/>
+		<part name="660w.bin" crc="8a45b469"/>
+	</rom>
+</misterromdescription>

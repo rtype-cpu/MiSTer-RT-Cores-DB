@@ -1,0 +1,46 @@
+<misterromdescription>
+	<name>Trivia Master (set 2)</name>
+	<setname>trvmstra</setname>
+	<rbf>TriviaMaster</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Enerdyne Technologies Inc.</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="A / Start 1,B / Start 2,C / Start 3,D / Start 4,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Select,Start,R,L"/>
+	<switches default="44" base="0" page_id="1" page_name="Switches">
+		<dip bits="0,1" name="Orientation" ids="Vertical,Horizontal,Vert 180,Horiz 180"/>
+		<dip bits="2" name="Turn for Players 2 and 4" ids="Off,On"/>
+		<dip bits="3" name="Show Correct Answer" ids="Yes,No"/>
+		<dip bits="4,5" name="Coinage" ids="1C/1C,2C/1C,1C/2C,Free Play"/>
+		<dip bits="6" name="Number of Questions" ids="5,7"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+	<rom index="0" zip="trvmstra.zip|trvmstr.zip" md5="none">
+		<!-- questions -->
+		<part name="enter_lo.u2" crc="a65b8f83"/>
+		<part name="enter_hi.u1" crc="caede447"/>
+		<part name="sports_lo.u4" crc="d5317b26"/>
+		<part name="sports_hi.u3" crc="9f706db2"/>
+		<part name="sex2_lo.u6" crc="b73f2e31"/>
+		<part name="sex2_hi.u5" crc="bf654110"/>
+		<part name="comic_lo.u8" crc="109bd359"/>
+		<part name="comic_hi.u7" crc="8e8b5f71"/>
+		<!-- program -->
+		<part name="ic30a.bin" crc="4c175c45" offset="0" length="0x1000"/>
+		<part name="ic28a.bin" crc="3a8ca87d" offset="0" length="0x1000"/>
+		<part name="ic26a.bin" crc="3c655400"/>
+		<!-- characters -->
+		<part name="ic44.bin" crc="dac8cff7"/>
+		<part name="ic46.bin" crc="a97ab879"/>
+		<part name="ic48.bin" crc="79952015"/>
+		<part name="ic50.bin" crc="f09da428"/>
+		<!-- colours: IC63 was not dumped, IC64 stands in for it as in MAME -->
+		<part name="ic64.bin" crc="e9915da8"/>
+		<part name="ic64.bin" crc="e9915da8"/>
+	</rom>
+</misterromdescription>

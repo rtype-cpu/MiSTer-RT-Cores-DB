@@ -1,0 +1,41 @@
+<misterromdescription>
+	<name>Commando (Sega)</name>
+	<setname>commsega</setname>
+	<rbf>commsega</rbf>
+	<mameversion>0276</mameversion>
+	<year>1983</year>
+	<manufacturer>Sega</manufacturer>
+	<category>Shooter</category>
+	<region>World</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>2</num_buttons>
+	<buttons names="Fire 1,Fire 2,Start 1P,Start 2P,Coin 1,Coin 2,Pause" default="A,B,Start,X,Select,R,L"/>
+	<switches default="FF,7F">
+		<dip name="Coin A" bits="10,12" ids="Free Play,2 Coins/3 Plays,1 Coin/3 Plays,1 Coin/2 Plays,4 Coins/1 Play,3 Coins/1 Play,2 Coins/1 Play,1 Coin/1 Play"/>
+		<dip name="Coin B" bits="0,2" ids="Free Play,2 Coins/3 Plays,1 Coin/3 Plays,1 Coin/2 Plays,4 Coins/1 Play,3 Coins/1 Play,2 Coins/1 Play,1 Coin/1 Play"/>
+		<dip name="Lives" bits="8,9" ids="6,5,4,3"/>
+		<dip name="Difficulty" bits="14" ids="Hard,Easy"/>
+		<dip name="Cabinet" bits="15" ids="Upright,Cocktail"/>
+		<dip name="Unknown (DSW1:4)" bits="3" ids="On,Off"/>
+		<dip name="Unused (DSW1:5)" bits="4" ids="On,Off"/>
+		<dip name="Unused (DSW1:6)" bits="5" ids="On,Off"/>
+		<dip name="Unused (DSW2:6)" bits="13" ids="On,Off"/>
+	</switches>
+	<rom index="0" zip="commsega.zip" md5="none">
+		<part name="csega1" crc="92de3405"/>
+		<part name="csega2" crc="f14e2f9a"/>
+		<part name="csega3" crc="941dbf48"/>
+		<part name="csega4" crc="e0ac69b4"/>
+		<part name="csega5" crc="bc56ebd0"/>
+		<part name="csega8" crc="588b4210"/>
+		<part name="csega7" crc="e8e374f9"/>
+		<part name="csega6" crc="cf07fd5e"/>
+		<part name="gg3.bpr" crc="ae7fd962"/>
+		<part name="gg2.bpr" crc="0b756e30"/>
+		<part name="gg1.bpr" crc="f69e585a"/>
+	</rom>
+</misterromdescription>

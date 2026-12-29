@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Trivia Master (set 4)</name>
+	<setname>trvmstrc</setname>
+	<rbf>TriviaMaster</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Enerdyne Technologies Inc.</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="A / Start 1,B / Start 2,C / Start 3,D / Start 4,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Select,Start,R,L"/>
+	<switches default="44" base="0" page_id="1" page_name="Switches">
+		<dip bits="0,1" name="Orientation" ids="Vertical,Horizontal,Vert 180,Horiz 180"/>
+		<dip bits="2" name="Turn for Players 2 and 4" ids="Off,On"/>
+		<dip bits="3" name="Show Correct Answer" ids="Yes,No"/>
+		<dip bits="4,5" name="Coinage" ids="1C/1C,2C/1C,1C/2C,Free Play"/>
+		<dip bits="6" name="Number of Questions" ids="5,7"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+	<rom index="0" zip="trvmstrc.zip|trvmstr.zip" md5="none">
+		<!-- questions -->
+		<part name="jaleco.2" crc="1ad4c446"/>
+		<part name="jaleco.1" crc="9c308849"/>
+		<part name="jaleco.4" crc="38dd45cd"/>
+		<part name="jaleco.3" crc="83b5465b"/>
+		<part name="jaleco.6" crc="4a2263a7"/>
+		<part name="jaleco.5" crc="bd31f382"/>
+		<part name="jaleco.8" crc="b73f2e31"/>
+		<part name="jaleco.7" crc="bf654110"/>
+		<!-- program -->
+		<part name="jaleco.30" crc="9a80c5a7"/>
+		<part name="jaleco.28" crc="70322d65"/>
+		<part name="jaleco.26" crc="3431a2ba"/>
+		<part repeat="0x1000">00</part>
+		<!-- characters -->
+		<part name="jaleco.44" crc="dac8cff7"/>
+		<part name="jaleco.46" crc="a97ab879"/>
+		<part name="jaleco.48" crc="79952015"/>
+		<part name="jaleco.50" crc="f09da428"/>
+		<!-- colours: IC63 was not dumped, IC64 stands in for it as in MAME -->
+		<part name="jaleco.64" crc="e9915da8"/>
+		<part name="jaleco.64" crc="e9915da8"/>
+	</rom>
+</misterromdescription>

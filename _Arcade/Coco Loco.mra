@@ -1,0 +1,36 @@
+<misterromdescription>
+	<name>Coco Loco</name>
+	<setname>cocoloco</setname>
+	<rbf>cocoloco</rbf>
+	<mameversion>0276</mameversion>
+	<year>1981</year>
+	<manufacturer>Petaco S.A.</manufacturer>
+	<category>Maze</category>
+	<region>Spain</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Players / Speed Up,Start,-,Coin 50 Pts,Coin 25 Pts,Pause" default="A,Start,Select,R,L"/>
+	<switches default="00,10">
+		<dip name="Player Speed" bits="0" ids="Fast,Slow"/>
+		<dip name="Monster Speed" bits="1" ids="Fast,Slow"/>
+		<dip name="Monsters Leave After" bits="2,3" ids="Long,Medium Long,Medium Short,Short"/>
+		<dip name="Coins" bits="8,9" ids="50p 2 Plays / 25p 1 Play,50p 4 / 25p 2,50p 3 / 25p 1 then 2,50p 5 / 25p 2 then 3"/>
+		<dip name="Extra Life" bits="10,11" ids="10000,15000,20000,30000"/>
+		<dip name="Lives" bits="12" ids="2,3"/>
+		<dip name="Monsters" bits="13" ids="4,5"/>
+		<dip name="Blue Monster Time" bits="14,15" ids="Long,Medium Long,Medium Short,Short"/>
+	</switches>
+	<rom index="0" zip="cocoloco.zip" md5="none">
+		<part name="coco1-c.b1" crc="f2a699a9"/>
+		<part name="coco1-d.b1" crc="08e00d09"/>
+		<part name="coco1-e.c1" crc="2adbf6ff"/>
+		<part name="coco1-f.c1" crc="2ada04a0"/>
+		<part name="coco1-g.e1" crc="454fbc8e"/>
+		<part name="coco1-h.e1" crc="b6d0ebea"/>
+	</rom>
+	<rom index="1"><part>00</part></rom>
+</misterromdescription>

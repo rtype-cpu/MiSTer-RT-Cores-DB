@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Stratovox (bootleg)</name>
+	<setname>stratvoxb</setname>
+	<parent>speakres</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1980</year>
+	<manufacturer>bootleg</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="20" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Replenish Astronauts" ids="No,Yes"/>
+		<dip bits="2,3" name="2 Attackers At Wave" ids="2,3,4,5"/>
+		<dip bits="4" name="Astronauts Kidnapped" ids="Less Often,More Often"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Voices" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="stratvoxb.zip|speakres.zip" md5="none">
+		<part name="j0-1" crc="93c78274"/>
+		<part name="j0-2" crc="93b2b02d"/>
+		<part name="j0-3" crc="655facb5"/>
+		<part name="j0-4" crc="b0927e3b"/>
+		<part name="j0-5" crc="9d2178d9"/>
+		<part name="j0-6" crc="79118ffc"/>
+		<part repeat="0x1000">FF</part>
+		<part name="b0-a" crc="4d333985"/>
+		<part name="j0-a" crc="3416a830"/>
+		<part repeat="0x1000">FF</part>
+		<part name="im5623.f12" crc="08793ef7"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

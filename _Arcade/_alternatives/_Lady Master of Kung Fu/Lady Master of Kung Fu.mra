@@ -1,0 +1,58 @@
+<misterromdescription>
+	<name>Lady Master of Kung Fu</name>
+	<setname>ladymstra</setname>
+	<parent>ladymstr</parent>
+	<mameversion>0289</mameversion>
+	<rbf>samurainihonichi</rbf>
+	<year>1985</year>
+	<manufacturer>Kaneko / Taito</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,B,Start,R,Select,,L,"></buttons>
+
+	<switches default="00,FC" base="0">
+		<dip bits="0,2" name="Coin A" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="3,5" name="Coin B" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="6" name="Freeze" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,9" name="Lives" ids="3,5,7,255"/>
+		<dip bits="10,11" name="Bonus Life" ids="None,50000,70000,90000"/>
+		<dip bits="12,13" name="Difficulty?" ids="0,1,2,3"/>
+		<dip bits="14" name="Demo Sounds" ids="Off,On"/>
+		<dip bits="15" name="Unknown 3" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="ladymstra.zip|ladymstr.zip" md5="none">
+		<part name="a49-01.3r" crc="8729e50e"/>
+		<part name="a49-02.3t" crc="b0a9020b"/>
+		<part name="a49-03.3v" crc="641c94ed"/>
+		<part name="a49-14.4e" crc="d83a3c02"/>
+		<part name="a49-15.4c" crc="d24ee5fd"/>
+		<part name="a49-13.4j" crc="7942bd7c"/>
+		<part repeat="0x2000">00</part>
+		<part name="a49-16.2j" crc="a7b077d4"/>
+		<part name="a49-17.2l" crc="1c04c087"/>
+		<part name="a49-18.2m" crc="f5ce3c45"/>
+		<part repeat="0xBD00">00</part>
+		<part name="a49-04.10a" crc="1fed96e6"/>
+		<part name="a49-04.10a" crc="1fed96e6"/>
+		<part name="a49-05.10c" crc="e0fce676"/>
+		<part name="a49-05.10c" crc="e0fce676"/>
+		<part name="a49-06.10d" crc="f895672e"/>
+		<part name="a49-06.10d" crc="f895672e"/>
+		<part repeat="0x4000">00</part>
+		<part name="a49-07.12h" crc="8c749828"/>
+		<part name="a49-08.12j" crc="03c10aed"/>
+		<part name="a49-09.12k" crc="f61316d2"/>
+		<part repeat="0x4000">00</part>
+		<part name="a49-10.11n" crc="a7a361ba"/>
+		<part repeat="0x1000">00</part>
+		<part name="a49-11.11q" crc="801902e3"/>
+		<part repeat="0x1000">00</part>
+		<part name="a49-12.11r" crc="cef75565"/>
+		<part repeat="0x1000">00</part>
+	</rom>
+</misterromdescription>

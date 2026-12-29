@@ -1,0 +1,41 @@
+<misterromdescription>
+	<name>Space Cyclone (Japan)</name>
+	<setname>scyclone</setname>
+	<mameversion>0276</mameversion>
+	<rbf>spacecyclone</rbf>
+	<year>1980</year>
+	<manufacturer>Taito Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Tilt,Pause" default="A,Start,R,Select,,L"></buttons>
+
+	<switches default="E5" base="0">
+		<dip bits="0,1" name="Lives" ids="2,3,4,5"/>
+		<dip bits="2" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="3" name="Disable Collision (buggy)" ids="Off,On"/>
+		<dip bits="4" name="Show Copyright Date" ids="On,Off"/>
+		<dip bits="5" name="Unknown 6" ids="On,Off"/>
+		<dip bits="6" name="Unknown 7" ids="On,Off"/>
+		<dip bits="7" name="Unknown 8" ids="On,Off"/>
+	</switches>
+
+	<rom index="0" zip="scyclone.zip" md5="none">
+		<part name="de07.1h.2716" crc="fa9c93a3"/>
+		<part name="de08.3h.2716" crc="bdff3e77"/>
+		<part name="de09.4h.2716" crc="eed05875"/>
+		<part name="de10.5h.2716" crc="71301be6"/>
+		<part name="de11.6h.2716" crc="d241db51"/>
+		<part name="de12.7h.2716" crc="208e3e9a"/>
+		<part name="de18.ic1.2716" crc="182a5c24"/>
+		<part name="de04.ic9.2716" crc="098269ac"/>
+		<part name="de05.ic14.2716" crc="878f68b2"/>
+		<part name="de06.ic19.2716" crc="0b1ead90"/>
+		<part name="de01.11c.2716" crc="bf770730"/>
+		<part name="de02.5b.82s137" crc="fe4b278c"/>
+		<part name="de15.3a.82s137" crc="c2816161"/>
+	</rom>
+</misterromdescription>

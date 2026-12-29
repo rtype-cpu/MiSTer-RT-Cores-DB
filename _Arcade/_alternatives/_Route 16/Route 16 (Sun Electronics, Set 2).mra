@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Route 16 (Sun Electronics, Set 2)</name>
+	<setname>route16d</setname>
+	<parent>route16</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1981</year>
+	<manufacturer>Sun Electronics</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Speed,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="A0" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Unused 2" ids="Off,On"/>
+		<dip bits="2" name="Unused 3" ids="Off,On"/>
+		<dip bits="3,4" name="Coinage" ids="1 Coin/1 Credit,1 Coin/1 Credit (same),1 Coin/2 Credits,1 Coin/2 Credits (same)"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Sounds" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="route16d.zip|route16.zip" md5="none">
+		<part name="a0.7.bin" crc="025a4f63"/>
+		<part name="a1.bin" crc="ab6117fa"/>
+		<part name="a2.8.bin" crc="5174f9ac"/>
+		<part name="a3.bin" crc="3ba19f10"/>
+		<part name="a4.bin" crc="1da34bde"/>
+		<part name="a5.bin" crc="74438cf5"/>
+		<part repeat="0x1000">FF</part>
+		<part name="b0.bin" crc="fef605f3"/>
+		<part name="b1.bin" crc="49f265fc"/>
+		<part name="b2.bin" crc="defc5797"/>
+		<part name="b3.bin" crc="88d94a66"/>
+		<part name="mb7052.61" crc="08793ef7"/>
+		<part name="mb7052.61" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

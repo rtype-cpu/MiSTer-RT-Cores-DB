@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Stratovox (Set 2)</name>
+	<setname>stratvoxa</setname>
+	<parent>speakres</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1980</year>
+	<manufacturer>Sun Electronics (Taito license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="20" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Replenish Astronauts" ids="No,Yes"/>
+		<dip bits="2,3" name="2 Attackers At Wave" ids="2,3,4,5"/>
+		<dip bits="4" name="Astronauts Kidnapped" ids="Less Often,More Often"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Voices" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="stratvoxa.zip|speakres.zip" md5="none">
+		<part name="sv-1" crc="bf4d582e"/>
+		<part name="sv-2" crc="16739dd4"/>
+		<part name="sv-3" crc="083c28de"/>
+		<part name="sv-4" crc="b0927e3b"/>
+		<part name="sv-5" crc="ccd25c4e"/>
+		<part name="sv-6" crc="07a907a7"/>
+		<part repeat="0x1000">FF</part>
+		<part name="sv-7" crc="4d333985"/>
+		<part name="sv-8" crc="9b2377e0"/>
+		<part repeat="0x1000">FF</part>
+		<part name="im5623.f12" crc="08793ef7"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

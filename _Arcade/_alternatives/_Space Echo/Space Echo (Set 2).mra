@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Space Echo (Set 2)</name>
+	<setname>spacecho2</setname>
+	<parent>speakres</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1980</year>
+	<manufacturer>bootleg (Gayton Games)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="20" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Replenish Astronauts" ids="Yes,No"/>
+		<dip bits="2,3" name="2 Attackers At Wave" ids="2,3,4,5"/>
+		<dip bits="4" name="Astronauts Kidnapped" ids="Less Often,More Often"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Voices" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>04</part></rom>
+	<rom index="0" zip="spacecho2.zip|speakres.zip" md5="none">
+		<part name="c11.5.6t" crc="90637f25"/>
+		<part name="c2.5t" crc="a5f0a34f"/>
+		<part name="c3.4.5t" crc="cbbb3acb"/>
+		<part name="c4.4t" crc="311050ca"/>
+		<part name="cb5.3t" crc="28943803"/>
+		<part name="cb6.2.3t" crc="851c9f28"/>
+		<part repeat="0x1000">FF</part>
+		<part name="cb7.5b" crc="db45689d"/>
+		<part repeat="0x800">FF</part>
+		<part name="cb9.4b" crc="1e074157"/>
+		<part name="cb10.3b" crc="d50a8b20"/>
+		<part name="mb7052.6m" crc="08793ef7"/>
+		<part name="mb7052.6m" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

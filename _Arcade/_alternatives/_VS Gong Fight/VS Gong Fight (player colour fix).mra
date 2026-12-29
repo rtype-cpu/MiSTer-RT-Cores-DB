@@ -1,0 +1,52 @@
+<misterromdescription>
+	<name>VS Gong Fight (player colour fix)</name>
+	<setname>vsgongf</setname>
+	<parent>vsgongf</parent>
+	<mameversion>0289</mameversion>
+	<rbf>samurainihonichi</rbf>
+	<year>1984</year>
+	<manufacturer>Kaneko</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (simultaneous)</players>
+	<joystick>8-way</joystick>
+	<buttons names="Button 1,Button 2,Start 1P,Start 2P,Coin,Service,Pause,Coin 2" default="A,B,Start,R,Select,,L,"></buttons>
+
+	<switches default="00,00" base="0">
+		<dip bits="0,2" name="Coin A" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="3,5" name="Coin B" ids="1C/1C,1C/2C,1C/3C,1C/6C,2C/1C,2C/3C,3C/1C,6C/1C"/>
+		<dip bits="6" name="Freeze" ids="Off,On"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,9" name="Lives" ids="3,5,7,255"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="vsgongf.zip" md5="none">
+		<part name="1.5a" crc="2c056dee"/>
+		<part name="2" crc="1a634daf"/>
+		<part name="3.5d" crc="5ac16861"/>
+		<part name="4.5f" crc="1d1baf7b"/>
+		<part repeat="0x4000">00</part>
+		<part name="6.5n" crc="785b9000"/>
+		<part name="5.5l" crc="76dbfde9"/>
+		<part repeat="0x4000">00</part>
+		<part name="clr.6s" crc="578bfbea"/>
+		<part name="clr.6r" crc="3ec00739"/>
+		<part name="clr.6p" crc="0e4fd17a"/>
+		<part repeat="0x1BD00">00</part>
+		<part name="13.15j" crc="a2451a31"/>
+		<part name="13.15j" crc="a2451a31"/>
+		<part name="14.15h" crc="b387403e"/>
+		<part name="14.15h" crc="b387403e"/>
+		<part name="15.15f" crc="0e649334"/>
+		<part name="15.15f" crc="0e649334"/>
+		<part repeat="0x4000">00</part>
+		<part name="7.6f" crc="6ec68692"/>
+		<part name="7.6f" crc="6ec68692"/>
+		<part name="8.7f" crc="afba16c8"/>
+		<part name="8.7f" crc="afba16c8"/>
+		<part name="9.8f" crc="536bf710"/>
+		<part name="9.8f" crc="536bf710"/>
+		<patch offset="0x2DFD">00</patch>
+	</rom>
+</misterromdescription>

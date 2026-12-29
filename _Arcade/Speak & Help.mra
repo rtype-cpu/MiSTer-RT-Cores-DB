@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Speak &amp; Help</name>
+	<setname>speakhlp</setname>
+	<parent>speakres</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1980</year>
+	<manufacturer>bootleg</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="20" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Replenish Astronauts" ids="Yes,No"/>
+		<dip bits="2,3" name="2 Attackers At Wave" ids="2,3,4,5"/>
+		<dip bits="4" name="Astronauts Kidnapped" ids="Less Often,More Often"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Voices" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>04</part></rom>
+	<rom index="0" zip="speakhlp.zip|speakres.zip" md5="none">
+		<part name="b1.56t" crc="ce009d85"/>
+		<part name="b2.5t" crc="935219f1"/>
+		<part name="b3.45t" crc="083c28de"/>
+		<part name="b4.4t" crc="b0927e3b"/>
+		<part name="b5.3t" crc="ccd25c4e"/>
+		<part name="b6.23t" crc="a657dd4b"/>
+		<part repeat="0x1000">FF</part>
+		<part name="b07.5b" crc="c9317d91"/>
+		<part repeat="0x800">FF</part>
+		<part name="b09.4b" crc="29310c32"/>
+		<part name="b010.3b" crc="4d567bc9"/>
+		<part name="prom.6m" crc="08793ef7"/>
+		<part name="prom.6m" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

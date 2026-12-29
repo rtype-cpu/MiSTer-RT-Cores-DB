@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Trivia Master (set 1)</name>
+	<setname>trvmstr</setname>
+	<rbf>TriviaMaster</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>Enerdyne Technologies Inc.</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="A / Start 1,B / Start 2,C / Start 3,D / Start 4,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Select,Start,R,L"/>
+	<switches default="44" base="0" page_id="1" page_name="Switches">
+		<dip bits="0,1" name="Orientation" ids="Vertical,Horizontal,Vert 180,Horiz 180"/>
+		<dip bits="2" name="Turn for Players 2 and 4" ids="Off,On"/>
+		<dip bits="3" name="Show Correct Answer" ids="Yes,No"/>
+		<dip bits="4,5" name="Coinage" ids="1C/1C,2C/1C,1C/2C,Free Play"/>
+		<dip bits="6" name="Number of Questions" ids="5,7"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+	<rom index="0" zip="trvmstr.zip" md5="none">
+		<!-- questions -->
+		<part name="sport_lo.u2" crc="24f30489"/>
+		<part name="sport_hi.u1" crc="d64a7480"/>
+		<part name="etain_lo.u4" crc="a2af9709"/>
+		<part name="etain_hi.u3" crc="82a60dea"/>
+		<part name="sex_lo.u6" crc="f2ecfa88"/>
+		<part name="sex_hi.u5" crc="de4a6c4b"/>
+		<part name="scien_lo.u8" crc="01a01ff1"/>
+		<part name="scien_hi.u7" crc="0bc68078"/>
+		<!-- program -->
+		<part name="ic30.bin" crc="4ccd0537"/>
+		<part name="ic28.bin" crc="782a2b8c"/>
+		<part name="ic26.bin" crc="1362010a"/>
+		<part repeat="0x1000">00</part>
+		<!-- characters -->
+		<part name="ic44.bin" crc="dac8cff7"/>
+		<part name="ic46.bin" crc="a97ab879"/>
+		<part name="ic48.bin" crc="79952015"/>
+		<part name="ic50.bin" crc="f09da428"/>
+		<!-- colours: IC63 was not dumped, IC64 stands in for it as in MAME -->
+		<part name="ic64.bin" crc="e9915da8"/>
+		<part name="ic64.bin" crc="e9915da8"/>
+	</rom>
+</misterromdescription>

@@ -30,6 +30,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | msjiken | Mahjong Satsujin Jiken, Telephone Mahjong | 1988 | [MahjongSatsujinJiken](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MahjongSatsujinJiken) |
 | QuizPunch | Quiz Punch, Quiz Punch 2 | 1988 | [QuizPunch](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/QuizPunch) |
 | SuperFreeKick | Hec's Spinkick, Super Free Kick | 1988 | [SuperFreeKick](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperFreeKick) |
+| CityBomber | City Bomber | 1987 | [CityBomber](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CityBomber) |
 | CedarMagnet | A Day In Space, War Mission | 1987 | [CedarMagnet](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CedarMagnet) |
 | TheDeep | Run Deep, The Deep | 1987 | [TheDeep](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TheDeep) |
 | Hyhoo | Hayaoshi Taisen Quiz Hyhoo, Hayaoshi Taisen Quiz Hyhoo 2 | 1987 | [Hyhoo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Hyhoo) |
@@ -46,6 +47,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | MightyGuy | Mighty Guy | 1986 | [MightyGuy](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MightyGuy) |
 | PanicRoad | Panic Road | 1986 | [PanicRoad](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/PanicRoad) |
 | predators | The Predators | 1986 | [ThePredators](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ThePredators) |
+| SamuraiNihonIchi | Go Go Mr. Yamaguchi, Lady Master of Kung Fu, Mission 660, Nunchackun, Ring Fighter, Samurai Nihon-Ichi, The 26th Z, The Alphax Z, VS Gong Fight | 1984 to 1986 | [SamuraiNihonIchi](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SamuraiNihonIchi) |
 | Chanbara | Chanbara | 1985 | [Chanbara](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Chanbara) |
 | cntsteer | Counter Steer | 1985 | [CounterSteer](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CounterSteer) |
 | FieldCombat | Field Combat | 1985 | [FieldCombat](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FieldCombat) |
@@ -56,6 +58,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | SuperWing | Super Wing | 1985 | [SuperWing](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperWing) |
 | TankBusters | Tank Busters | 1985 | [TankBusters](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TankBusters) |
 | TriviaWhiz | Trivia Whiz, Trivia Whiz Edition 2, Trivia Whiz Edition 3 | 1985 | [TriviaWhiz](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriviaWhiz) |
+| TriviaMaster | Trivia Genius, Trivia Master | 1985 | [TriviaMaster](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriviaMaster) |
 | ChineseHero | Chinese Hero, Chinese Heroe, Dynamic Ski | 1984 | [ChineseHero](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChineseHero) |
 | ddayjaleco | D-Day (Jaleco) | 1984 | [DDay](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DDay) |
 | Equites | Equites, Bull Fighter, Gekisou, The Koukou Yakyuu | 1984 | [Equites](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Equites) |
@@ -64,12 +67,15 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | TaxiDriver | Taxi Driver | 1984 | [TaxiDriver](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TaxiDriver) |
 | Jantotsu | 4nin-uchi Mahjong Jantotsu | 1983 | [Jantotsu](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Jantotsu) |
 | CarJamboree | Car Jamboree | 1983 | [CarJamboree](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CarJamboree) |
+| commsega | Commando | 1983 | [CommandoSega](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CommandoSega) |
 | CosmicChasm | Cosmic Chasm | 1983 | [CosmicChasm](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CosmicChasm) |
 | Daifugo | Daifugo | 1983 | [Daifugo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Daifugo) |
+| FightingRoller | Fighting Roller, Roller Aces | 1983 | [FightingRoller](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FightingRoller) |
 | FlipperJack | Flipper Jack | 1983 | [FlipperJack](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FlipperJack) |
 | Joinem | Joinem, Lover Boy, Super Triv, Uncle Poo | 1983 | [Joinem](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Joinem) |
 | JoshiVolleyball | Joshi Volleyball | 1983 | [JoshiVolleyball](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JoshiVolleyball) |
 | JoyfulRoad | Joyful Road, Munch Mobile | 1983 | [JoyfulRoad](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/JoyfulRoad) |
+| Mouser | Mouser | 1983 | [Mouser](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Mouser) |
 | Popper | Popper | 1983 | [Popper](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Popper) |
 | StuntAir | Stunt Air | 1983 | [StuntAir](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/StuntAir) |
 | SuperRider | Super Rider | 1983 | [SuperRider](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperRider) |
@@ -90,12 +96,15 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | Wiping | Alone Shettle Crew, Fire Battle, Rug Rats, Wiping | 1982 | [Wiping](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Wiping) |
 | ProGolf | 18 Holes Pro Golf | 1981 | [ProGolf](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ProGolf) |
 | BlackHoleEFG | Black Hole | 1981 | [BlackHoleEFG](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BlackHoleEFG) |
+| CocoLoco | Coco Doble, Coco Loco | 1981 | [CocoLoco](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/CocoLoco) |
 | ElFinDelTiempo | El Fin Del Tiempo | 1981 | [ElFinDelTiempo](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ElFinDelTiempo) |
 | Ron2 | Futari Mahjong Ron II | 1981 | [Ron2](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Ron2) |
 | Gomoku | Gomoku Narabe Renju | 1981 | [Gomoku](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Gomoku) |
 | GrandChampion | Grand Champion | 1981 | [GrandChampion](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/GrandChampion) |
+| TheHand | Got-Ya, The Hand | 1981 | [TheHand](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TheHand) |
 | ImolaGP | Imola Grand Prix | 1981 | [ImolaGP](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ImolaGP) |
 | marinedt | Marine Date | 1981 | [MarineDate](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MarineDate) |
+| Route16 | Route 16, Speak & Rescue, Route X, Space Echo, Speak & Help, Stratovox | 1980 and 1981 | [Route16](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Route16) |
 | SpaceBugger | Space Bugger | 1981 | [SpaceBugger](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceBugger) |
 | SuperTank | Super Tank | 1981 | [SuperTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SuperTank) |
 | TunnelHunt | Tunnel Hunt | 1981 | [TunnelHunt](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TunnelHunt) |
@@ -107,6 +116,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | MadAlien | Mad Alien | 1980 | [MadAlien](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MadAlien) |
 | Quasar | Quasar | 1980 | [Quasar](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Quasar) |
 | R2DTank | R2D Tank | 1980 | [R2DTank](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/R2DTank) |
+| SpaceCyclone | Space Cyclone | 1980 | [SpaceCyclone](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceCyclone) |
 | SpaceForce | Meteoroids, Meteors, Space Force | 1980 | [SpaceForce](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/SpaceForce) |
 | BeamInvader | Beam Invader, CTA Invader, Dora-chan, Pacom Invader, World Invader | 1979 | [BeamInvader](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BeamInvader) |
 | Dai3Wakusei | Dai 3 Wakusei, Runaway, Warp-1 | 1979 | [Dai3Wakusei](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Dai3Wakusei) |

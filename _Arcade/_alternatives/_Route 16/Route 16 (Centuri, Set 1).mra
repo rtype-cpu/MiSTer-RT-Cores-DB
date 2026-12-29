@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Route 16 (Centuri, Set 1)</name>
+	<setname>route16a</setname>
+	<parent>route16</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1981</year>
+	<manufacturer>Sun Electronics / Tehkan (Centuri license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Speed,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="A0" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Unused 2" ids="Off,On"/>
+		<dip bits="2" name="Unused 3" ids="Off,On"/>
+		<dip bits="3,4" name="Coinage" ids="1 Coin/1 Credit,1 Coin/1 Credit (same),1 Coin/2 Credits,1 Coin/2 Credits (same)"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Sounds" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="route16a.zip|route16.zip" md5="none">
+		<part name="tvg54.a0" crc="aef9ffc1"/>
+		<part name="tvg55.a1" crc="389bc077"/>
+		<part name="tvg56.a2" crc="1065a468"/>
+		<part name="tvg57.a3" crc="0b1987f3"/>
+		<part name="tvg58.a4" crc="f67d853a"/>
+		<part name="tvg59.a5" crc="d85cf758"/>
+		<part repeat="0x1000">FF</part>
+		<part name="tvg60.b0" crc="0f9588a7"/>
+		<part name="tvg61.b1" crc="2b326cf9"/>
+		<part name="tvg62.b2" crc="529cad13"/>
+		<part name="tvg63.b3" crc="3bd8b899"/>
+		<part name="mb7052.61" crc="08793ef7"/>
+		<part name="mb7052.61" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

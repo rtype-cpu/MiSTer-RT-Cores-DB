@@ -1,0 +1,39 @@
+<misterromdescription>
+	<name>Coco Loco (Recel)</name>
+	<setname>cocolocoa</setname>
+	<rbf>cocoloco</rbf>
+	<mameversion>0276</mameversion>
+	<year>1981</year>
+	<manufacturer>Recel S.A.</manufacturer>
+	<category>Maze</category>
+	<region>Spain</region>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Players / Speed Up,Start,-,Coin 50 Pts,Coin 25 Pts,Pause" default="A,Start,Select,R,L"/>
+	<switches default="80,10">
+		<dip name="Player Speed" bits="0" ids="Fast,Slow"/>
+		<dip name="Monster Speed" bits="1" ids="Fast,Slow"/>
+		<dip name="Monsters Leave After" bits="2,3" ids="Long,Medium Long,Medium Short,Short"/>
+		<dip name="Coin 50 Pts" bits="4,5" ids="2 Plays,3 Plays,4 Plays,5 Plays"/>
+		<dip name="Coin 50 Pts Bonus" bits="6" ids="None,1 Play per 2 Coins"/>
+		<dip name="Background Sound" bits="7" ids="Off,On"/>
+		<dip name="Coin 25 Pts" bits="8,9" ids="1 Play,2 Coins 1 Play,1 then 2 Plays,2 Coins 2 Plays"/>
+		<dip name="Extra Life" bits="10,11" ids="10000,15000,20000,30000"/>
+		<dip name="Lives" bits="12" ids="2,3"/>
+		<dip name="Monsters" bits="13" ids="4,5"/>
+		<dip name="Blue Monster Time" bits="14,15" ids="Long,Medium Long,Medium Short,Short"/>
+	</switches>
+	<rom index="0" zip="cocolocoa.zip|cocoloco.zip" md5="none">
+		<part name="coco1-c1.b1" crc="bac1df7f"/>
+		<part name="coco1-d1.bc1" crc="f5a3754e"/>
+		<part name="coco1-e1.c1" crc="0dd5abbf"/>
+		<part name="coco1-f1.d1" crc="5afb8f77"/>
+		<part name="coco1-g1.de1" crc="481616ce"/>
+		<part name="coco1-h1.e1" crc="16613f90"/>
+	</rom>
+	<rom index="1"><part>00</part></rom>
+</misterromdescription>

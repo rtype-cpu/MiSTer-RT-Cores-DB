@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Route 16 (Centuri, Set 2)</name>
+	<setname>route16b</setname>
+	<parent>route16</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1981</year>
+	<manufacturer>Sun Electronics / Tehkan (Centuri license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Speed,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="A0" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Unused 2" ids="Off,On"/>
+		<dip bits="2" name="Unused 3" ids="Off,On"/>
+		<dip bits="3,4" name="Coinage" ids="1 Coin/1 Credit,2 Coins/1 Credit,1 Coin/2 Credits,2 Coins/1 Credit (same)"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Sounds" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="route16b.zip|route16.zip" md5="none">
+		<part name="vg-54" crc="0c966319"/>
+		<part name="vg-55" crc="a6a8c212"/>
+		<part name="vg-56" crc="5c74406a"/>
+		<part name="vg-57" crc="313e68ab"/>
+		<part name="vg-58" crc="40824e3c"/>
+		<part name="vg-59" crc="9313d2c2"/>
+		<part repeat="0x1000">FF</part>
+		<part name="route16.b0" crc="0f9588a7"/>
+		<part name="vg-61" crc="b216c88c"/>
+		<part name="route16.b2" crc="529cad13"/>
+		<part name="route16.b3" crc="3bd8b899"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

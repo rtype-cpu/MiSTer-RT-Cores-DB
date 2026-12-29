@@ -1,0 +1,44 @@
+<misterromdescription>
+	<name>Route X (bootleg, Set 2)</name>
+	<setname>routexa</setname>
+	<parent>route16</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1981</year>
+	<manufacturer>bootleg</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Speed,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="A0" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Unused 2" ids="Off,On"/>
+		<dip bits="2" name="Unused 3" ids="Off,On"/>
+		<dip bits="3,4" name="Coinage" ids="1 Coin/1 Credit,2 Coins/1 Credit,1 Coin/2 Credits,2 Coins/1 Credit (same)"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Sounds" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="routexa.zip|route16.zip" md5="none">
+		<part name="r1.bin" crc="78c819c8"/>
+		<part name="r2.bin" crc="3ec52fe5"/>
+		<part name="r3.bin" crc="a8e92871"/>
+		<part name="r4.bin" crc="a0fc9fc5"/>
+		<part name="r5.bin" crc="2fef7653"/>
+		<part name="r6.bin" crc="a39ef648"/>
+		<part name="r7.bin" crc="2aeb3102"/>
+		<part repeat="0x800">FF</part>
+		<part name="r8.bin" crc="fef605f3"/>
+		<part name="r9.bin" crc="d0d6c189"/>
+		<part name="r10.bin" crc="defc5797"/>
+		<part name="r11.bin" crc="88d94a66"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

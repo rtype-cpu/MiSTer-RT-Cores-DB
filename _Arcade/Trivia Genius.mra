@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>Trivia Genius</name>
+	<setname>trvgns</setname>
+	<rbf>TriviaMaster</rbf>
+	<mameversion>0276</mameversion>
+	<year>1985</year>
+	<manufacturer>bootleg</manufacturer>
+	<category>Quiz</category>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<resolution>15kHz</resolution>
+	<players>4 (alternating)</players>
+	<num_buttons>4</num_buttons>
+	<buttons names="A / Start 1,B / Start 2,C / Start 3,D / Start 4,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Select,Start,R,L"/>
+	<switches default="44" base="0" page_id="1" page_name="Switches">
+		<dip bits="0,1" name="Orientation" ids="Vertical,Horizontal,Vert 180,Horiz 180"/>
+		<dip bits="2" name="Turn for Players 2 and 4" ids="Off,On"/>
+		<dip bits="3" name="Show Correct Answer" ids="Yes,No"/>
+		<dip bits="4,5" name="Coinage" ids="1C/1C,2C/1C,1C/2C,Free Play"/>
+		<dip bits="6" name="Number of Questions" ids="5,7"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+	<rom index="0" zip="trvgns.zip|trvmstr.zip" md5="none">
+		<!-- questions -->
+		<part name="trvgns.u2" crc="109bd359"/>
+		<part name="trvgns.u1" crc="8e8b5f71"/>
+		<part name="trvgns.u4" crc="b73f2e31"/>
+		<part name="trvgns.u3" crc="bf654110"/>
+		<part name="trvgns.u6" crc="4a2263a7"/>
+		<part name="trvgns.u5" crc="bd31f382"/>
+		<part name="trvgns.u8" crc="dbfce45f"/>
+		<part name="trvgns.u7" crc="c8f5a02d"/>
+		<!-- program -->
+		<part name="trvgns.30" crc="a17f172c"/>
+		<part name="trvgns.28" crc="681a1bff"/>
+		<part name="trvgns.26" crc="5b4068b8"/>
+		<part repeat="0x1000">00</part>
+		<!-- characters -->
+		<part name="trvgns.44" crc="cd67f2cb"/>
+		<part name="trvgns.46" crc="f4021941"/>
+		<part name="trvgns.48" crc="6d05845e"/>
+		<part name="trvgns.50" crc="ac292be8"/>
+		<!-- colours IC63, IC64 -->
+		<part name="82s129.ic63.bin" crc="8ab6076a"/>
+		<part name="82s129.ic64.bin" crc="c766c54a"/>
+	</rom>
+</misterromdescription>

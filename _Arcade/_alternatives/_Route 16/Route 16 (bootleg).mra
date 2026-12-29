@@ -1,0 +1,43 @@
+<misterromdescription>
+	<name>Route 16 (bootleg)</name>
+	<setname>route16bl</setname>
+	<parent>route16</parent>
+	<mameversion>0276</mameversion>
+	<rbf>route16</rbf>
+	<year>1981</year>
+	<manufacturer>bootleg (Leisure and Allied)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>4-way</joystick>
+	<num_buttons>1</num_buttons>
+	<buttons names="Speed,Start 1P,Start 2P,Coin,Service,Pause" default="A,Start,R,Select,X,L"></buttons>
+
+	<switches default="A0" base="0">
+		<dip bits="0" name="Lives" ids="3,5"/>
+		<dip bits="1" name="Unused 2" ids="Off,On"/>
+		<dip bits="2" name="Unused 3" ids="Off,On"/>
+		<dip bits="3,4" name="Coinage" ids="1 Coin/1 Credit,2 Coins/1 Credit,1 Coin/2 Credits,2 Coins/1 Credit (same)"/>
+		<dip bits="5" name="Cabinet" ids="Cocktail,Upright"/>
+		<dip bits="6" name="Flip Screen" ids="Off,On"/>
+		<dip bits="7" name="Demo Sounds" ids="Off,On"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="route16bl.zip|route16.zip" md5="none">
+		<part name="rt16.0" crc="b1f0f636"/>
+		<part name="rt16.1" crc="3ec52fe5"/>
+		<part name="rt16.2" crc="a8e92871"/>
+		<part name="rt16.3" crc="a0fc9fc5"/>
+		<part name="rt16.4" crc="6dcaf8c4"/>
+		<part name="rt16.5" crc="63d7b05b"/>
+		<part repeat="0x1000">FF</part>
+		<part name="rt16.6" crc="fef605f3"/>
+		<part name="rt16.7" crc="d0d6c189"/>
+		<part name="rt16.8" crc="defc5797"/>
+		<part name="rt16.9" crc="88d94a66"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+		<part name="im5623.f12" crc="08793ef7"/>
+	</rom>
+</misterromdescription>

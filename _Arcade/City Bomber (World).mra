@@ -1,0 +1,51 @@
+<misterromdescription>
+	<name>City Bomber (World)</name>
+	<setname>citybomb</setname>
+	<mameversion>0276</mameversion>
+	<rbf>CityBomber</rbf>
+	<year>1987</year>
+	<manufacturer>Konami</manufacturer>
+	<category>Driving / Shooter</category>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>8-way</joystick>
+	<special_controls>steering wheel, pedal</special_controls>
+	<num_buttons>3</num_buttons>
+	<buttons names="Shoot,Jump,Brake,Start 1,Start 2,Coin 1,Coin 2,Service,Gas (wheel mode),Pause" default="A,B,X,Start,R3,Select,L3,L,R,Y"></buttons>
+
+	<switches default="FF,53,0E" base="0">
+		<dip bits="0,3" name="Coin A" ids="Free Play,4 Coins/3 Credits,4 Coins/1 Credit,3 Coins/4 Credits,3 Coins/2 Credits,3 Coins/1 Credit,2 Coins/5 Credits,2 Coins/3 Credits,2 Coins/1 Credit,1 Coin/7 Credits,1 Coin/6 Credits,1 Coin/5 Credits,1 Coin/4 Credits,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="4,7" name="Coin B" ids="Invalid,4 Coins/3 Credits,4 Coins/1 Credit,3 Coins/4 Credits,3 Coins/2 Credits,3 Coins/1 Credit,2 Coins/5 Credits,2 Coins/3 Credits,2 Coins/1 Credit,1 Coin/7 Credits,1 Coin/6 Credits,1 Coin/5 Credits,1 Coin/4 Credits,1 Coin/3 Credits,1 Coin/2 Credits,1 Coin/1 Credit"/>
+		<dip bits="10" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="11,12" name="Qualify" ids="Very Short,Short,Normal,Long"/>
+		<dip bits="13,14" name="Difficulty" ids="Hardest,Hard,Normal,Easy"/>
+		<dip bits="15" name="Demo Sounds" ids="On,Off"/>
+		<dip bits="16" name="Flip Screen" ids="Off,On"/>
+		<dip bits="17" name="Upright Controls" ids="Dual,Single"/>
+		<dip bits="18" name="Service Mode" ids="On,Off"/>
+		<dip bits="19" name="Device Type" ids="Handle (wheel),Joystick"/>
+	</switches>
+
+	<rom index="0" zip="citybomb.zip" md5="none">
+		<interleave output="16">
+			<part name="787-g10.15k" crc="26207530" map="01"/>
+			<part name="787-g09.15h" crc="ce7de262" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="787-g08.15f" crc="6242ef35" map="01"/>
+			<part name="787-g07.15d" crc="21be5e9e" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="787-e06.14f" crc="c251154a" map="01"/>
+			<part name="787-e05.14d" crc="0781e22d" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="787-g04.13f" crc="137cf39f" map="01"/>
+			<part name="787-g03.13d" crc="0cc704dc" map="10"/>
+		</interleave>
+		<part name="787-e02.4h" crc="f4591e46"/>
+		<part name="787-e01.1k" crc="edc34d01"/>
+	</rom>
+</misterromdescription>
