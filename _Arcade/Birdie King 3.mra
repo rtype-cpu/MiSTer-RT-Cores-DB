@@ -1,0 +1,63 @@
+<misterromdescription>
+	<name>Birdie King 3</name>
+	<setname>bking3</setname>
+	<parent>bking3</parent>
+	<mameversion>0289</mameversion>
+	<rbf>birdieking</rbf>
+	<year>1984</year>
+	<manufacturer>Taito Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>trackball</joystick>
+	<num_buttons>0</num_buttons>
+	<buttons names="Start 1P,Start 2P,Coin,Service,Tilt,Pause,Coin 2" default="Start,R,Select,-,-,-,-"></buttons>
+
+	<switches default="7E,00,7B" base="0">
+		<dip bits="0" name="Holes: Par to -3" ids="0-1-2-3,1-2-3-4"/>
+		<dip bits="1" name="Holes for Hole-in-One" ids="3,9"/>
+		<dip bits="2" name="Free Play" ids="On,Off"/>
+		<dip bits="3,4" name="Holes Per Play" ids="3,4,5,9" values="3,1,2,0"/>
+		<dip bits="5" name="3 Under Par Text" ids="DBL.EAGLE,ALBATROSS"/>
+		<dip bits="6" name="Flip Screen" ids="On,Off"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,11" name="Coin 1" ids="1c/1cr,1c/2cr,1c/3cr,1c/4cr,1c/5cr,1c/6cr,1c/7cr,1c/8cr,2c/1cr,3c/1cr,4c/1cr,5c/1cr,6c/1cr,7c/1cr,8c/1cr,9c/1cr"/>
+		<dip bits="12,15" name="Coin 2" ids="1c/1cr,1c/2cr,1c/3cr,1c/4cr,1c/5cr,1c/6cr,1c/7cr,1c/8cr,2c/1cr,3c/1cr,4c/1cr,5c/1cr,6c/1cr,7c/1cr,8c/1cr,9c/1cr"/>
+		<dip bits="16" name="Crow" ids="Off,On"/>
+		<dip bits="17,18" name="Crow Flight Pattern" ids="1,2,3,4"/>
+		<dip bits="19" name="Bonus Hole Prize" ids="4-3-2-1,3-2-1"/>
+		<dip bits="20" name="Coin Display" ids="Off,On"/>
+		<dip bits="21" name="Year Display" ids="Off,On"/>
+		<dip bits="22" name="Check" ids="Check,Normal"/>
+		<dip bits="23" name="Coin System" ids="1 Way,2 Way"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="bking3.zip" md5="none">
+		<part name="a24-04.13f" crc="a0c319a6"/>
+		<part name="a24-05.11f" crc="fedc9b4a"/>
+		<part name="a24-06.10f" crc="6a116ebf"/>
+		<part name="a24-07.8f" crc="75a74d2d"/>
+		<part name="a24-08.7f" crc="9fe07cf9"/>
+		<part name="a24-09.5f" crc="51545ced"/>
+		<part name="a24-10.4f" crc="a86b3e62"/>
+		<part name="a24-11.2f" crc="b39db430"/>
+		<part name="a24-18.4f" crc="fa3bfa98"/>
+		<part name="a24-19.4d" crc="817f9c2a"/>
+		<part name="a24-20.4b" crc="0e9e16d6"/>
+		<part name="a24-21.25" crc="3106fcac"/>
+		<part name="a24-12.5a" crc="c5fe4817"/>
+		<part name="a24-13.7a" crc="728bac57"/>
+		<part name="a24-14.8a" crc="63cd0009"/>
+		<part name="a24-15.10a" crc="590275d0"/>
+		<part name="a24-16.11a" crc="728d069e"/>
+		<part name="a24-17.13a" crc="4c04c4f2"/>
+		<part name="a24-02.10e" crc="8560da46"/>
+		<part name="a24-01.7e" crc="369c01e1"/>
+		<part name="a24-01.9e" crc="369c01e1"/>
+		<part name="a24_22.ic17" crc="27c497d5"/>
+		<part name="a24_03.2d" crc="599a6cbe"/>
+		<part name="82s123.2c" crc="4cb5bd32"/>
+	</rom>
+</misterromdescription>

@@ -60,6 +60,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | TankBusters | Tank Busters | 1985 | [TankBusters](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TankBusters) |
 | TriviaWhiz | Trivia Whiz, Trivia Whiz Edition 2, Trivia Whiz Edition 3 | 1985 | [TriviaWhiz](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriviaWhiz) |
 | TriviaMaster | Trivia Genius, Trivia Master | 1985 | [TriviaMaster](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/TriviaMaster) |
+| BirdieKing | Birdie King 2, Birdie King 3, Birdie King | 1982 to 1984 | [BirdieKing](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/BirdieKing) |
 | ChineseHero | Chinese Hero, Chinese Heroe, Dynamic Ski | 1984 | [ChineseHero](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/ChineseHero) |
 | ddayjaleco | D-Day (Jaleco) | 1984 | [DDay](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/DDay) |
 | Equites | Equites, Bull Fighter, Gekisou, The Koukou Yakyuu | 1984 | [Equites](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/Equites) |

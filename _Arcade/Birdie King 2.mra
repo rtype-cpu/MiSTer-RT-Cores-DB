@@ -1,0 +1,61 @@
+<misterromdescription>
+	<name>Birdie King 2</name>
+	<setname>bking2</setname>
+	<parent>bking2</parent>
+	<mameversion>0289</mameversion>
+	<rbf>birdieking</rbf>
+	<year>1983</year>
+	<manufacturer>Taito Corporation</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<flip>yes</flip>
+	<players>2 (alternating)</players>
+	<joystick>trackball</joystick>
+	<num_buttons>0</num_buttons>
+	<buttons names="Start 1P,Start 2P,Coin,Service,Tilt,Pause,Coin 2" default="Start,R,Select,-,-,-,-"></buttons>
+
+	<switches default="7E,00,7B" base="0">
+		<dip bits="0" name="Holes: Par to -3" ids="0-1-2-3,1-2-3-4"/>
+		<dip bits="1" name="Holes for Hole-in-One" ids="3,9"/>
+		<dip bits="2" name="Free Play" ids="On,Off"/>
+		<dip bits="3,4" name="Holes Per Play" ids="3,4,5,9" values="3,1,2,0"/>
+		<dip bits="6" name="Flip Screen" ids="On,Off"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+		<dip bits="8,11" name="Coin 1" ids="1c/1cr,1c/2cr,1c/3cr,1c/4cr,1c/5cr,1c/6cr,1c/7cr,1c/8cr,2c/1cr,3c/1cr,4c/1cr,5c/1cr,6c/1cr,7c/1cr,8c/1cr,9c/1cr"/>
+		<dip bits="12,15" name="Coin 2" ids="1c/1cr,1c/2cr,1c/3cr,1c/4cr,1c/5cr,1c/6cr,1c/7cr,1c/8cr,2c/1cr,3c/1cr,4c/1cr,5c/1cr,6c/1cr,7c/1cr,8c/1cr,9c/1cr"/>
+		<dip bits="16" name="Crow" ids="Off,On"/>
+		<dip bits="17,18" name="Crow Flight Pattern" ids="1,2,3,4"/>
+		<dip bits="20" name="Coin Display" ids="Off,On"/>
+		<dip bits="21" name="Year Display" ids="Off,On"/>
+		<dip bits="22" name="Check" ids="Check,Normal"/>
+		<dip bits="23" name="Coin System" ids="1 Way,2 Way"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="bking2.zip" md5="none">
+		<part name="ad6_01.13f" crc="078ada3f"/>
+		<part name="ad6_02.11f" crc="c37d110a"/>
+		<part name="ad6_03.10f" crc="2ba5c681"/>
+		<part name="ad6_04.8f" crc="8fad54e8"/>
+		<part name="ad6_05.7f" crc="b4de6b58"/>
+		<part name="ad6_06.5f" crc="9ac43b87"/>
+		<part name="ad6_07.4f" crc="b3ed40b7"/>
+		<part name="ad6_08.2f" crc="8fddb2e8"/>
+		<part name="ad6_15.4f" crc="f045d0fe"/>
+		<part name="ad6_16.4d" crc="92d50410"/>
+		<part repeat="0x1000">FF</part>
+		<part repeat="0x1000">FF</part>
+		<part name="ad6_14.5a" crc="52636a94"/>
+		<part name="ad6_13.7a" crc="6b9e0564"/>
+		<part name="ad6_12.8a" crc="c6d685d9"/>
+		<part name="ad6_11.10a" crc="2b949987"/>
+		<part name="ad6_10.11a" crc="eb96f948"/>
+		<part name="ad6_09.13a" crc="595e3dd4"/>
+		<part name="dm_01.e10" crc="e5663f0b"/>
+		<part name="dm_02.e7" crc="fc9cec31"/>
+		<part name="dm_02.e9" crc="fc9cec31"/>
+		<part repeat="0x800">FF</part>
+		<part name="dm_03.2d" crc="61b7a9ff"/>
+		<part name="dm_04.2c" crc="4cb5bd32"/>
+	</rom>
+</misterromdescription>
