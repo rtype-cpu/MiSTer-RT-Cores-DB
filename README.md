@@ -113,6 +113,7 @@ The download files of our new arcade cores for MiSTer FPGA, as a database for Do
 | WarpWarp | Gee Bee, Bomb Bee, Cutie Q, SOS, Navarone, Kaitei Takara Sagashi, Warp & Warp | 1978 to 1981 | [WarpWarp](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/WarpWarp) |
 | AlienInvaders | Alien Invaders | 1980 | [AlienInvaders](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AlienInvaders) |
 | AstroFighter | Asterion, Astro Battle, Astro Combat, Astro Fighter, Astro Fire, Saturn - Space Fighter 3D, Space Fighter Mark II, Star Fighter, Super Star Battle, Tomahawk 777 | 1980 | [AstroFighter](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroFighter) |
+| AstroInvader | Astro Invader, Beta Force, Kamikaze, Kosmo Killer, Space Intruder, Space King 2 | 1979 and 1980 | [AstroInvader](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AstroInvader) |
 | AttackUFO | Attack UFO | 1980 | [AttackUFO](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/AttackUFO) |
 | FutureFlash | Future Flash, Laser Base | 1980 | [FutureFlash](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/FutureFlash) |
 | MadAlien | Mad Alien | 1980 | [MadAlien](https://github.com/rtype-cpu/MiSTer-RT-Cores/tree/main/MadAlien) |

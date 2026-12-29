@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Kosmo Killer</name>
+	<setname>kosmokil</setname>
+	<parent>kamikaze</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astroinvader</rbf>
+	<year>1980</year>
+	<manufacturer>bootleg (BEM)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="8B" base="0">
+		<dip bits="0,1" name="Lives" ids="6,4,5,3"/>
+		<dip bits="3,7" name="Bonus Life" ids="20000,15000,10000,5000" values="0,1,16,17"/>
+		<dip bits="2" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="kosmokil.zip|kamikaze.zip" md5="none">
+		<part name="1.bin" crc="8d851fb2"/>
+		<part name="us1-2.bin" crc="786599d2"/>
+		<part name="si1-3.bin" crc="12621222"/>
+		<part name="ib1-4.bin" crc="a5c56156"/>
+		<part name="bi1-5.bin" crc="5e8b2b6f"/>
+		<part name="il1-6.bin" crc="a076de05"/>
+		<part name="li1-7.bin" crc="ee9adb63"/>
+		<part repeat="0x400">00</part>
+		<part name="40.bin" crc="d62a3e62"/>
+	</rom>
+</misterromdescription>

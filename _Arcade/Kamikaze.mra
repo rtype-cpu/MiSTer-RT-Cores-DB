@@ -1,0 +1,29 @@
+<misterromdescription>
+	<name>Kamikaze</name>
+	<setname>kamikaze</setname>
+	<parent>kamikaze</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astroinvader</rbf>
+	<year>1980</year>
+	<manufacturer>Konami (Leijac Corporation license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="8B" base="0">
+		<dip bits="0,1" name="Lives" ids="6,4,5,3"/>
+		<dip bits="3,7" name="Bonus Life" ids="20000,15000,10000,5000" values="0,1,16,17"/>
+		<dip bits="2" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="kamikaze.zip" md5="none">
+		<part name="km01" crc="8aae7414"/>
+		<part name="km02" crc="6c7a2beb"/>
+		<part name="km03" crc="3e8dedb6"/>
+		<part name="km04" crc="494e1f6d"/>
+		<part name="ai_vid_c.rom" crc="b45287ff"/>
+	</rom>
+</misterromdescription>

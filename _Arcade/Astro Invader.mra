@@ -1,0 +1,34 @@
+<misterromdescription>
+	<name>Astro Invader</name>
+	<setname>astinvad</setname>
+	<parent>kamikaze</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astroinvader</rbf>
+	<year>1980</year>
+	<manufacturer>Konami (Stern Electronics license)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="02" base="0">
+		<dip bits="0" name="Lives" ids="3,4"/>
+		<dip bits="1" name="Bonus Life" ids="20000,10000"/>
+		<dip bits="3,7" name="Coinage" ids="1 Coin/1 Credit,1 Coin/2 Credits,2 Coins/1 Credit,3 Coins/1 Credit" values="0,1,16,17"/>
+		<dip bits="2" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="astinvad.zip|kamikaze.zip" md5="none">
+		<part name="ai_cpu_1.rom" crc="20e3ec41"/>
+		<part name="ai_cpu_2.rom" crc="e8f1ab55"/>
+		<part name="ai_cpu_3.rom" crc="a0092553"/>
+		<part name="ai_cpu_4.rom" crc="be14185c"/>
+		<part name="ai_cpu_5.rom" crc="fee681ec"/>
+		<part name="ai_cpu_6.rom" crc="eb338863"/>
+		<part name="ai_cpu_7.rom" crc="16dcfea4"/>
+		<part repeat="0x400">00</part>
+		<part name="ai_vid_c.rom" crc="b45287ff"/>
+	</rom>
+</misterromdescription>

@@ -1,0 +1,32 @@
+<misterromdescription>
+	<name>Space Intruder</name>
+	<setname>spaceint</setname>
+	<parent>spaceint</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astroinvader</rbf>
+	<year>1980</year>
+	<manufacturer>Shoei</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (cw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="1,2" name="Lives" ids="3,5,4,5 (same)"/>
+		<dip bits="3" name="Coinage" ids="1 Coin/1 Credit,1 Coin/2 Credits"/>
+		<dip bits="7" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>02</part></rom>
+	<rom index="0" zip="spaceint.zip" md5="none">
+		<part name="1" crc="184314d2"/>
+		<part name="2" crc="55459aa1"/>
+		<part name="3" crc="9d6819be"/>
+		<part name="4" crc="432052d4"/>
+		<part name="5" crc="c6cfa650"/>
+		<part name="6" crc="c7ccf40f"/>
+		<part repeat="0x800">00</part>
+		<part name="clr" crc="13c1803f"/>
+	</rom>
+</misterromdescription>

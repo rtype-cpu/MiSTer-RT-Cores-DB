@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Space King 2</name>
+	<setname>spcking2</setname>
+	<parent>spcking2</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astroinvader</rbf>
+	<year>1979</year>
+	<manufacturer>Konami</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="00" base="0">
+		<dip bits="0,1" name="Lives" ids="3,4,5,6"/>
+		<dip bits="3" name="Bonus Life" ids="2000,1000"/>
+		<dip bits="7" name="Coin Info" ids="On,Off"/>
+		<dip bits="2" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="spcking2.zip" md5="none">
+		<part name="1.bin" crc="716fe9e0"/>
+		<part name="2.bin" crc="6f6d4e5c"/>
+		<part name="3.bin" crc="2ab1c280"/>
+		<part name="4.bin" crc="07ba1f21"/>
+		<part name="5.bin" crc="b084c074"/>
+		<part name="6.bin" crc="b53d7791"/>
+		<part repeat="0x800">00</part>
+		<part name="c.bin" crc="d27fe595"/>
+	</rom>
+</misterromdescription>

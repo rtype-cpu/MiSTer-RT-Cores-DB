@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>Beta Force</name>
+	<setname>betafrce</setname>
+	<parent>kamikaze</parent>
+	<mameversion>0289</mameversion>
+	<rbf>astroinvader</rbf>
+	<year>1980</year>
+	<manufacturer>bootleg (Omni)</manufacturer>
+	<resolution>15kHz</resolution>
+	<rotation>vertical (ccw)</rotation>
+	<players>2 (alternating)</players>
+	<joystick>2-way</joystick>
+	<buttons names="Fire,Start 1P,Start 2P,Coin,Pause" default="A,Start,R,Select,L"></buttons>
+
+	<switches default="8B" base="0">
+		<dip bits="0,1" name="Lives" ids="6,4,5,3"/>
+		<dip bits="3,7" name="Bonus Life" ids="20000,15000,10000,5000" values="0,1,16,17"/>
+		<dip bits="2" name="Cabinet" ids="Upright,Cocktail"/>
+	</switches>
+
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="betafrce.zip|kamikaze.zip" md5="none">
+		<part name="b1" crc="d5e4ce6b"/>
+		<part name="2k" crc="786599d2"/>
+		<part name="3k" crc="12621222"/>
+		<part name="4k" crc="0c5b8988"/>
+		<part name="5k" crc="5e8b2b6f"/>
+		<part name="6k" crc="20cd429b"/>
+		<part name="7k" crc="637bf292"/>
+		<part repeat="0x400">00</part>
+		<part name="40.bin" crc="d62a3e62"/>
+	</rom>
+</misterromdescription>
