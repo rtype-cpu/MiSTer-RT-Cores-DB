@@ -178,7 +178,7 @@ db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores-DB/db/issue
 | Dora-chan (Japan) | No sound at all: nobody has documented the sound circuit. |
 | G.T. Block Challenger | Silent unless you switch on the invented beeps. |
 | Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype) | Never finished by its maker: the plane is missing from level 4 on, and bosses can't hurt you. |
-| Marine Date | Silent unless you switch on the invented tune, and the octopus may die by mistake, as in MAME. |
+| Marine Date | Silent unless you switch on the invented tune. The octopus may die by mistake, as in MAME; setting *Octopus Touch* to *Round* should prevent most of that. |
 | Mini Golf (Atari, prototype) | Only the hole-in-one fanfare plays. Other sounds are invented and off by default. |
 | Pacom Invader (set 1) | No sound at all: nobody has documented the sound circuit. |
 | Pacom Invader (set 2) | No sound at all: nobody has documented the sound circuit. |

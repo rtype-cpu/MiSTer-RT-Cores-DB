@@ -11,7 +11,7 @@ CTA Invader.mra,issues,No sound at all: nobody has documented the sound circuit.
 Dora-chan (Japan).mra,issues,No sound at all: nobody has documented the sound circuit.
 G.T. Block Challenger.mra,issues,Silent unless you switch on the invented beeps.
 "Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype).mra",issues,"Never finished by its maker: the plane is missing from level 4 on, and bosses can't hurt you."
-Marine Date.mra,issues,"Silent unless you switch on the invented tune, and the octopus may die by mistake, as in MAME."
+Marine Date.mra,issues,"Silent unless you switch on the invented tune. The octopus may die by mistake, as in MAME; setting *Octopus Touch* to *Round* should prevent most of that."
 "Mini Golf (Atari, prototype).mra",issues,Only the hole-in-one fanfare plays. Other sounds are invented and off by default.
 Pacom Invader (set 1).mra,issues,No sound at all: nobody has documented the sound circuit.
 Pacom Invader (set 2).mra,issues,No sound at all: nobody has documented the sound circuit.
