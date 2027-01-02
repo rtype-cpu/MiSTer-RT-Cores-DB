@@ -13,8 +13,8 @@
 	<buttons names="Punch,Jump-Kick,Tumbling,Button 4,Start 1P,Start 2P,Coin 1,Coin 2,Service,Pause" default="A,B,X,Y,Start,R,Select,,,L"></buttons>
 
 	<switches default="01" base="0">
-		<dip bits="0,1" name="Lives" ids="3,4,5,Infinite" values="1,2,3,0"/>
-		<dip bits="2" name="Unknown" ids="Off,On"/>
+		<dip bits="0,1" name="Lives" ids="3,4,5,Free Play" values="1,2,3,0"/>
+		<dip bits="2" name="One Credit" ids="1 Play,1 or 2 Plays"/>
 		<dip bits="3,4" name="Coinage" ids="3c/1cr,2c/1cr,1c/1cr,1c/2cr" values="3,2,0,1"/>
 		<dip bits="5" name="Demo Sounds" ids="On,Off"/>
 		<dip bits="6,7" name="Difficulty" ids="Easy,Medium,Hard,Hardest"/>
